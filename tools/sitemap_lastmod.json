@@ -3504,8 +3504,8 @@
 "d": "2026-11-23"
 },
 "banking-insurance": {
-"h": "393421ba932d8e12",
-"d": "2026-11-25"
+"h": "92621ee0e4257f9b",
+"d": "2026-11-29"
 },
 "bedank-je-klanten-na-betaling-via-mollie": {
 "h": "b947b19819946776",
@@ -3912,8 +3912,8 @@
 "d": "2026-11-23"
 },
 "eblinqx-helpcenter": {
-"h": "0834050a5785b65a",
-"d": "2026-11-28"
+"h": "f0a933b86a9fd496",
+"d": "2026-11-29"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
 "h": "0cf2181be5ce15d7",
@@ -3934,6 +3934,10 @@
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "655644b13694b33a",
 "d": "2026-11-23"
+},
+"eblinqx-helpcenter/afm-marktmonitor-invullen": {
+"h": "4b8d18b29ce5723f",
+"d": "2026-11-29"
 },
 "eblinqx-helpcenter/basisinstellingen-boekhouding": {
 "h": "2ae7b308a946a1bd",
@@ -3980,8 +3984,8 @@
 "d": "2026-11-23"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "0da592caf21eee94",
-"d": "2026-11-28"
+"h": "e4ba0d507fde115d",
+"d": "2026-11-29"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
 "h": "f4ebc3306b2f7129",
@@ -7408,8 +7412,8 @@
 "d": "2026-11-23"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "467ade69558a0fd6",
-"d": "2026-11-28"
+"h": "3e1a165bb82e09e8",
+"d": "2026-11-29"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
 "h": "d2dbe8d4c4e9dac2",
@@ -8980,8 +8984,8 @@
 "d": "2026-11-23"
 },
 "kennisbanken": {
-"h": "4ca2ef30bcb70039",
-"d": "2026-11-28"
+"h": "92289530d4b378c2",
+"d": "2026-11-29"
 },
 "kent-digimap-tips-al": {
 "h": "e2657955f6323fc0",
@@ -9704,8 +9708,8 @@
 "d": "2026-11-23"
 },
 "sites": {
-"h": "045fba061edbaf53",
-"d": "2026-11-27"
+"h": "d585714d5642aa3f",
+"d": "2026-11-29"
 },
 "sites/acception-nl": {
 "h": "3ae0b25ca2b2a199",
@@ -9804,8 +9808,8 @@
 "d": "2026-11-25"
 },
 "sites/hypotheekrente-api-nl": {
-"h": "2f93a38bdc442ae0",
-"d": "2026-11-25"
+"h": "dcc899179b1a3764",
+"d": "2026-11-29"
 },
 "sites/hypotheekservicegesprek-nl": {
 "h": "f80533bc00376910",
@@ -9976,7 +9980,7 @@
 "d": "2026-11-23"
 },
 "tips": {
-"h": "97c43f4d3e1f9b3b",
+"h": "5151b998efc355f3",
 "d": "2026-11-29"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {

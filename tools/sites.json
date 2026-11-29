@@ -1227,32 +1227,40 @@
  {
   "slug": "hypotheekrente-api-nl",
   "naam": "Hypotheekrente-api.nl",
-  "url": "https://www.hypotheekrente-api.nl/",
-  "ondertitel": "Hypotheekrente-API en webservices voor ontwikkelaars en geldverstrekkers",
+  "url": "https://hypotheekrente-api.nl/",
+  "ondertitel": "Hypotheekrente-API en webservices: actuele hypotheekrentes in één koppeling",
   "tekst": [
-   "Hypotheekrente-api.nl ontvangt actuele informatie over de hypotheekrentetarieven van verschillende aanbieders (onder meer banken, verzekeraars en regiepartijen) en combineert die tot één totaaloverzicht. Met de hypotheekrente-API ontwikkel je zelf een hypotheektool of websitetool en gebruik je de rentes in eigen apps en platformen. Een voorbeeld van een toepassing is de Hypotheekrente-app."
+   "Hypotheekrente-api.nl ontvangt de rentetarieven van banken, verzekeraars en regiepartijen en bundelt ze tot één actueel overzicht. Met de hypotheekrente-API beschik je altijd over de actuele hypotheekrentetarieven en bouw je je eigen hypotheektool of websitetoepassing. Een voorbeeld van een toepassing is de Hypotheekrente-app.",
+   "Hypotheekrente-api.nl is een initiatief van Blinqx Verzekering & Hypotheek."
   ],
   "secties": [
    [
+    "Ontwikkelaarsportalen",
+    [
+     "Hypotheek API Catalogus (api.hypotheekbond.nl): het complete overzicht van hypotheek-API's en webservices, met specificaties, voorbeelden en toegang: rente, maximale hypotheek, NHG, belasting, toetsing en meer.",
+     "Blinqx Connect (api-connect.vh.eblinqx.tech): koppel je applicatie via het Blinqx Connect-platform aan de diensten van Blinqx Verzekering & Hypotheek."
+    ]
+   ],
+   [
     "API's en webservices",
     [
-     "Hypotheekrente-API met actuele rentetarieven.",
-     "Maximale hypotheek, bruto-netto, NHG, belasting, maximum LTV en maximum LTI.",
-     "Inkomen bepalen en ondernemersinkomen bepalen.",
-     "Rente top 5, annuïteiten, lineair, postcode en HDN-import, en nog veel meer (zie de Hypotheek API-catalogus op de website)."
+     "Hypotheekrente-API: actuele rentetarieven per geldverstrekker, aflosvorm, NHG, rentevaste periode en risicoklasse, met peildatum.",
+     "Maximale hypotheek-API (leencapaciteit op basis van inkomen en lasten), bruto-netto-API (van bruto hypotheeklasten naar netto maandlasten), NHG-API (toetsen aan de NHG-voorwaarden) en belasting-API (fiscale berekeningen rond de eigen woning).",
+     "Maximum LTV-API en maximum LTI-API, inkomen bepalen (loondienst) en ondernemersinkomen bepalen.",
+     "Rente top 5 (de vijf scherpste tarieven per rentevaste periode), annuïteiten- en lineaire API (maandlasten en aflossingsschema), postcode-API en HDN-import-API, en nog veel meer in de catalogus."
     ]
    ],
    [
-    "Ook beschikbaar",
+    "Rapporten en diensten",
     [
-     "Een hypotheekvoorwaarden-API en een hypotheek validatie engine (zie Banking & Insurance).",
-     "Woningwaarderapport, duurzaamheidsrapport en actief klantbeheer."
+     "Woningwaarderapport (een indicatie van de woningwaarde), duurzaamheidsrapport (verduurzamingsmogelijkheden van een woning) en actief klantbeheer.",
+     "Daarnaast zijn er een hypotheekvoorwaarden-API en een hypotheek validatie engine (zie Banking & Insurance)."
     ]
    ],
    [
-    "Contact",
+    "Goed om te weten",
     [
-     "Hypotheekrente-api.nl is een initiatief van de Nationale Hypotheekbond. Meer informatie: Jeroen Oversteegen, 06 21 24 72 57, jeroen.oversteegen@blinqx.tech."
+     "De voorbeeldresponse op de website is illustratief en bevat geen actuele tarieven; de echte specificatie staat in de catalogus."
     ]
    ]
   ],
@@ -1272,9 +1280,41 @@
    [
     "banking-insurance",
     "Banking & Insurance"
+   ],
+   [
+    "sites/orv-api-nl",
+    "ORV-API.nl"
+   ],
+   [
+    "woningwaarderapport",
+    "Woningwaarde rapport"
    ]
   ],
-  "afbeelding": "bronnen/sites/hypotheekrente-api-nl.webp"
+  "afbeelding": "bronnen/sites/hypotheekrente-api-nl.webp",
+  "titel": "Hypotheekrente-api.nl: hypotheekrente-API en webservices",
+  "links": [
+   [
+    "Hypotheek API Catalogus",
+    "https://api.hypotheekbond.nl/"
+   ],
+   [
+    "Blinqx Connect",
+    "https://api-connect.vh.eblinqx.tech/"
+   ],
+   [
+    "Hypotheekrente-app.nl",
+    "https://www.hypotheekrente-app.nl/"
+   ]
+  ],
+  "contact": {
+   "naam": "Jeroen Oversteegen",
+   "rol": "Blinqx Verzekering & Hypotheek",
+   "intro": "Vragen over toegang, tarieven of een koppeling met de hypotheekrente-API? Neem contact op met Jeroen Oversteegen.",
+   "telefoon": "06 21 24 72 57",
+   "email": "jeroen.oversteegen@blinqx.tech",
+   "foto": "bronnen/team/jeroen-oversteegen.webp"
+  },
+  "zoekwoorden": "hypotheekrente api webservices koppeling rentetarieven maximale hypotheek bruto netto nhg belasting ltv lti inkomen bepalen rente top 5 annuiteiten lineair postcode hdn import catalogus blinqx connect"
  },
  {
   "slug": "orv-api-nl",
