@@ -1319,22 +1319,39 @@
  {
   "slug": "orv-api-nl",
   "naam": "ORV-API.nl",
-  "url": "https://www.orv-api.nl/",
+  "url": "https://orv-api.nl/",
   "ondertitel": "API om overlijdensrisicoverzekeringen te berekenen en te vergelijken",
   "tekst": [
-   "Met de ORV-API bereken je de premie van alle overlijdensrisicoverzekeringen. Je maakt er zelf berekeningen mee of ontwikkelt bijvoorbeeld een ORV-vergelijker voor op je website. De API berekent onder meer de premies van TAF, Centraal Beheer, Goudse, Dazure, Allianz en Nationale Nederlanden."
+   "De ORV-API berekent de premies van alle overlijdensrisicoverzekeringen. Bouw er je eigen berekeningen mee, of een vergelijkingstool voor je website. Eén koppeling voor actuele ORV-premies van de belangrijkste verzekeraars, te gebruiken in je adviessoftware, je klantportaal of een eigen rekentool.",
+   "ORV-API is een activiteit van Blinqx Verzekering & Hypotheek, samen met de Nationale Hypotheekbond."
   ],
   "secties": [
    [
-    "Meer API's en rekentools",
+    "Wat kun je ermee?",
     [
-     "Naast de ORV-API zijn er API's voor onder meer de maximale hypotheek en de hypotheekrentetarieven (zie Hypotheekrente-api.nl), en kant-en-klare rekentools zoals op consumenten.hypotheekbond.nl."
+     "Premies berekenen: geboortedatum, rookgedrag, verzekerd bedrag, looptijd en dekkingsvorm erin, en per verzekeraar de premie per maand en de totale premie eruit.",
+     "Vergelijken: alle uitkomsten in één response, gesorteerd op premie, zodat je direct toont welke verzekeraar het voordeligst is.",
+     "Eigen tool bouwen: een vergelijker in je eigen huisstijl, of een kant-en-klare rekentool voor je website."
     ]
    ],
    [
-    "Contact",
+    "Verzekeraars en dekking",
     [
-     "Meer informatie: info@hypotheekbond.nl of 020 758 21 11."
+     "Premies van onder andere TAF, Centraal Beheer, Goudse, Dazure, Allianz en Nationale-Nederlanden, en meer.",
+     "Gelijkblijvend, lineair en annuïtair dalend kapitaal; roker of niet-roker, looptijd en verzekerd bedrag; een JSON-response die je direct in je eigen huisstijl toont."
+    ]
+   ],
+   [
+    "Meer API's",
+    [
+     "Alle hypotheek-API's staan in de Hypotheek API Catalogus: de hypotheekrente-API (zie Hypotheekrente-api.nl), maximale hypotheek (op inkomen, met pensioen, LTV, extra leenruimte energielabel), maandlasten en aflossing, oversluiten en risicoklasse, inkomen, NHG en regelgeving, adres en woningwaarde, en HDN- en mHDN-import. Tarieven op aanvraag."
+    ]
+   ],
+   [
+    "Goed om te weten",
+    [
+     "De voorbeeldberekeningen en codevoorbeelden op de website zijn illustratief. Premies kunnen wijzigen en zijn afhankelijk van acceptatie door de verzekeraar; de uitkomsten zijn geen advies of aanbod.",
+     "Toegang en documentatie aanvragen: 020 758 21 11 of info@hypotheekbond.nl."
     ]
    ]
   ],
@@ -1350,10 +1367,41 @@
    [
     "websitetools",
     "Websitetools"
+   ],
+   [
+    "sites/creditlife-nl",
+    "Credit Life"
+   ],
+   [
+    "kennisbank/aov-vergelijken-in-premievergelijk-mytp",
+    "AOV vergelijken in Premievergelijk (My TP)"
    ]
   ],
   "afbeelding": "bronnen/sites/orv-api-nl.webp",
-  "titel": "ORV-API.nl: ORV-premies berekenen en vergelijken"
+  "titel": "ORV-API.nl: ORV-premies berekenen en vergelijken",
+  "links": [
+   [
+    "Toegang aanvragen",
+    "https://orv-api.nl/"
+   ],
+   [
+    "Hypotheek API Catalogus",
+    "https://api.hypotheekbond.nl/"
+   ],
+   [
+    "Blinqx Connect",
+    "https://api-connect.vh.eblinqx.tech/"
+   ]
+  ],
+  "contact": {
+   "naam": "Jeroen Oversteegen",
+   "rol": "Blinqx Verzekering & Hypotheek",
+   "intro": "Vragen over de ORV-API, toegang of een koppeling? Neem contact op met Jeroen Oversteegen.",
+   "telefoon": "06 21 24 72 57",
+   "email": "jeroen.oversteegen@blinqx.tech",
+   "foto": "bronnen/team/jeroen-oversteegen.webp"
+  },
+  "zoekwoorden": "orv api overlijdensrisicoverzekering premie vergelijken vergelijker orv-vergelijker taf centraal beheer goudse dazure allianz nationale-nederlanden roker"
  },
  {
   "slug": "opnemengesprek-nl",
