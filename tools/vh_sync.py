@@ -139,6 +139,11 @@ def main():
             if o:
                 nieuw.append(o)
         time.sleep(1)
+    if oud and len(gezien) < 0.7 * len(oud):
+        # sitemap leeg of onvolledig (wachtscherm, storing): niets weggooien, morgen opnieuw
+        print(f"eBlinqx-website: sitemap gaf {len(gezien)} van {len(oud)} pagina's; index ongewijzigd gelaten")
+        print("Gewijzigd: niets")
+        return
     ontdubbel(nieuw)
     weg = len(set(oud) - set(gezien))
     nieuw.sort(key=lambda p: p["url"])
