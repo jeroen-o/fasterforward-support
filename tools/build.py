@@ -3223,8 +3223,10 @@ def contactblok(pg, c, intro=""):
 def contactkaart(pg, c):
     tel = re.sub(r"[^\d+]", "", c["telefoon"])
     ld = {"@context": "https://schema.org", "@type": "Person", "name": c["naam"], "worksFor": {"@type": "Organization", "name": c["rol"]},
-          "telephone": c["telefoon"], "email": c["email"], "image": SITE_URL + c["foto"], "sameAs": [c["linkedin"]] if c.get("linkedin") else []}
-    return (f'<div class="lid"><img src="{pg.rel(c["foto"])}" alt="{esc(c["naam"])}" loading="lazy">'
+          "telephone": c["telefoon"], "email": c["email"], "image": SITE_URL + c["foto"] if c.get("foto") else None, "sameAs": [c["linkedin"]] if c.get("linkedin") else []}
+    beeld = (f'<img src="{pg.rel(c["foto"])}" alt="{esc(c["naam"])}" loading="lazy">' if c.get("foto") else
+             f'<span class="initialen" aria-hidden="true">{esc("".join(w[0] for w in c["naam"].split() if w[0].isupper())[:2])}</span>')
+    return (f'<div class="lid">{beeld}'
             f'<div><strong>{esc(c["naam"])}</strong><br><span class="rol">{esc(c["rol"])}</span><br>'
             f'<a href="tel:{tel}">{esc(c["telefoon"])}</a><br><a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>'
             + (f'<br><a href="{esc(c["linkedin"])}" target="_blank" rel="noopener">LinkedIn ↗</a>' if c.get("linkedin") else "")

@@ -1959,5 +1959,111 @@
   ],
   "afbeelding": "bronnen/sites/werkgeversverklaring-nl.webp",
   "titel": "Werkgeversverklaring.nl: model NHG 2027 online invullen"
+ },
+ {
+  "slug": "actiefbeheer-nl",
+  "naam": "Actiefbeheer.nl",
+  "url": "https://actiefbeheer.nl/",
+  "ondertitel": "Alles over actief klantbeheer: tools en diensten voor nazorg",
+  "tekst": [
+   "Bestaande klanten zijn het meest waardevolle bezit van een advieskantoor. Op Actiefbeheer.nl vind je toepassingen om de nazorg en het actief beheer van je portefeuille in te richten: van de Actiefbeheerscan en PortefeuilleSignalen tot nieuwsbrieven, uitbesteding, opleiding en modeldocumenten.",
+   "Actiefbeheer.nl is een activiteit van Blinqx Verzekering & Hypotheek. Je kunt zelf een toepassing kiezen of vrijblijvend sparren over de mogelijkheden."
+  ],
+  "secties": [
+   [
+    "Wat zegt de AFM over nazorg en actief beheer?",
+    [
+     "Als je hebt bemiddeld in een financieel product, heb je tijdens de looptijd een doorlopende zorgplicht (Wft, artikelen 4:20 en 4:21): je informeert de klant over wezenlijke wijzigingen in essentiële productinformatie. Maak heldere afspraken met je klanten over welke werkzaamheden je in de beheerfase wel en niet uitvoert.",
+     "Voor nazorg mag je een vergoeding ontvangen die in verhouding staat tot de werkzaamheden, bijvoorbeeld doorlopende provisie of een serviceabonnement van de klant."
+    ]
+   ],
+   [
+    "Waarom actief beheer?",
+    [
+     "Bestaande klanten zorgen voor omzetgroei door terugkerende diensten (verbouwen, verhuizen, verduurzamen, schadeverzekeringen) en als ambassadeur. Klanten behouden is een stuk goedkoper dan nieuwe klanten werven, en ontevreden klanten die niets van je horen stappen over."
+    ]
+   ],
+   [
+    "Toepassingen",
+    [
+     "Actiefbeheerscan: diverse scans om beheer en nazorg in te richten.",
+     "PortefeuilleSignalen: weet wie je wanneer kunt helpen, met periodiek het verantwoord hypotheekrapport.",
+     "Financieel Advies Nieuws (actueel nieuws voor je website), nieuwsbrieven van DFO in je eigen huisstijl en Marketingbieb.nl.",
+     "Blinqx rekentools en tools voor je website.",
+     "Helder Beheerd Support (werk uit handen), de Leergang actief klantbeheer en ActievBeheer (contact met je klanten uit jouw naam).",
+     "Onlineklantportaal (gegevens delen met je relaties) en DFO Nazorg (modeldocumenten voor afspraken over nazorg).",
+     "Direct aan de slag: woningwaarderapport, gratis duurzaamheidsrapport en hypotheek-webservices."
+    ]
+   ],
+   [
+    "Voor consumenten",
+    [
+     "Ben je gebeld of gemaild door een medewerker van ActievBeheer? Zij werken tijdelijk voor je financieel adviseur en ondersteunen bij de uitvoering van de zorgplicht. Ze geven geen advies en verkopen niets."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "Blinqx Verzekering & Hypotheek, Hullenbergweg 109, 1101 CL Amsterdam · 020 758 21 11 · relatie-vh@blinqx.tech. Ook voor ondersteuning op kantoor of een training over het inrichten van actief beheer."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Wat zegt de AFM?",
+    "https://actiefbeheer.nl/wat-zegt-de-afm-over-nazorg-en-actiefbeheer.html"
+   ],
+   [
+    "Daarom actief beheer",
+    "https://actiefbeheer.nl/daarom-actief-beheer.html"
+   ],
+   [
+    "PortefeuilleSignalen",
+    "https://www.portefeuillesignalen.nl/"
+   ]
+  ],
+  "contact": [
+   {
+    "naam": "Dirk van Haarlem",
+    "rol": "Accountmanager",
+    "telefoon": "06 12 80 48 47",
+    "email": "dirk.van.haarlem@blinqx.tech",
+    "linkedin": "https://www.linkedin.com/in/dirk-van-haarlem-078b636/"
+   },
+   {
+    "naam": "Jeroen Oversteegen",
+    "rol": "Non Executive Director Business Partners",
+    "telefoon": "+31 6 21 247 257",
+    "email": "jeroen.oversteegen@blinqx.tech",
+    "linkedin": "https://www.linkedin.com/in/oversteegen/",
+    "foto": "bronnen/team/jeroen-oversteegen.webp"
+   }
+  ],
+  "contact_intro": "Uitleg over de actief beheer-modules en tools, ondersteuning op kantoor of een training? Neem contact op:",
+  "zoekwoorden": "actiefbeheer actief beheer klantbeheer nazorg zorgplicht portefeuille portefeuillesignalen actievbeheer helder beheerd dfo nazorg leergang onlineklantportaal",
+  "gerelateerd": [
+   [
+    "actiefbeheerscan",
+    "Actiefbeheerscan"
+   ],
+   [
+    "sites/actiefbeheerscan-nl",
+    "Actiefbeheerscan.nl"
+   ],
+   [
+    "sites/marketingbieb-nl",
+    "Marketingbieb.nl"
+   ],
+   [
+    "sites/hypotheekrente-api-nl",
+    "Hypotheekrente-api.nl"
+   ],
+   [
+    "websitetools",
+    "Websitetools"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/actiefbeheer-nl.webp",
+  "titel": "Actiefbeheer.nl: alles over actief klantbeheer en nazorg"
  }
 ]

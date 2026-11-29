@@ -573,3 +573,5 @@ table.wegwijzer th,table.wegwijzer td{display:block;border:0;padding:3px 0;width
 .brand span{white-space:nowrap}@media (max-width:420px){.brand span{font-size:12px}}
 .content figure.logo-klein img{max-width:96px;height:auto;border:0}
 .content figure.afm-balk{margin:0 0 16px}.content figure.afm-balk img{width:100%;height:auto;border:0;display:block}
+.team .lid .initialen{width:100%;max-width:200px;aspect-ratio:1;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;background:var(--yellow,#FFCD00);color:#1d2733;font-weight:700;font-size:48px}
+.team .lid{overflow-wrap:anywhere;min-width:0}@media (max-width:480px){.team{grid-template-columns:minmax(0,1fr)}}
