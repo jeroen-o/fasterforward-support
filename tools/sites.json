@@ -617,6 +617,147 @@
   "titel": "Hypotheekonderzoek.nl: marktinformatie over de hypotheekmarkt"
  },
  {
+  "slug": "eindelooptijd-nl",
+  "naam": "Eindelooptijd.nl",
+  "url": "https://eindelooptijd.nl/",
+  "ondertitel": "Inzicht in de betaalbaarheid van een aflossingsvrije hypotheek op de einddatum en de pensioendatum",
+  "tekst": [
+   "Eindelooptijd.nl van Blinqx Verzekering & Hypotheek informeert en activeert consumenten, hypotheekadviseurs en geldverstrekkers over de (toekomstige) gevolgen van een aflossingsvrije hypotheek.",
+   "Klanten van deelnemende geldverstrekkers met een (deels) aflossingsvrije hypotheek vullen enkele gegevens in en krijgen een persoonlijk rapport gemaild: kunnen ze hun hypotheek op de einddatum en na hun pensioen nog betalen, met suggesties voor maatregelen bij een mogelijk financieringsprobleem."
+  ],
+  "secties": [
+   [
+    "Consument",
+    [
+     "Aandachtspunten bij een aflossingsvrije hypotheek: de vaak iets hogere rente, verlengen op de einddatum (een gunst, geen recht), een lager inkomen na pensionering, en de waarde van de woning ten opzichte van de restschuld (risicoklasse)."
+    ]
+   ],
+   [
+    "Hypotheekadviseur",
+    [
+     "Adviesvragen voor klanten met een aflossingsvrije hypotheek: welke opties zijn er op de einddatum, kostenneutraal omzetten naar annuïtair of lineair bij renteverlenging, (eenmalig) extra aflossen, vermogensopbouw inzetten, en rentedaling door een lagere risicoklasse.",
+     "Hoe langer de klant nog te gaan heeft tot de einddatum, hoe effectiever de oplossingen."
+    ]
+   ],
+   [
+    "Geldverstrekker",
+    [
+     "Aanleiding: het Financieel Stabiliteitscomité riep eind 2017 kredietverstrekkers op tot een gerichte aanpak van aflossingsvrije hypotheken, samen met intermediairs.",
+     "Einde looptijd rapport: hoeveel inkomen de leningnemer nodig heeft om de hypotheek op de einddatum voort te zetten, volgens de huidige leennormen.",
+     "Persoonlijk rapport op basis van actuele inkomens- en pensioengegevens: de situatie op de einddatum én bij pensionering.",
+     "PortefeuilleSignalen: product- en klantgegevens van klanten met een aflossingsvrije hypotheek delen met de bijbehorende adviseurs; ook aanlevering van mutaties in de backoffice is mogelijk.",
+     "Onder eigen label, met content die je naar wens kunt aanpassen."
+    ]
+   ],
+   [
+    "Rekentool",
+    [
+     "Kan ik mijn hypotheek nog betalen als ik met pensioen ben? De rekentool toont de maximale hypotheek vanaf pensionering, gebaseerd op de Gedragscode Hypothecaire Financieringen (GHF) en het Nibud. Pensioeninkomen vind je op mijnpensioenoverzicht.nl.",
+     "Is de huidige hypotheek op de pensioendatum hoger dan de uitkomst? Denk aan (deels) aflossen, (deels) omzetten naar annuïtair of lineair, extra vermogen opbouwen of de woning te zijner tijd verkopen.",
+     "De uitkomst is indicatief en geen advies: de berekening gaat uit van de huidige leenregels, een hypotheek tot 100% van de woningwaarde en (nog) recht op hypotheekrenteaftrek. Raadpleeg een hypotheekadviseur."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "Algemeen: hello@blinqx.tech of 020 758 21 11."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Rekentool",
+    "https://eindelooptijd.nl/rekentool.html"
+   ],
+   [
+    "Consument",
+    "https://eindelooptijd.nl/consument.html"
+   ],
+   [
+    "Hypotheekadviseur",
+    "https://eindelooptijd.nl/hypotheekadviseur.html"
+   ],
+   [
+    "Geldverstrekker",
+    "https://eindelooptijd.nl/geldverstrekker.html"
+   ],
+   [
+    "PortefeuilleSignalen",
+    "https://www.portefeuillesignalen.nl/"
+   ]
+  ],
+  "contact_intro": "Vragen over Eindelooptijd.nl, het Einde looptijd rapport of PortefeuilleSignalen? Neem contact op met een van onze contactpersonen.",
+  "contact": [
+   {
+    "naam": "Igor Driessen",
+    "rol": "Director Banking & Financial Services",
+    "telefoon": "+31 6 20 615 614",
+    "email": "igor.driessen@blinqx.tech",
+    "foto": "bronnen/team/igor-driessen.webp"
+   },
+   {
+    "naam": "Oscar Kuypers",
+    "rol": "Business Development Manager Blinqx V&H",
+    "telefoon": "+31 6 28 321 881",
+    "email": "oscar.kuypers@blinqx.tech",
+    "foto": "bronnen/team/oscar-kuypers.webp"
+   },
+   {
+    "naam": "Jeroen Oversteegen",
+    "rol": "Non Executive Director Business Partners",
+    "telefoon": "+31 6 21 247 257",
+    "email": "jeroen.oversteegen@blinqx.tech",
+    "foto": "bronnen/team/jeroen-oversteegen.webp"
+   },
+   {
+    "naam": "Bob van Dam",
+    "rol": "Product Enablement Manager",
+    "telefoon": "06 43 81 19 40",
+    "email": "bob.van.dam@blinqx.tech",
+    "foto": "bronnen/team/bob-van-dam.webp"
+   },
+   {
+    "naam": "Dennes Roes",
+    "rol": "Directeur Hypotheken Blinqx V&H",
+    "telefoon": "06 51 11 78 93",
+    "email": "dennes.roes@blinqx.tech",
+    "foto": "bronnen/team/dennes-roes.webp"
+   },
+   {
+    "naam": "Jos van Driesum",
+    "rol": "CPO Blinqx V&H",
+    "telefoon": "06 44 08 14 47",
+    "email": "jos.van.driesum@blinqx.tech",
+    "foto": "bronnen/team/jos-van-driesum.webp"
+   }
+  ],
+  "zoekwoorden": "einde looptijd einddatum aflossingsvrije hypotheek aflossingsvrij pensioen pensioendatum verlengen hypotheek rapport portefeuillesignalen financieel stabiliteitscomite renteverlenging omzetten",
+  "gerelateerd": [
+   [
+    "sites/hypotheekcijfer-nl",
+    "Hypotheekcijfer.nl"
+   ],
+   [
+    "sites/actiefbeheer-nl",
+    "Actiefbeheer.nl"
+   ],
+   [
+    "sites/pensioencijfer-nl",
+    "Pensioencijfer.nl"
+   ],
+   [
+    "sites/hypotheekservicegesprek-nl",
+    "Hypotheekservicegesprek.nl"
+   ],
+   [
+    "sites/dennes-roes-nl",
+    "Dennes Roes"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/eindelooptijd-nl.webp",
+  "titel": "Eindelooptijd.nl: aflossingsvrije hypotheek op de einddatum"
+ },
+ {
   "slug": "pensioencijfer-nl",
   "naam": "Pensioencijfer.nl",
   "url": "https://www.pensioencijfer.nl/",

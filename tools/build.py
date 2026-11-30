@@ -1541,7 +1541,7 @@ def render_search(pages, cats):
             for c_ in (st["contact"] if isinstance(st.get("contact"), list) else [st["contact"]] if st.get("contact") else []):
                 c_ = dict({"intro": st.get("contact_intro", "")}, **c_)
                 idx.append({"t": f'{c_["naam"]} ({c_["rol"]}): contactpersoon {st["naam"]}', "h": f"sites/{st['slug']}/index.html#contact",
-                            "c": "Handige websites › " + st["naam"], "k": "kennisbank",
+                            "c": "Handige websites › " + st["naam"], "k": "kennisbank", "p": 1,
                             "x": f'{c_["naam"]} {c_["naam"].split()[0]} {c_["naam"].split()[-1]} {c_["rol"]} {c_["intro"]} {c_["telefoon"]} {c_["email"]} contact contactpersoon {st.get("zoekwoorden", "")}'})
         for n_, r_, h_, m_, x_ in [
                 ("Milan Akavia", "contactpersoon voor de websitetools, Actiefbeheerscan en partners", "websitetools/index.html", "milan.akavia@blinqx.tech",

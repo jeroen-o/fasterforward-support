@@ -100,7 +100,8 @@
         }
         if (r.k === "categorie") total += 3;
         if (r.o) total -= 5;
-        if (r.k === "website") total -= 4;   // eigen supportinhoud gaat bij gelijke score voor
+        if (r.k === "website") total -= 4;
+        if (r.p) total -= 15;               // contactpersoon van een site: de site zelf gaat voor   // eigen supportinhoud gaat bij gelijke score voor
         out.push([total + hit * 10, r]);
       });
       out.sort(function (a, b) { return b[0] - a[0]; });
