@@ -1307,7 +1307,7 @@ def render_eigen_nieuws():
     <h1>{esc(d["titel"])}</h1>
     <p class="meta">Geplaatst op {fmt_date(date.fromisoformat(d["datum"]))}</p>
     {img}
-    <div class="content">{d["html"]}</div>
+    <div class="content">{d["html"]}{video_fig(pg, d["video"]["mp4"], d["video"]["poster"], d["video"]["naam"], d["video"]["omschrijving"], d["video"]["duur"], d["video"]["bijschrift"]) if d.get("video") else ""}</div>
   </article>
   <aside class="related"><h2>Meer nieuws</h2><ul>{"".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["t"])}</a></li>' for x in vh_nieuws()[:5])}</ul><p><a href="{pg.rel("nieuws")}">Alle nieuwsberichten »</a></p></aside>
 </div></main>
@@ -3223,14 +3223,22 @@ document.querySelectorAll('.ptag').forEach(function(b){{b.addEventListener('clic
     {f'<p class="mhz-tip">Uitgebreide informatie vind je ook op onze pagina <a href="{pp.rel(eigen[0])}">{esc(eigen[1])}</a>.</p>' if eigen else ""}</div>
     {f'<figure><img src="{pp.rel("bronnen/partners/" + p["afbeelding"])}" alt="{esc(p["titel"])}" loading="lazy"></figure>' if p["afbeelding"] else ""}</div>
   {MHZ_VIDEO(pp) if p["slug"] == "mijnhuiszaken" else ""}
+  {video_fig(pp, WOONPRIJS_VIDEO[0], WOONPRIJS_VIDEO[1], WOONPRIJS_VIDEO[2], WOONPRIJS_VIDEO[3], WOONPRIJS_VIDEO[4], WOONPRIJS_VIDEO[5]) if p["slug"] == "woonprijs" else ""}
   <div class="partner-tekst">{inh}</div>
   <h2 class="wth">Contact en samenwerking</h2>
   <p>Door de samenwerking en koppeling met het eBlinqx-platform maken onze partners het proces voor de klant en het intermediair beter en efficiënter.{" Voor meer informatie, neem contact op met:" if p.get("contact") else " Meer weten over deze partner? Mail <a href=\"mailto:relatie-vh@blinqx.tech\">relatie-vh@blinqx.tech</a>."}</p>
   {"<ul>" + "".join(f'<li>{esc(n)} – <a href="mailto:{esc(m)}">{esc(m)}</a></li>' for n, m in p.get("contact", [])) + "</ul><p>Zij vertellen je alles over de mogelijkheden.</p>" if p.get("contact") else ""}
   <p><a href="{pp.rel("partners")}">← Alle partners</a></p>
-  <p class="src">Bron: <a href="{esc(p["bron"])}" target="_blank" rel="noopener">verzekeringhypotheek.blinqx.tech</a> (stand 4 november 2026).</p>
+  <p class="src">Bron: <a href="{esc(p["bron"])}" target="_blank" rel="noopener">{esc(p.get("bron_label", "verzekeringhypotheek.blinqx.tech"))}</a> (stand {esc(p.get("stand", "4 november 2026"))}).</p>
 </div></main>"""
         write("partners/" + p["slug"], layout(pp, PARTNER_TITEL.get(p["slug"]) or (titel_kort(p["titel"], "partner van Blinqx") if len(p["titel"]) < 40 else p["titel"].split(" – ")[0].split(" | ")[0] + ": partner van Blinqx"), body, None, p["kort"]))
+
+
+WOONPRIJS_VIDEO = ("bronnen/woonprijs/mijnhuiszaken-woonprijs.mp4", "bronnen/woonprijs/mijnhuiszaken-woonprijs.webp",
+                   "MijnHuiszaken × Woonprijs: zo werkt Check deze woning",
+                   "Demonstratie van de integratie van Woonprijs in MijnHuiszaken: met Check deze woning vraagt een woningzoeker een complete "
+                   "woninganalyse aan met woningwaarde, funderingsrisico, verduurzaming en biedstrategie.", "PT6M53S",
+                   "Demonstratie: zo werken MijnHuiszaken en Woonprijs samen (7 minuten).")
 
 
 def MHZ_VIDEO(pg):
@@ -3811,6 +3819,13 @@ def render_mijnhuiszaken():
     <p>Eenmalig inrichten: € 350,-</p>
     <p><a class="btn-out cta" href="{MHZ_URL}tarieven/" target="_blank" rel="noopener">Account aanvragen</a></p></div>
   <p class="mhz-tip">Tip: combineer MijnHuiszaken met de <a href="{pg.rel("websitetools")}">websitetools</a> op je eigen website. Bezoekers rekenen eerst zelf, zoeken daarna woningen in MijnHuiszaken, en jij blijft in beide stappen in beeld.</p>
+  <div class="mhz-duo" id="woonprijs">
+    <div><h2 class="wth">Nieuw: Woonprijs in MijnHuiszaken</h2>
+      <p>Woonprijs is geïntegreerd in MijnHuiszaken. Met de knop <strong>Check deze woning</strong> vraagt je klant rechtstreeks vanuit een woning in MijnHuiszaken een complete woninganalyse aan: woningwaarde, funderingsrisico's, verduurzamingsmogelijkheden, biedstrategie en buurtinformatie, voor € 2,99 per analyse.</p>
+      <p>Met <strong>Woonprijs Business</strong> bied je als advieskantoor deze analyses gratis aan je klanten aan en zie je in je eigen dashboard welke woningen ze onderzoeken. Zo neem je op het juiste moment zelf het initiatief.</p>
+      <p class="btn-row"><a class="btn-out cta" href="{pg.rel("partners/woonprijs")}">Meer over Woonprijs</a> <a class="btn-out" href="https://www.woonprijs.nl/business" target="_blank" rel="noopener">Woonprijs Business ↗</a></p></div>
+    <figure><img src="{pg.rel("bronnen/woonprijs/woonprijs-mijnhuiszaken-live.webp")}" alt="We zijn live: Woonprijs nu geïntegreerd in MijnHuiszaken, Check deze woning voor € 2,99" loading="lazy"></figure>
+  </div>
   <h2 class="wth">Veelgestelde vragen</h2>
   {faq_html}
   <script type="application/ld+json">{faq_ld}</script>
