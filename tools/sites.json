@@ -2239,7 +2239,8 @@
    ]
   ],
   "logo": "bronnen/sites/logo-creditlife-nl.webp",
-  "titel": "Credit Life: arbeidsongeschiktheid en woonlasten verzekeren"
+  "titel": "Credit Life: arbeidsongeschiktheid en woonlasten verzekeren",
+  "niet_in_overzicht": true
  },
  {
   "slug": "dennes-roes-nl",

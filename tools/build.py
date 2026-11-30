@@ -3579,7 +3579,7 @@ def render_sites():
            f'<img src="{pg.rel(s.get("logo") or s["afbeelding"])}" alt="" loading="lazy"></a>' if (s.get("logo") or s.get("afbeelding")) else "")
         + f'<h3><a href="{pg.rel("sites/" + s["slug"])}">{esc(s["naam"])}</a></h3><p>{esc(s["ondertitel"])}</p>'
         f'<p class="sitebtn"><a class="btn-out cta" href="{pg.rel("sites/" + s["slug"])}" aria-label="Meer info over {esc(s["naam"])}">Meer info</a></p></div>'
-        for s in sorted(lijst, key=lambda x: x["naam"].lower()))
+        for s in sorted((x for x in lijst if not x.get("niet_in_overzicht")), key=lambda x: x["naam"].lower()))
     body = f"""{crumbs(pg, [("Handige websites", None)])}
 <main class="subpage mhz"><div class="wrap">
   <h1>Handige websites</h1>
