@@ -1502,7 +1502,7 @@ def render_search(pages, cats):
                         "x": "finrust " + v["t"]})
     pvf = os.path.join(SRC, "procesversneller.html")
     if os.path.exists(pvf):
-        pv = open(pvf, encoding="utf8").read()
+        pv = pv_invullen(open(pvf, encoding="utf8").read())
         pv = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", pv, flags=re.S)
         idx.append({"t": "Proces-versneller: alles op een rij", "h": "procesversneller/index.html", "c": "Proces-versneller", "k": "kennisbank",
                     "x": re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", pv)))[:200000] + " procesversneller ockto brondata"})
@@ -2517,13 +2517,38 @@ def render_trainingen():
                                "Trainingen voor eBlinqx, Adviesbox en Financiële Planner bij de Blinqx Academy."))
 
 
+def pv_invullen(doc):
+    """Vult in bronnen/procesversneller.html de versie en de tabel 'stukken per geldverstrekker' in uit
+    bronnen/procesversneller-stukken.json (dagelijks bijgewerkt door tools/pv_stukken_sync.py)."""
+    f = os.path.join(SRC, "procesversneller-stukken.json")
+    if not os.path.exists(f):
+        return doc
+    d = json.load(open(f, encoding="utf8"))
+    v = date.fromisoformat(d["versie"])
+    kort = {"kopie paspoort of ID-kaart": "ID", "bewijs inschrijving beëindiging huwelijk/partnerschap": "scheidingsbewijs", "werkgeversverklaring": "WGV",
+            "uitkeringsspecificatie": "uitkeringsspecificatie", "pensioenoverzicht": "pensioenoverzicht", "saldobiljet hypotheek": "saldobiljet hypotheek",
+            "UWV verzekeringsbericht": "UWV-verzekeringsbericht", "WOZ-beschikking": "WOZ-beschikking", "overzicht DUO": "DUO", "recente IB-aangifte": "IB-aangifte",
+            "saldo/bewijs eigen middelen": "eigen middelen", "salarisstrook": "salarisstrook", "taxatierapport": "taxatierapport"}
+    rijen = []
+    for g in d["geldverstrekkers"]:
+        st = [kort[x] + ("*" if x in g["bestaande_klanten"] else "") + ("**" if x in g["eigen_bijdrage_pensioen"] else "") for x in g["stukken"]]
+        st = ", ".join(st)
+        st = st[:1].upper() + st[1:]
+        if not g["procesversneller"]:
+            st += " — <strong>geen brondata via de Procesversneller</strong>"
+        n = len(g["stukken"])
+        rijen.append(f' <tr><td>{esc(g["partij"])}</td><td class="num">{n}{" ⚠" if g["aantal_bron"] != n else ""}</td><td>{st}</td></tr>')
+    return (doc.replace("{{PV_VERSIE}}", fmt_date(v)).replace("{{PV_VERSIE_KORT}}", v.strftime("%-d-%-m-%Y"))
+            .replace("{{PV_TABEL}}", "\n".join(rijen)))
+
+
 def render_procesversneller():
     """Procesversneller-uitleg (bronnen/procesversneller.html, eigen opmaak) als losse pagina met een terugbalk."""
     f = os.path.join(SRC, "procesversneller.html")
     if not os.path.exists(f):
         return
     pg = Page("procesversneller")
-    doc = open(f, encoding="utf8").read()
+    doc = pv_invullen(open(f, encoding="utf8").read())
     # links naar de oude supportsite -> deze site (absoluut, zodat ze ook in de afgedrukte brochure werken)
     doc = re.sub(r"https://support\.fasterforward\.nl/((?:kennisbank/)?[a-z0-9-]+/)",
                  lambda m: SITE_URL + m.group(1) if os.path.isdir(os.path.join(ROOT, m.group(1))) else m.group(0), doc)

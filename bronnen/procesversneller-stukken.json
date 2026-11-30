@@ -1,5 +1,5 @@
 {
- "versie": "2026-10-16",
+ "versie": "2026-11-05",
  "bron": "Stukkenlijst hypotheekverstrekkers (brondataleverancier Procesversneller), versie 16 oktober 2026",
  "documenten": [
   "kopie paspoort of ID-kaart",
@@ -203,11 +203,12 @@
     "uitkeringsspecificatie",
     "pensioenoverzicht",
     "saldobiljet hypotheek",
+    "UWV verzekeringsbericht",
     "salarisstrook"
    ],
    "bestaande_klanten": [],
    "eigen_bijdrage_pensioen": [],
-   "aantal_bron": 7
+   "aantal_bron": 8
   },
   {
    "partij": "Knab",
