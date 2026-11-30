@@ -498,6 +498,125 @@
   "zoekwoorden": "hypotheekcijfer hypotheekcheck betaalbaarheid aflossingsvrij klantbeheer leennormen 2027 life events pensioen renteaftrek"
  },
  {
+  "slug": "hypotheekonderzoek-nl",
+  "naam": "Hypotheekonderzoek.nl",
+  "url": "https://hypotheekonderzoek.nl/",
+  "ondertitel": "Het onderzoeksbureau van Blinqx: marktinformatie voor geldverstrekkers, ORV-verzekeraars, garantiepartijen en adviespraktijken",
+  "tekst": [
+   "Hypotheekonderzoek.nl™ is een activiteit van Blinqx. Een groot deel van de Nederlandse hypotheekadviseurs werkt met de hypotheekadviessoftware en Blinqx Connect CRM. Daardoor is er direct inzicht in berekeningen, aanvragen en passeringen in het intermediaire kanaal. Het onderzoeksteam maakt daar stuurinformatie van: een eenmalig rapport, doorlopend inzicht of onderzoek op maat, inclusief data voor ESG-rapportage.",
+   "Doel: dé plek waar je alles vindt over de hypotheekmarkt, met benchmarkonderzoek per maand, per adviespraktijk en per klantprofiel, altijd afgezet tegen de markt."
+  ],
+  "secties": [
+   [
+    "Voor wie?",
+    [
+     "Geldverstrekkers: marktaandeel in hypotheekaanvragen, de trend door het jaar en het aandeel bij elke adviespraktijk.",
+     "ORV-verzekeraars: aandeel in overlijdensrisicoverzekeringen bij hypotheekaanvragen, met het klantprofiel per kantoor.",
+     "Garantiepartijen: hoe een borgings- of garantieportefeuille, zoals die van NHG, is opgebouwd naar leeftijd, huishouden, energielabel en taxatievorm, tegenover de markt.",
+     "Adviespraktijken: trends en prestaties van het eigen kantoor, aanvragen per maand en per aanbieder, en de vergelijking met de markt."
+    ]
+   ],
+   [
+    "Kerngetal: conversie in het advies",
+    [
+     "Hoe vaak een aanbieder wordt doorgerekend (berekening), hoe vaak dat leidt tot een aanvraag, en hoe vaak die aanvraag passeert. Elke maand, per segment en per adviespraktijk, tegenover de markt."
+    ]
+   ],
+   [
+    "Onderwerpen",
+    [
+     "Commercieel en distributie, klant en doelgroep, product en prijs (gepubliceerde rente tegenover de marktbandbreedte), risico en portefeuille (LTV, loan-to-income, NHG), ESG en regelgeving (energielabels, Pillar 3, EBA- en DNB-rapportage), pijplijn, uitval en normen, voorwaarden en het oordeel van adviseurs.",
+     "Ook rond het hele dossier: bestaande klanten en oversluiten, bankgaranties, inkomen via brondata met de Procesversneller in eBlinqx, en ondernemers.",
+     "Eigen onderzoeksvraag? Via het formulier op de website; het onderzoeksteam laat binnen vijf werkdagen weten of en hoe de vraag kan worden beantwoord."
+    ]
+   ],
+   [
+    "Aanvullend op publieke bronnen",
+    [
+     "DNB en het Kadaster publiceren cijfers over de hypotheekmarkt als geheel. Hypotheekonderzoek.nl gaat een niveau dieper: per partij, per adviespraktijk en per klantprofiel, en ook wat er vóór de aanvraag gebeurt."
+    ]
+   ],
+   [
+    "Privacy, mededinging en onafhankelijkheid",
+    [
+     "Alle analyses zijn geaggregeerd, gaan over het adviesnetwerk van Blinqx en zijn niet herleidbaar tot individuele consumenten of adviseurs. Afnemers zien hun eigen positie, nooit cijfers van individuele concurrenten; vergelijkingsgroepen bestaan uit minstens vijf partijen en rentes worden alleen als bandbreedte en achteraf getoond.",
+     "Het onderzoeksteam staat los van de commerciële afdelingen; methodologie en publicaties worden getoetst door de privacy officer en de compliance officer. De cijfers gaan over het intermediaire kanaal en het Blinqx-netwerk en zijn niet zonder meer representatief voor de hele Nederlandse markt (zie de methodologie)."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Voorbeeldrapport geldverstrekker",
+    "https://hypotheekonderzoek.nl/voorbeeldrapport.html"
+   ],
+   [
+    "Voorbeeldrapport ORV-verzekeraar",
+    "https://hypotheekonderzoek.nl/voorbeeldrapport-orv.html"
+   ],
+   [
+    "Methodologie",
+    "https://hypotheekonderzoek.nl/methodologie.html"
+   ],
+   [
+    "Over ons",
+    "https://hypotheekonderzoek.nl/over-ons.html"
+   ],
+   [
+    "Whitepaper",
+    "https://hypotheekonderzoek.nl/whitepaper.html"
+   ],
+   [
+    "Regelgeving en ESG",
+    "https://hypotheekonderzoek.nl/regelgeving.html"
+   ],
+   [
+    "Onderzoek bieden zonder voorbehoud",
+    "https://hypotheekonderzoek.nl/onderzoek-bieden-zonder-voorbehoud.html"
+   ],
+   [
+    "AI-onderzoek",
+    "https://hypotheekonderzoek.nl/ai-onderzoek.html"
+   ],
+   [
+    "Offerte aanvragen",
+    "https://hypotheekonderzoek.nl/#offerte"
+   ]
+  ],
+  "contact": {
+   "naam": "Jeroen Oversteegen",
+   "rol": "Blinqx Verzekering & Hypotheek",
+   "intro": "Vragen over Hypotheekonderzoek.nl, een rapport of een eigen onderzoeksvraag? Neem contact op met Jeroen Oversteegen.",
+   "telefoon": "06 21 24 72 57",
+   "email": "jeroen.oversteegen@blinqx.tech",
+   "foto": "bronnen/team/jeroen-oversteegen.webp"
+  },
+  "zoekwoorden": "hypotheekonderzoek marktonderzoek marktinformatie marktaandeel benchmark geldverstrekker orv-verzekeraar garantiepartij nhg conversie passering esg pillar 3 hypotheekmonitor onderzoeksbureau",
+  "gerelateerd": [
+   [
+    "sites/hypotheekcijfer-nl",
+    "Hypotheekcijfer.nl"
+   ],
+   [
+    "sites/orv-api-nl",
+    "ORV-API.nl"
+   ],
+   [
+    "sites/hypotheekrente-api-nl",
+    "Hypotheekrente-api.nl"
+   ],
+   [
+    "sites/nhg-nl",
+    "NHG"
+   ],
+   [
+    "sites/hdn-nl",
+    "HDN"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/hypotheekonderzoek-nl.webp",
+  "titel": "Hypotheekonderzoek.nl: marktinformatie over de hypotheekmarkt"
+ },
+ {
   "slug": "pensioencijfer-nl",
   "naam": "Pensioencijfer.nl",
   "url": "https://www.pensioencijfer.nl/",
