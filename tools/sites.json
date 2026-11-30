@@ -275,6 +275,108 @@
   "afbeelding": "bronnen/mijnhuiszaken/image-dashboard.webp"
  },
  {
+  "slug": "toolsvoorvastgoed-nl",
+  "naam": "Toolsvoorvastgoed.nl",
+  "url": "https://www.toolsvoorvastgoed.nl/",
+  "ondertitel": "Slimme online tools voor makelaars, hypotheekadviseurs en andere vastgoedprofessionals",
+  "tekst": [
+   "Toolsvoorvastgoed.nl bundelt online tools voor vastgoedprofessionals: een online klantdossier (MijnHuiszaken), software om vastgoed te beheren en te publiceren (Yes-co), hypotheekrekentools voor je eigen website en geautomatiseerde woningwaarderapporten.",
+   "Toolsvoorvastgoed is een initiatief van Yes-co en de Nationale Hypotheekbond."
+  ],
+  "secties": [
+   [
+    "Online klantdossier: MijnHuiszaken",
+    [
+     "Je nodigt je klant per mail uit voor een eigen, beveiligde MijnHuiszaken-omgeving. Daar zoekt de klant realtime in het volledige Nederlandse woningaanbod, met meldingen bij passend aanbod, en maakt hij hypotheekberekeningen met actuele rentes.",
+     "Gratis voor de klant, exclusief voor jou en je hypotheekadviseur; leads uitwisselen tussen makelaar en adviseur; de klant kan direct contact opnemen of losse diensten afnemen, zoals een waarderapport of een uittreksel van de hypotheekakte."
+    ]
+   ],
+   [
+    "Vastgoed publiceren met Yes-co",
+    [
+     "Objecten en relaties beheren en met één druk op de knop publiceren naar Funda, Jaap, Huislijn, Pararius of je eigen website.",
+     "Wizard voor koop- en huurovereenkomsten, ingebouwde Wwft-checks en digitaal ondertekenen; geschikt voor verkoop, verhuur, aankoop, aanhuur, nieuwbouw, bestaande bouw en bedrijfs-onroerend goed, voor NVM-, VastgoedPRO-, VBO- en ongebonden makelaars."
+    ]
+   ],
+   [
+    "Rekentools voor je website",
+    [
+     "Bereken de maandlasten, Kan ik deze woning kopen?, Duurzaamheidsrapport van je woning, Wat kan ik lenen met mijn huurlasten?, Bereken je maximale hypotheek en Hypotheekrente top 5.",
+     "De tools rekenen met actuele rentes en aanbieders, zijn embedded op iedere website te plaatsen en nodigen de bezoeker altijd uit om contact met jou op te nemen: zo krijg je kansrijke leads."
+    ]
+   ],
+   [
+    "Woningwaarderapport",
+    [
+     "Geautomatiseerde woningwaarderapporten voor je klanten; op de website vraag je gratis een voorbeeldrapport aan."
+    ]
+   ],
+   [
+    "Prijzen",
+    [
+     "Volgens de website (november 2026): Hypotheek toolset € 80 per maand, MijnHuiszaken € 79 per maand, per maand opzegbaar. Kijk voor actuele tarieven op toolsvoorvastgoed.nl/prijzen."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "Hullenbergweg 109, 1101 CL Amsterdam, 036 523 84 55, info@toolsvoorvastgoed.nl."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Online klantdossier",
+    "https://www.toolsvoorvastgoed.nl/online-klantdossier/"
+   ],
+   [
+    "Vastgoed publiceren",
+    "https://www.toolsvoorvastgoed.nl/vastgoed-publiceren/"
+   ],
+   [
+    "Rekentools",
+    "https://www.toolsvoorvastgoed.nl/rekentools/"
+   ],
+   [
+    "Woningwaarderapport",
+    "https://www.toolsvoorvastgoed.nl/woningwaarde-rapport/"
+   ],
+   [
+    "Prijzen",
+    "https://www.toolsvoorvastgoed.nl/prijzen/"
+   ],
+   [
+    "Contact",
+    "https://www.toolsvoorvastgoed.nl/contact/"
+   ]
+  ],
+  "zoekwoorden": "tools voor vastgoed makelaar makelaarssoftware vastgoedprofessional funda publiceren yes-co mijnhuiszaken woningwaarde waarderapport rekentools hypotheektools leads",
+  "gerelateerd": [
+   [
+    "sites/mijnhuiszaken-nl",
+    "MijnHuiszaken.nl"
+   ],
+   [
+    "sites/yes-co-nl",
+    "Yes-co"
+   ],
+   [
+    "sites/hypotheekbond-nl",
+    "Hypotheekbond.nl"
+   ],
+   [
+    "sites/woningcijfer-nl",
+    "Woningcijfer.nl"
+   ],
+   [
+    "websitetools",
+    "Websitetools"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/toolsvoorvastgoed-nl.webp",
+  "titel": "Toolsvoorvastgoed.nl: online tools voor vastgoedprofessionals"
+ },
+ {
   "slug": "hypotheekcijfer-nl",
   "naam": "Hypotheekcijfer.nl",
   "url": "https://hypotheekcijfer.nl/",

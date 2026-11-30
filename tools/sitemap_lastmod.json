@@ -9708,8 +9708,8 @@
 "d": "2026-11-29"
 },
 "sites": {
-"h": "f557dcc0950a8f47",
-"d": "2026-11-29"
+"h": "ce07a14fed9c57dc",
+"d": "2026-11-30"
 },
 "sites/acception-nl": {
 "h": "98dd1b0569cdf93a",
@@ -9886,6 +9886,10 @@
 "sites/toetsinkomenberekenen-nl": {
 "h": "28a134ca673d0d37",
 "d": "2026-11-29"
+},
+"sites/toolsvoorvastgoed-nl": {
+"h": "8fe2cf72868ddd2e",
+"d": "2026-11-30"
 },
 "sites/tulpmakelaars-nl": {
 "h": "c0d6fa4c74e4de91",
