@@ -1288,7 +1288,7 @@ def render_eigen_nieuws():
                                     f'<p class="note"><strong>Deze bijeenkomsten hebben plaatsgevonden</strong> (laatste op {fmt_date(einde)}). Aanmelden is niet meer mogelijk.</p>',
                                     d["html"], flags=re.S))
             d["html"] = re.sub(r"<h2>Kosten en aanmelden</h2>\s*<p>.*?</p>", "", d["html"], flags=re.S)
-        img = (f'<figure class="nieuws-fig"><img src="{pg.rel(d["afbeelding"])}" alt="{esc(d.get("afbeelding_alt", d["titel"]))}"></figure>'
+        img = (f'<figure class="nieuws-fig{" klein" if d.get("afbeelding_klein") else ""}"><img src="{pg.rel(d["afbeelding"])}" alt="{esc(d.get("afbeelding_alt", d["titel"]))}"></figure>'
                if d.get("afbeelding") else "")
         lds = []  # het artikel zelf krijgt Article-gegevens via tools/seo.py
         for e in d.get("events", []):
@@ -3823,8 +3823,9 @@ def render_mijnhuiszaken():
     <div><h2 class="wth">Nieuw: Woonprijs in MijnHuiszaken</h2>
       <p>Woonprijs is geïntegreerd in MijnHuiszaken. Met de knop <strong>Check deze woning</strong> vraagt je klant rechtstreeks vanuit een woning in MijnHuiszaken een complete woninganalyse aan: woningwaarde, funderingsrisico's, verduurzamingsmogelijkheden, biedstrategie en buurtinformatie, voor € 2,99 per analyse.</p>
       <p>Met <strong>Woonprijs Business</strong> bied je als advieskantoor deze analyses gratis aan je klanten aan en zie je in je eigen dashboard welke woningen ze onderzoeken. Zo neem je op het juiste moment zelf het initiatief.</p>
-      <p class="btn-row"><a class="btn-out cta" href="{pg.rel("partners/woonprijs")}">Meer over Woonprijs</a> <a class="btn-out" href="https://www.woonprijs.nl/business" target="_blank" rel="noopener">Woonprijs Business ↗</a></p></div>
-    <figure><img src="{pg.rel("bronnen/woonprijs/woonprijs-mijnhuiszaken-live.webp")}" alt="We zijn live: Woonprijs nu geïntegreerd in MijnHuiszaken, Check deze woning voor € 2,99" loading="lazy"></figure>
+      <p class="btn-row"><a class="btn-out cta" href="{pg.rel("partners/woonprijs")}">Meer over Woonprijs</a> <a class="btn-out" href="https://www.woonprijs.nl/business" target="_blank" rel="noopener">Woonprijs Business ↗</a></p>
+      <p>Meer over MijnHuiszaken: <a href="https://www.mijnhuiszaken.nl" target="_blank" rel="noopener">www.mijnhuiszaken.nl</a> · <a href="{pg.rel("zoeken")}?q=mijnhuiszaken">alles over MijnHuiszaken op deze supportsite</a>.</p></div>
+    <figure class="wp-live"><img src="{pg.rel("bronnen/woonprijs/woonprijs-mijnhuiszaken-live.webp")}" alt="We zijn live: Woonprijs nu geïntegreerd in MijnHuiszaken, Check deze woning voor € 2,99" loading="lazy"></figure>
   </div>
   <h2 class="wth">Veelgestelde vragen</h2>
   {faq_html}
