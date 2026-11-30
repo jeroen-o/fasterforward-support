@@ -1744,6 +1744,7 @@
 - [Hypotheekrente-api.nl](https://support-eblinqx-connect.nl/sites/hypotheekrente-api-nl/): Hypotheekrente-api.nl ontvangt de rentetarieven van banken, verzekeraars en regiepartijen en bundelt ze tot één actueel overzicht.
 - [Hypotheekservicegesprek.nl](https://support-eblinqx-connect.nl/sites/hypotheekservicegesprek-nl/): Via Hypotheekservicegesprek.nl nodigt een hypotheek- of financieel adviseur zijn klant uit voor een vragenlijst.
 - [Klimaatcijfer.nl](https://support-eblinqx-connect.nl/sites/klimaatcijfer-nl/): Klimaatcijfer.nl berekent het klimaatrisico van een woning op basis van postcode en huisnummer.
+- [Levenslangrente.nl](https://support-eblinqx-connect.nl/sites/levenslangrente-nl/): Levenslangrente.nl legt uit hoe een hypotheek met een levenslang vaste rente werkt en zet alle verzilver- en seniorenhypotheken in Nederland naast elkaar.
 - [Looptijdrente.nl](https://support-eblinqx-connect.nl/sites/looptijdrente-nl/): De looptijdrente geeft een veel beter beeld van de totale kosten van een hypotheek gedurende de hele looptijd.
 - [Marketingbieb.nl](https://support-eblinqx-connect.nl/sites/marketingbieb-nl/): Marketingbieb.nl is de marketingbibliotheek van Blinqx Verzekering & Hypotheek voor financieel adviseurs: nieuwsbrieven, campagnes, klanttools en rekentools…
 - [MijnHuiszaken.nl](https://support-eblinqx-connect.nl/sites/mijnhuiszaken-nl/): Op MijnHuiszaken.nl (Mijn Huiszaken) loggen woningzoekers en huiseigenaren in op hun eigen omgeving: het actuele woningaanbod, e-mailalerts, de geschatte…

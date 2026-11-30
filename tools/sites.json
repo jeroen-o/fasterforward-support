@@ -783,6 +783,92 @@
   "titel": "Eindelooptijd.nl: aflossingsvrije hypotheek op de einddatum"
  },
  {
+  "slug": "levenslangrente-nl",
+  "naam": "Levenslangrente.nl",
+  "url": "https://levenslangrente.nl/",
+  "ondertitel": "Hypotheek met een levenslang vaste rente: alle verzilver- en seniorenhypotheken naast elkaar",
+  "tekst": [
+   "Levenslangrente.nl legt uit hoe een hypotheek met een levenslang vaste rente werkt en zet alle verzilver- en seniorenhypotheken in Nederland naast elkaar. De vergelijking komt uit de vergelijkingstool bij het NVHP-thema Verzilveren van de Nederlandse Vereniging van Hypothecair Planners (woningverzilveraar.nl), op basis van de openbare productinformatie en voorwaarden van de aanbieders.",
+   "Handig voor klanten rond of na de AOW-leeftijd die de overwaarde van hun woning willen gebruiken om langer thuis te blijven wonen, en voor adviseurs die snel de voorwaarden per aanbieder willen zien."
+  ],
+  "secties": [
+   [
+    "Hypotheekrente die levenslang vaststaat",
+    [
+     "Voor wie de AOW-leeftijd heeft bereikt (bij sommige aanbieders eerder) bieden een aantal geldverstrekkers een hypotheek met een levenslang vaste rente: zolang je leeft en in de woning woont, verandert de rente niet. Je neemt (een deel van) de overwaarde op, bijvoorbeeld om je huis aan te passen.",
+     "Pluspunten: de rente staat levenslang vast, de lening is aflossingsvrij, de woning blijft van jou, en bij sommige aanbieders mag de bestaande hypotheek blijven lopen of wordt de rente bijgeschreven zodat er geen maandlast is.",
+     "Let op: het inkomen wordt altijd getoetst; wordt de rente bijgeschreven, dan groeit de schuld door rente op rente; garantie tegen een restschuld geven alleen sommige aanbieders; de rente op een aflossingsvrije lening is meestal niet aftrekbaar. Een rentevaste periode van 20 jaar of langer kan voordeliger zijn."
+    ]
+   ],
+   [
+    "Aanbieders met een levenslang vaste rente (stand 26 november 2026)",
+    [
+     "a.s.r. Levensrente hypotheek: rente betalen, vanaf de AOW-leeftijd, tot 50% van de marktwaarde en maximaal € 500.000.",
+     "MUNT Hypotheken Levenslang Zeker Hypotheek: rente betalen, vanaf de AOW-leeftijd, tot 70% van de marktwaarde (50% aflossingsvrij) en maximaal € 1.350.000.",
+     "Vandaag Hypotheken: rente betalen, vanaf 57 jaar, tot 65% van de marktwaarde en maximaal € 750.000.",
+     "Onderlinge Nederland ZilverHuis Hypotheek: rente bijschrijven, vanaf 72 jaar (68 bij één eigenaar), tot 60% van de marktwaarde en maximaal € 250.000."
+    ]
+   ],
+   [
+    "Alle verzilverhypotheken vergelijken",
+    [
+     "De vergelijking bevat ook de Overwaarde Hypotheek van ABN AMRO (eenmalige en maandelijkse opname), de SocioHypotheek, de Verzilverlening van SVn (via gemeente of provincie) en Voorgoed Geregeld van bijBouwe (nog niet verkrijgbaar). Per aanbieder: minimumleeftijd, bestaande hypotheek, maximale hypotheek op basis van de marktwaarde, maximumbedrag, hoe het geld vrijkomt, rentevaste periode, aflosvorm en verhuisregeling, met links naar productinformatie, adviseurssites en rekentools.",
+     "Filter op je eigen situatie (leeftijd, bedrag, woningwaarde en wensen) en zet maximaal drie hypotheken naast elkaar. Daarnaast een overzicht van hoeveel ruimte voor aflossingsvrij de banken nog bieden."
+    ]
+   ],
+   [
+    "Informatie, geen advies",
+    [
+     "Een verzilverhypotheek heeft gevolgen voor het vermogen, de erfgenamen en de mogelijkheden om later te verhuizen of zorg te betalen. Levenslangrente.nl is informatie en geen advies; de offerte en de voorwaarden van de aanbieder zijn leidend. De site verwijst naar een Erkend Hypothecair Planner via de NVHP.",
+     "Ook uitleg over alternatieven zoals sale-and-leaseback, erfpacht en viager, die niet altijd onder financieel toezicht vallen."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Vergelijk alle verzilverhypotheken",
+    "https://levenslangrente.nl/#selectie"
+   ],
+   [
+    "Veelgestelde vragen",
+    "https://levenslangrente.nl/#veelgestelde-vragen"
+   ],
+   [
+    "Zoek een Erkend Hypothecair Planner (NVHP)",
+    "https://www.hypothecairplanner.nl/zoek-een-hypotheekadviseur-voor-het-beste-advies"
+   ],
+   [
+    "Hypotheekrente-overzicht",
+    "https://consumenten.hypotheekbond.nl/rekentools/hypotheekrente-overzicht/"
+   ]
+  ],
+  "zoekwoorden": "levenslangrente levenslang vaste rente verzilveren verzilverhypotheek seniorenhypotheek overwaarde opeethypotheek levensrente hypotheek levenslang zeker zilverhuis sociohypotheek verzilverlening svn aow pensioen nvhp woningverzilveraar",
+  "gerelateerd": [
+   [
+    "partners/hypothecair-planner-nvhp",
+    "Hypothecair planner (NVHP)"
+   ],
+   [
+    "sites/acception-nl",
+    "Acception.nl"
+   ],
+   [
+    "sites/dennes-roes-nl",
+    "Dennes Roes: hypotheek vanaf 52"
+   ],
+   [
+    "sites/eindelooptijd-nl",
+    "Eindelooptijd.nl"
+   ],
+   [
+    "sites/pensioencijfer-nl",
+    "Pensioencijfer.nl"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/levenslangrente-nl.webp",
+  "titel": "Levenslangrente.nl: hypotheek met levenslang vaste rente"
+ },
+ {
   "slug": "pensioencijfer-nl",
   "naam": "Pensioencijfer.nl",
   "url": "https://www.pensioencijfer.nl/",
