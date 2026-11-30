@@ -59,6 +59,10 @@
   ],
   "gerelateerd": [
    [
+    "procesversneller",
+    "Procesversneller: alles op een rij (vragen en antwoorden, besparing)"
+   ],
+   [
     "categorien/uwkluis",
     "Kennisbank: UwKluis / Online klantportaal"
    ],
@@ -68,7 +72,24 @@
    ]
   ],
   "afbeelding": "bronnen/sites/uwkluis-nl.webp",
-  "logo": "bronnen/sites/logo-uwkluis-nl.webp"
+  "logo": "bronnen/sites/logo-uwkluis-nl.webp",
+  "secties": [
+   [
+    "Procesversneller: brondata via UwKluis",
+    [
+     "Met de Procesversneller (Blinqx Ockto) haalt je klant zijn gegevens op bij officiële bronnen: hij logt in met DigiD, via de Ockto-app of in de browser, en bepaalt zelf of hij de gegevens deelt.",
+     "De gevalideerde brongegevens komen beveiligd in het online klantportaal (UwKluis) terecht. Jij laadt ze daarna met een paar klikken in eBlinqx, direct bruikbaar voor de hypotheekinventarisatie en financiële planning.",
+     "Eén brondataleverancier, volledig geïntegreerd in je software; brondata blijft 90 dagen bruikbaar voor een aanvraag. Minder stukken opvragen, minder handmatig werk en een snellere doorloop bij de geldverstrekker."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Procesversneller: bepaal jouw besparing",
+    "https://verzekeringhypotheek.blinqx.tech/oplossingen/procesversneller"
+   ]
+  ],
+  "zoekwoorden": "uwkluis klantportaal online klantportaal procesversneller ockto brondata digid"
  },
  {
   "slug": "veiligophalen-nl",
