@@ -592,3 +592,7 @@ footer .voet-merk{display:flex;flex-direction:column;gap:10px}footer .voet-merk 
 .pvs-kort{background:#F7F8FA;border:1px solid #E3E8EE;padding:4px 18px 8px;margin:14px 0}.pvs-kort h2{font-size:18px;margin:12px 0 6px}.pvs-kort li{margin:4px 0}.pvs-bijgewerkt{font-size:13px;color:#5B6573;margin:6px 0}.pvs-fig{margin:16px 0}.pvs-fig img{width:100%;height:auto;border:1px solid #E3E8EE}.pvs-fig figcaption{font-size:13px;color:#5B6573}.pvs-faq{border-bottom:1px solid #E3E8EE;padding:8px 0}.pvs-faq summary{font-weight:600;cursor:pointer}
 .wp-fig{margin:14px 0}.wp-fig img{max-width:min(100%,460px);height:auto;border:1px solid #E3E8EE;display:block}.wp-fig.breed img{max-width:min(100%,720px)}.wp-fig figcaption{font-size:13px;color:#5B6573}
 .nieuws-fig.klein img{max-width:min(100%,400px)}.wp-live img{max-width:min(100%,380px);height:auto;display:block;margin:0 auto}
+.btn-out.btn-zoek{width:auto;min-height:50px;height:auto;padding:10px 22px;gap:10px;font-size:16px;font-weight:600;text-align:center;line-height:1.3;background:#fff;border:2px solid #000;color:#000}
+.btn-out.btn-zoek .ic{width:20px;height:20px;flex:none}
+.btn-out.btn-zoek:hover{background:#000;color:var(--yellow)}
+.btn-out.btn-zoek:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
