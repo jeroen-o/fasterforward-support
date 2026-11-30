@@ -55,6 +55,7 @@
 - [Banking & Insurance](https://support-eblinqx-connect.nl/banking-insurance/): Oplossingen en financiële API's van Blinqx voor banken, geldverstrekkers en verzekeraars: Hypotheekcijfer.nl, Pensioencijfer.nl, Renteadministratie.nl, de…
 - [AdviesCoach](https://support-eblinqx-connect.nl/adviescoach/): AdviesCoach in eBlinqx Hypotheekadvies: automatisch klantprofiel, ComplianceScan tijdens het advies en een klantspecifieke adviessamenvatting.
 - [Procesversneller: alles op een rij](https://support-eblinqx-connect.nl/procesversneller/): Hoe werkt de Procesversneller in eBlinqx: brondata ophalen via Ockto, wat het je kantoor oplevert en antwoorden op veelgestelde vragen.
+- [Procesversneller: welke stukken vervallen per geldverstrekker?](https://support-eblinqx-connect.nl/procesversneller/stukken-per-geldverstrekker/): Per geldverstrekker welke stukken vervallen als je klant brondata aanlevert via de Procesversneller in eBlinqx. Stand 16 oktober 2026: 29 geldverstrekkers.
 
 ## Over Blinqx
 

@@ -274,7 +274,7 @@ def uitvoeren(root, site_url, overslaan=("bronnen", "tools", "assets", ".github"
             rest = rest.replace(main, nieuw_main, 1)
             # eigen deelafbeelding voor video-, websites-, partner- en productpagina's
             if 'class="nieuws-fig"' in nieuw_main or u in ("sites", "partners", "adviescoach") or u.startswith(("video/", "sites/", "partners/", "finrust/", "adviesbox-classic/", "adviesbox-online/", "hypotheekadvies-helpcenter/", "finconnect/", "finly/", "banking-insurance", "adviescoach", "mijnhuiszaken", "yes-co", "tools-voor-vastgoed",
-                             "woningwaarderapport", "actiefbeheerscan", "hypotheekrente-app", "finly-crm", "demo-kantoor", "websitetools")):
+                             "woningwaarderapport", "actiefbeheerscan", "hypotheekrente-app", "finly-crm", "demo-kantoor", "websitetools", "procesversneller/")):
                 eerste = re.search(r'<(?:img[^>]*\ssrc|video[^>]*\sposter)="(?!https?:|//)([^"]+\.(?:webp|jpe?g|png))"', nieuw_main)
                 if eerste:
                     bron = os.path.normpath(os.path.join(os.path.dirname(os.path.relpath(f, root)), eerste.group(1))).replace(os.sep, "/")

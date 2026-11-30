@@ -2621,6 +2621,41 @@ def render_pv_stukken():
                       f'zijn aangevinkt. Controleer bij twijfel de acceptatievoorwaarden van {esc(g["partij"])}.</p>')
         return f'<section class="pvs-gv" id="{slug(g["partij"])}"><h3>{esc(g["partij"])}</h3>{tekst}</section>'
     tel = {x: sum(1 for g in ok if x in g["stukken"]) for x in docs}
+    maxn = max(len(g["stukken"]) for g in ok)
+    top9 = [g["partij"] for g in ok if len(g["stukken"]) == maxn]
+    faq = [("Wat is de Procesversneller?",
+            "De Procesversneller in eBlinqx laat je klant zijn gegevens digitaal aanleveren: hij logt in met DigiD, haalt zijn gegevens op bij officiële bronnen en deelt ze zelf. De brongegevens komen beveiligd in het klantportaal (UwKluis) en de adviseur laadt ze met een paar klikken in eBlinqx."),
+           ("Welke geldverstrekkers accepteren brondata via de Procesversneller?",
+            f"Volgens het stukkenoverzicht van {versie} accepteren {len(ok)} van de {len(gv)} geldverstrekkers brondata via de Procesversneller: " + ", ".join(g["partij"] for g in ok) + "."),
+           ("Welk document vervalt het vaakst?",
+            f"Het pensioenoverzicht ({tel['pensioenoverzicht']} geldverstrekkers), gevolgd door de werkgeversverklaring ({tel['werkgeversverklaring']}) en de kopie van het paspoort of de ID-kaart ({tel['kopie paspoort of ID-kaart']})."),
+           ("Bij welke geldverstrekkers vervallen de meeste stukken?",
+            f"Bij {', '.join(top9)}: daar vervallen {maxn} stukken."),
+           ("Hoe actueel is dit overzicht?",
+            f"Dit overzicht is gebaseerd op het stukkenoverzicht van {versie} en wordt bijgewerkt als er een nieuwe versie is. Er kunnen geen rechten aan worden ontleend; toets altijd de actuele acceptatievoorwaarden van de geldverstrekker.")]
+    faq_gv = []
+    for g in gv:
+        namen = [PV_DOC[x][0].lower() if i else PV_DOC[x][0] for i, x in enumerate(g["stukken"])]
+        lijst = ", ".join(namen[:-1]) + (" en " if len(namen) > 1 else "") + namen[-1]
+        faq_gv.append((f'Welke stukken vervallen bij {g["partij"]} met de Procesversneller?',
+                       (f'Bij {g["partij"]} vervallen {len(g["stukken"])} {"stuk" if len(g["stukken"]) == 1 else "stukken"} als de klant brondata aanlevert via de Procesversneller: {lijst}.'
+                        if g["procesversneller"] else
+                        f'{g["partij"]} accepteert volgens het stukkenoverzicht van {versie} (nog) geen brondata via de Procesversneller; de klant levert de documenten zelf aan.')))
+    from html import escape as _e
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "@id": SITE_URL + "procesversneller/stukken-per-geldverstrekker/#artikel",
+         "headline": "Procesversneller: welke stukken vervallen per geldverstrekker?",
+         "description": f"Per geldverstrekker welke stukken vervallen met brondata via de Procesversneller in eBlinqx (stand {versie}).",
+         "image": SITE_URL + "bronnen/procesversneller/stukken-overzicht.jpg", "inLanguage": "nl-NL",
+         "datePublished": "2026-11-30", "dateModified": max(d["versie"], "2026-11-30"),
+         "author": {"@type": "Organization", "name": "Blinqx Verzekering & Hypotheek", "url": "https://verzekeringhypotheek.blinqx.tech/"},
+         "publisher": {"@type": "Organization", "name": "Blinqx Verzekering & Hypotheek", "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/og-blinqx-vh.png"}},
+         "about": [{"@type": "Thing", "name": "Brondata"}, {"@type": "Thing", "name": "Hypotheekaanvraag"}, {"@type": "SoftwareApplication", "name": "Procesversneller", "applicationCategory": "BusinessApplication"}],
+         "mentions": [{"@type": "Organization", "name": g["partij"]} for g in gv],
+         "mainEntityOfPage": SITE_URL + "procesversneller/stukken-per-geldverstrekker/"},
+        {"@type": "FAQPage", "@id": SITE_URL + "procesversneller/stukken-per-geldverstrekker/#faq",
+         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq + faq_gv]}]}
+    faq_html = "".join(f"<details class=\"pvs-faq\"><summary>{_e(q)}</summary><p>{_e(a)}</p></details>" for q, a in faq)
     top = sorted(docs, key=lambda x: -tel[x])[:4]
     body = f"""{crumbs(pg, [("Procesversneller", "procesversneller"), ("Stukken per geldverstrekker", None)])}
 <main class="subpage pvs"><div class="wrap">
@@ -2629,6 +2664,14 @@ def render_pv_stukken():
   <p>Stand van het stukkenoverzicht van <strong>{versie}</strong>: {len(gv)} geldverstrekkers, waarvan {len(ok)} brondata via de Procesversneller accepteren.
   Het vaakst vervallen het pensioenoverzicht ({tel["pensioenoverzicht"]}×), de werkgeversverklaring ({tel["werkgeversverklaring"]}×) en de kopie van het paspoort of de ID-kaart ({tel["kopie paspoort of ID-kaart"]}×).</p>
   <p class="pvs-let">Aan dit overzicht kunnen geen rechten worden ontleend. Geldverstrekkers breiden het gebruik van brondata uit; het overzicht wordt maandelijks bijgewerkt. Toets altijd de actuele acceptatievoorwaarden van de geldverstrekker.</p>
+  <div class="pvs-kort"><h2>In het kort</h2><ul>
+    <li>{len(ok)} van de {len(gv)} geldverstrekkers in het overzicht accepteren brondata via de Procesversneller en laten daarop stukken vervallen; {", ".join(g["partij"] for g in gv if not g["procesversneller"]) or "geen"} (nog) niet.</li>
+    <li>De meeste stukken vervallen bij {" en ".join(", ".join(top9[:-1]) and [", ".join(top9[:-1]), top9[-1]] or top9)} ({maxn} stukken).</li>
+    <li>Het pensioenoverzicht vervalt bij {tel["pensioenoverzicht"]} geldverstrekkers, de werkgeversverklaring bij {tel["werkgeversverklaring"]} en de kopie van het paspoort of de ID-kaart bij {tel["kopie paspoort of ID-kaart"]}.</li>
+    <li>Brondata blijft 90 dagen bruikbaar voor een aanvraag en gaat bij de HDN-aanvraag automatisch mee naar de geldverstrekker.</li>
+  </ul><p class="pvs-bijgewerkt">Bijgewerkt op basis van het stukkenoverzicht van <time datetime="{d["versie"]}">{versie}</time>.</p></div>
+  <figure class="pvs-fig"><img src="{pg.rel("bronnen/procesversneller/stukken-overzicht.webp")}" alt="Staafdiagram: aantal stukken dat per geldverstrekker vervalt met brondata via de Procesversneller, stand {versie}" width="1200" height="630" loading="lazy">
+    <figcaption>Aantal stukken dat per geldverstrekker vervalt met brondata via de Procesversneller (stand {versie}).</figcaption></figure>
   <p class="btn-row"><a class="btn-out" href="{pg.rel("procesversneller")}">← Alles over de Procesversneller</a> <button type="button" class="btn-out" onclick="window.print()">Afdrukken</button></p>
   <h2 class="wth">Overzicht</h2>
   <div class="pvs-scroll"><table class="pvs-tabel">
@@ -2638,6 +2681,9 @@ def render_pv_stukken():
   <h2 class="wth">Per geldverstrekker</h2>
   <p class="pvs-snel">{" · ".join(f'<a href="#{slug(g["partij"])}">{esc(g["partij"])}</a>' for g in gv)}</p>
   {"".join(blok(g) for g in gv)}
+  <h2 class="wth">Veelgestelde vragen</h2>
+  {faq_html}
+  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <h2 class="wth">Vragen?</h2>
   <p>Wil je weten hoe de Procesversneller in jouw kantoor werkt? Neem contact op met je accountmanager of mail <a href="mailto:relatie-vh@blinqx.tech">relatie-vh@blinqx.tech</a>. Lees ook <a href="{pg.rel("procesversneller")}">Procesversneller: alles op een rij</a> en de <a href="{pg.rel("sites/uwkluis-nl")}">uitleg over UwKluis</a>.</p>
 </div></main>"""
@@ -4769,7 +4815,8 @@ def main():
         ("Start", ["", "kennisbank", "contact", "zoeken"]),
         ("Partners", ["partners"] + sorted(u for u in info if u.startswith("partners/"))),
         ("Productinformatie", ["websitetools", "mijnhuiszaken", "yes-co", "tools-voor-vastgoed", "woningwaarderapport",
-                               "actiefbeheerscan", "hypotheekrente-app", "finly-crm", "demo-kantoor", "banking-insurance", "adviescoach", "procesversneller"]),
+                               "actiefbeheerscan", "hypotheekrente-app", "finly-crm", "demo-kantoor", "banking-insurance", "adviescoach", "procesversneller",
+                               "procesversneller/stukken-per-geldverstrekker"]),
         ("Over Blinqx", ["historie", "brochures", "waar-kan-ik-terecht"]),
         ("Kennisbanken per product", ["kennisbanken"] + [c["pad"] for c in HELPCENTERS]),
         *[(hc_titel(c), [u for u in (c["pad"] + "/" + a["slug"] for a in hc_artikelen(c)) if u in info]) for c in HELPCENTERS],
