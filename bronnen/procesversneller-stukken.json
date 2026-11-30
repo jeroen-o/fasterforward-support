@@ -1,0 +1,430 @@
+{
+ "versie": "2026-10-16",
+ "bron": "Stukkenlijst hypotheekverstrekkers (brondataleverancier Procesversneller), versie 16 oktober 2026",
+ "documenten": [
+  "kopie paspoort of ID-kaart",
+  "bewijs inschrijving beëindiging huwelijk/partnerschap",
+  "werkgeversverklaring",
+  "uitkeringsspecificatie",
+  "pensioenoverzicht",
+  "saldobiljet hypotheek",
+  "UWV verzekeringsbericht",
+  "WOZ-beschikking",
+  "overzicht DUO",
+  "recente IB-aangifte",
+  "saldo/bewijs eigen middelen",
+  "salarisstrook",
+  "taxatierapport"
+ ],
+ "geldverstrekkers": [
+  {
+   "partij": "a.s.r.",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "overzicht DUO",
+    "saldo/bewijs eigen middelen",
+    "salarisstrook",
+    "taxatierapport"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 9
+  },
+  {
+   "partij": "ABN AMRO",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek"
+   ],
+   "bestaande_klanten": [
+    "kopie paspoort of ID-kaart",
+    "saldobiljet hypotheek"
+   ],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 5
+  },
+  {
+   "partij": "Aegon",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "werkgeversverklaring",
+    "pensioenoverzicht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 3
+  },
+  {
+   "partij": "Allianz",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "pensioenoverzicht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "Argenta",
+   "procesversneller": true,
+   "stukken": [
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 3
+  },
+  {
+   "partij": "ASN",
+   "procesversneller": true,
+   "stukken": [
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "Attens Hypotheken",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "werkgeversverklaring",
+    "pensioenoverzicht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 3
+  },
+  {
+   "partij": "bijBouwe",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "BLG",
+   "procesversneller": true,
+   "stukken": [
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "Bunq",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "WOZ-beschikking"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 5
+  },
+  {
+   "partij": "Centraal Beheer",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "werkgeversverklaring",
+    "pensioenoverzicht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 3
+  },
+  {
+   "partij": "Florius",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek"
+   ],
+   "bestaande_klanten": [
+    "kopie paspoort of ID-kaart",
+    "saldobiljet hypotheek"
+   ],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 5
+  },
+  {
+   "partij": "Impact Hypotheken",
+   "procesversneller": false,
+   "stukken": [
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "overzicht DUO",
+    "recente IB-aangifte"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 7
+  },
+  {
+   "partij": "ING",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "salarisstrook"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 7
+  },
+  {
+   "partij": "Knab",
+   "procesversneller": true,
+   "stukken": [
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "WOZ-beschikking",
+    "overzicht DUO"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 6
+  },
+  {
+   "partij": "Lloyds Bank",
+   "procesversneller": true,
+   "stukken": [
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "WOZ-beschikking",
+    "overzicht DUO"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 5
+  },
+  {
+   "partij": "Lot Hypotheken",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "overzicht DUO",
+    "recente IB-aangifte",
+    "saldo/bewijs eigen middelen"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 9
+  },
+  {
+   "partij": "Moneyou",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek"
+   ],
+   "bestaande_klanten": [
+    "kopie paspoort of ID-kaart",
+    "saldobiljet hypotheek"
+   ],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 5
+  },
+  {
+   "partij": "Munt Hypotheken",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "UWV verzekeringsbericht",
+    "overzicht DUO"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 7
+  },
+  {
+   "partij": "Neo Hypotheken",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "WOZ-beschikking",
+    "overzicht DUO",
+    "recente IB-aangifte"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 8
+  },
+  {
+   "partij": "NIBC",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "overzicht DUO",
+    "recente IB-aangifte",
+    "saldo/bewijs eigen middelen"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 9
+  },
+  {
+   "partij": "Obvion",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "overzicht DUO"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 6
+  },
+  {
+   "partij": "Rabobank",
+   "procesversneller": true,
+   "stukken": [
+    "werkgeversverklaring",
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht",
+    "WOZ-beschikking"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 4
+  },
+  {
+   "partij": "RegioBank",
+   "procesversneller": true,
+   "stukken": [
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "SNS",
+   "procesversneller": true,
+   "stukken": [
+    "pensioenoverzicht",
+    "UWV verzekeringsbericht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "Syntrus Achmea",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "werkgeversverklaring",
+    "pensioenoverzicht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 3
+  },
+  {
+   "partij": "Triodos Bank",
+   "procesversneller": true,
+   "stukken": [
+    "werkgeversverklaring",
+    "pensioenoverzicht"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 2
+  },
+  {
+   "partij": "Vista Hypotheken",
+   "procesversneller": true,
+   "stukken": [
+    "kopie paspoort of ID-kaart",
+    "bewijs inschrijving beëindiging huwelijk/partnerschap",
+    "werkgeversverklaring",
+    "uitkeringsspecificatie",
+    "pensioenoverzicht",
+    "saldobiljet hypotheek",
+    "overzicht DUO",
+    "salarisstrook"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [
+    "salarisstrook"
+   ],
+   "aantal_bron": 8
+  },
+  {
+   "partij": "Woonnu",
+   "procesversneller": true,
+   "stukken": [
+    "salarisstrook"
+   ],
+   "bestaande_klanten": [],
+   "eigen_bijdrage_pensioen": [],
+   "aantal_bron": 1
+  }
+ ]
+}

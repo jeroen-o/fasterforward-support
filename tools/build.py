@@ -1506,6 +1506,17 @@ def render_search(pages, cats):
         pv = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", pv, flags=re.S)
         idx.append({"t": "Proces-versneller: alles op een rij", "h": "procesversneller/index.html", "c": "Proces-versneller", "k": "kennisbank",
                     "x": re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", pv)))[:200000] + " procesversneller ockto brondata"})
+    pvsf = os.path.join(SRC, "procesversneller-stukken.json")
+    if os.path.exists(pvsf):
+        pvs = json.load(open(pvsf, encoding="utf8"))
+        idx.append({"t": "Procesversneller: welke stukken vervallen per geldverstrekker", "h": "procesversneller/stukken-per-geldverstrekker/index.html",
+                    "c": "Proces-versneller", "k": "kennisbank",
+                    "x": "stukkenlijst stukkenoverzicht stukken vervallen brondata geldverstrekker hypotheekverstrekker procesversneller " + " ".join(g["partij"] for g in pvs["geldverstrekkers"])})
+        for g in pvs["geldverstrekkers"]:
+            sl = re.sub(r"[^a-z0-9]+", "-", g["partij"].lower()).strip("-")
+            idx.append({"t": f'Procesversneller bij {g["partij"]}: welke stukken vervallen met brondata?', "h": f"procesversneller/stukken-per-geldverstrekker/index.html#{sl}",
+                        "c": "Proces-versneller › Stukken per geldverstrekker", "k": "kennisbank",
+                        "x": f'{g["partij"]} brondata stukken vervallen stukkenlijst procesversneller ' + " ".join(PV_DOC[x][0] for x in g["stukken"])})
     wtf = os.path.join(SRC, "websitetools.json")
     if os.path.exists(wtf):
         wt = json.load(open(wtf, encoding="utf8"))
@@ -2544,6 +2555,96 @@ def render_procesversneller():
     doc = re.sub(r"<title>[^<]*</title>", f"<title>{esc(title)} - Blinqx Support</title>\n</head>\n<body>", doc, count=1)
     # deze pagina noemt zelf al beide namen (Online klantportaal / UwKluis): niet automatisch aanvullen
     write("procesversneller", head + doc + "\n</body>\n</html>\n", kluis=False)
+
+
+PV_DOC = {
+    "kopie paspoort of ID-kaart": ("Kopie paspoort of Nederlandse identiteitskaart", "de klant identificeert zich digitaal"),
+    "bewijs inschrijving beëindiging huwelijk/partnerschap": ("Bewijs van inschrijving van de beëindiging van een huwelijk of geregistreerd partnerschap", "uit de Basisregistratie Personen"),
+    "werkgeversverklaring": ("Werkgeversverklaring", "inkomen uit loondienst komt uit de brondata"),
+    "uitkeringsspecificatie": ("Uitkeringsspecificatie", "gegevens over de uitkering komen uit de brondata"),
+    "pensioenoverzicht": ("Pensioenoverzicht", "uit Mijnpensioenoverzicht.nl"),
+    "saldobiljet hypotheek": ("Saldobiljet van de huidige hypotheek", "de lopende hypotheek komt uit de brondata"),
+    "UWV verzekeringsbericht": ("UWV-verzekeringsbericht", "het arbeidsverleden komt rechtstreeks van UWV"),
+    "WOZ-beschikking": ("WOZ-beschikking", "de WOZ-waarde komt uit de brondata"),
+    "overzicht DUO": ("Overzicht studieschuld van DUO", "de studieschuld komt rechtstreeks van DUO"),
+    "recente IB-aangifte": ("Recente aangifte inkomstenbelasting", "uit de vooraf ingevulde gegevens van de Belastingdienst"),
+    "saldo/bewijs eigen middelen": ("Saldo of bewijs van eigen middelen", "rekeningsaldi komen uit de brondata"),
+    "salarisstrook": ("Salarisstrook", "het inkomen komt uit de brondata"),
+    "taxatierapport": ("Taxatierapport", "volgens het stukkenoverzicht niet meer nodig bij deze geldverstrekker"),
+}
+
+
+def render_pv_stukken():
+    """Procesversneller: welke stukken vervallen per geldverstrekker (bronnen/procesversneller-stukken.json), zonder de naam van de
+    brondataleverancier. Overzichtstabel plus per geldverstrekker een uitgeschreven blok (ook los in de zoeker)."""
+    f = os.path.join(SRC, "procesversneller-stukken.json")
+    if not os.path.exists(f):
+        return
+    d = json.load(open(f, encoding="utf8"))
+    pg = Page("procesversneller/stukken-per-geldverstrekker")
+    versie = fmt_date(date.fromisoformat(d["versie"]))
+    gv = d["geldverstrekkers"]
+    docs = d["documenten"]
+    ok = [g for g in gv if g["procesversneller"]]
+    slug = lambda n: re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
+    kort = {"kopie paspoort of ID-kaart": "Paspoort / ID-kaart", "bewijs inschrijving beëindiging huwelijk/partnerschap": "Bewijs einde huwelijk / partnerschap",
+            "UWV verzekeringsbericht": "UWV-verzekerings&shy;bericht", "saldo/bewijs eigen middelen": "Eigen middelen", "recente IB-aangifte": "IB-aangifte",
+            "saldobiljet hypotheek": "Saldobiljet hypotheek", "overzicht DUO": "DUO", "uitkeringsspecificatie": "Uitkerings&shy;specificatie",
+            "werkgeversverklaring": "Werkgevers&shy;verklaring", "pensioenoverzicht": "Pensioen&shy;overzicht", "WOZ-beschikking": "WOZ-beschikking",
+            "salarisstrook": "Salarisstrook", "taxatierapport": "Taxatie&shy;rapport"}
+    kop = "".join(f'<th scope="col" title="{esc(PV_DOC[x][0])}">{kort[x]}</th>' for x in docs)
+
+    def cel(g, x):
+        if x not in g["stukken"]:
+            return "<td></td>"
+        t = "✓" + ("*" if x in g["bestaande_klanten"] else "") + ("**" if x in g["eigen_bijdrage_pensioen"] else "")
+        return f'<td class="ja" title="{esc(PV_DOC[x][0])}">{t}</td>'
+    rijen = "".join(f'<tr{"" if g["procesversneller"] else ' class="pvs-niet"'}><th scope="row"><a href="#{slug(g["partij"])}">{esc(g["partij"])}</a>{"" if g["procesversneller"] else " †"}</th><td class="num">{len(g["stukken"])}</td>'
+                    + "".join(cel(g, x) for x in docs) + "</tr>" for g in gv)
+
+    def blok(g):
+        n = len(g["stukken"])
+        items = "".join(f'<li><strong>{esc(PV_DOC[x][0])}</strong>'
+                        + (" (alleen voor bestaande klanten)" if x in g["bestaande_klanten"] else "")
+                        + (" (als de eigen bijdrage voor het pensioen niet nodig is)" if x in g["eigen_bijdrage_pensioen"] else "")
+                        + f'<span class="pvs-uitleg">: {esc(PV_DOC[x][1])}</span></li>' for x in g["stukken"])
+        if not g["procesversneller"]:
+            tekst = (f'<p><strong>{esc(g["partij"])} accepteert (nog) geen brondata via de Procesversneller.</strong> In het stukkenoverzicht laat '
+                     f'{esc(g["partij"])} alleen stukken vervallen op basis van brondata van een andere brondataleverancier. Voor aanvragen bij '
+                     f'{esc(g["partij"])} levert de Procesversneller dus geen kortere stukkenlijst op; de klant levert de documenten zelf aan.</p>'
+                     f'<p>Ter informatie, bij die andere leverancier vervallen {n} stukken:</p><ul>{items}</ul>')
+        else:
+            tekst = (f'<p>Levert je klant zijn gegevens aan via de Procesversneller, dan vervallen bij {esc(g["partij"])} '
+                     f'<strong>{n} {"stuk" if n == 1 else "stukken"}</strong>. Die hoeft de klant niet meer zelf aan te leveren:</p><ul>{items}</ul>')
+        if g["aantal_bron"] != n:
+            tekst += (f'<p class="pvs-let">Let op: in het bronoverzicht staat bij {esc(g["partij"])} het aantal {g["aantal_bron"]}, terwijl er {n} stukken '
+                      f'zijn aangevinkt. Controleer bij twijfel de acceptatievoorwaarden van {esc(g["partij"])}.</p>')
+        return f'<section class="pvs-gv" id="{slug(g["partij"])}"><h3>{esc(g["partij"])}</h3>{tekst}</section>'
+    tel = {x: sum(1 for g in ok if x in g["stukken"]) for x in docs}
+    top = sorted(docs, key=lambda x: -tel[x])[:4]
+    body = f"""{crumbs(pg, [("Procesversneller", "procesversneller"), ("Stukken per geldverstrekker", None)])}
+<main class="subpage pvs"><div class="wrap">
+  <h1>Procesversneller: welke stukken vervallen per geldverstrekker?</h1>
+  <p class="lead">Levert je klant zijn gegevens digitaal aan via de Procesversneller, dan laten de meeste geldverstrekkers documenten vervallen. Hier zie je per geldverstrekker welke stukken je klant niet meer zelf hoeft aan te leveren.</p>
+  <p>Stand van het stukkenoverzicht van <strong>{versie}</strong>: {len(gv)} geldverstrekkers, waarvan {len(ok)} brondata via de Procesversneller accepteren.
+  Het vaakst vervallen het pensioenoverzicht ({tel["pensioenoverzicht"]}×), de werkgeversverklaring ({tel["werkgeversverklaring"]}×) en de kopie van het paspoort of de ID-kaart ({tel["kopie paspoort of ID-kaart"]}×).</p>
+  <p class="pvs-let">Aan dit overzicht kunnen geen rechten worden ontleend. Geldverstrekkers breiden het gebruik van brondata uit; het overzicht wordt maandelijks bijgewerkt. Toets altijd de actuele acceptatievoorwaarden van de geldverstrekker.</p>
+  <p class="btn-row"><a class="btn-out" href="{pg.rel("procesversneller")}">← Alles over de Procesversneller</a> <button type="button" class="btn-out" onclick="window.print()">Afdrukken</button></p>
+  <h2 class="wth">Overzicht</h2>
+  <div class="pvs-scroll"><table class="pvs-tabel">
+    <thead><tr><th scope="col">Geldverstrekker</th><th scope="col">#</th>{kop}</tr></thead>
+    <tbody>{rijen}</tbody></table></div>
+  <p class="pvs-voet">✓ = vervalt bij gebruik van brondata &nbsp;·&nbsp; * alleen voor bestaande klanten &nbsp;·&nbsp; ** als de eigen bijdrage voor het pensioen niet nodig is &nbsp;·&nbsp; † accepteert (nog) geen brondata via de Procesversneller</p>
+  <h2 class="wth">Per geldverstrekker</h2>
+  <p class="pvs-snel">{" · ".join(f'<a href="#{slug(g["partij"])}">{esc(g["partij"])}</a>' for g in gv)}</p>
+  {"".join(blok(g) for g in gv)}
+  <h2 class="wth">Vragen?</h2>
+  <p>Wil je weten hoe de Procesversneller in jouw kantoor werkt? Neem contact op met je accountmanager of mail <a href="mailto:relatie-vh@blinqx.tech">relatie-vh@blinqx.tech</a>. Lees ook <a href="{pg.rel("procesversneller")}">Procesversneller: alles op een rij</a> en de <a href="{pg.rel("sites/uwkluis-nl")}">uitleg over UwKluis</a>.</p>
+</div></main>"""
+    write("procesversneller/stukken-per-geldverstrekker",
+          layout(pg, "Procesversneller: welke stukken vervallen per geldverstrekker", body, None,
+                 f"Per geldverstrekker welke stukken vervallen als je klant brondata aanlevert via de Procesversneller in eBlinqx. "
+                 f"Stand {versie}: {len(gv)} geldverstrekkers."))
 
 
 MHZ_URL = "https://aansluiten.mijnhuiszaken.nl/"
@@ -4650,6 +4751,7 @@ def main():
     render_partners()
     render_finly()
     render_demokantoor()
+    render_pv_stukken()
     render_sites()
     render_historie()
     render_banking()

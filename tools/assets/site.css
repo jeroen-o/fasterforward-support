@@ -577,3 +577,15 @@ table.wegwijzer th,table.wegwijzer td{display:block;border:0;padding:3px 0;width
 .team .lid{overflow-wrap:anywhere;min-width:0}@media (max-width:480px){.team{grid-template-columns:minmax(0,1fr)}}
 
 footer .voet-merk{display:flex;flex-direction:column;gap:10px}footer .voet-merk img{display:block;width:180px;height:auto}
+
+.pvs .lead{margin-bottom:8px}.pvs-let{background:#FFF8D6;border-left:4px solid var(--yellow);padding:8px 12px;font-size:14px}
+.pvs-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+.pvs-tabel{border-collapse:collapse;font-size:13px;min-width:860px}
+.pvs-tabel th,.pvs-tabel td{border:1px solid #E3E8EE;padding:5px 6px;text-align:center}
+.pvs-tabel tbody th{text-align:left;white-space:nowrap;font-weight:600}
+.pvs-tabel thead th{background:#F7F8FA;vertical-align:bottom;font-size:11.5px;font-weight:600;line-height:1.25;width:62px;min-width:62px;hyphens:manual;overflow-wrap:normal}.pvs-tabel thead th:first-child{width:auto}
+.pvs-tabel td.ja{color:#2E7D5B;font-weight:700}.pvs-tabel td.num{font-weight:700}
+.pvs-voet,.pvs-snel{font-size:13.5px;color:#5B6573}.pvs-snel a{white-space:nowrap}
+.pvs-gv{border-top:1px solid #E3E8EE;padding:6px 0 4px}.pvs-gv h3{margin:12px 0 6px}.pvs-uitleg{color:#5B6573}
+@media print{.pvs .btn-row,.pvs-snel{display:none}.pvs-scroll{overflow:visible}.pvs-tabel{min-width:0;font-size:9px}.pvs-gv{break-inside:avoid}}
+.pvs-tabel tr.pvs-niet td,.pvs-tabel tr.pvs-niet th{color:#8A939E;background:#FAFAFA}
