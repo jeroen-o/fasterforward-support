@@ -861,7 +861,8 @@ def layout(pg, title, body, active=None, description=""):
 {share_block(pg, title, description)}
 <footer>
   <div class="wrap">
-    <span>Copyright © {date.today().year} Blinqx Verzekering &amp; Hypotheek</span>
+    <div class="voet-merk"><a href="https://verzekeringhypotheek.blinqx.tech/" target="_blank" rel="noopener"><img src="{pg.rel('assets/logo-blinqx-vh-wit.webp')}" alt="Blinqx Verzekering &amp; Hypotheek" width="180" height="31" loading="lazy"></a>
+    <span>Copyright © {date.today().year} Blinqx Verzekering &amp; Hypotheek</span></div>
     <nav aria-label="Beleid">
       <a href="{pg.rel('supportbeleid')}">Supportbeleid</a>
       <a href="{pg.rel('opdrachtenbeleid')}">Opdrachtenbeleid</a>
@@ -877,6 +878,7 @@ def layout(pg, title, body, active=None, description=""):
       <a href="{pg.rel('waar-kan-ik-terecht')}">Waar kan ik terecht?</a>
       <a href="{pg.rel('kennisbanken')}">Kennisbanken</a>
       <a href="{pg.rel('brochures')}">Brochures</a>
+      <a href="https://verzekeringhypotheek.blinqx.tech/algemene-leveringsvoorwaarden-en-verwerkersovereenkomsten" target="_blank" rel="noopener">Leveringsvoorwaarden &amp; verwerkers</a>
       <a href="https://verzekeringhypotheek.blinqx.tech/" target="_blank" rel="noopener">eBlinqx website</a>
     </nav>
   </div>
@@ -1534,6 +1536,13 @@ def render_search(pages, cats):
                     idx.append({"t": v["titel"] + (" (Adviesbox)" if "dviesbox" not in v["titel"] else ""), "h": v["url"], "ext": 1,
                                 "c": label + (" › " + v["collectie"] if v.get("collectie") else ""), "k": "overig",
                                 "x": "adviesbox " + (v.get("omschrijving") or "") + " " + v["tekst"] + " " + " ".join(b["naam"] for b in v.get("bijlagen", []))})
+        idx.append({"t": "Algemene leveringsvoorwaarden en verwerkersovereenkomsten Blinqx Verzekering & Hypotheek",
+                    "h": "https://verzekeringhypotheek.blinqx.tech/algemene-leveringsvoorwaarden-en-verwerkersovereenkomsten", "ext": 1,
+                    "c": "eBlinqx website", "k": "overig",
+                    "x": "algemene voorwaarden leveringsvoorwaarden alv verwerkersovereenkomst verwerkersovereenkomsten verwerkers subverwerkers "
+                         "privacy avg privacy statement contract blinqx verzekering hypotheek adviesbox online findata access ockto hyarchis "
+                         "amazon web services microsoft google cloud intercom ockto hippoline qlik snowflake salesforce sfdc twilio flowmailer mailgun brevo sendinblue "
+                         "exact payt younium zoho oneflow signrequest stiply hosting facturatie emailverwerking digitaal ondertekenen"})
         for st in sites_laden():
             idx.append({"t": f"{st['naam']}: {st['ondertitel']}", "h": f"sites/{st['slug']}/index.html", "c": "Handige websites", "k": "kennisbank",
                         "x": st["naam"] + " " + st["naam"].replace(".nl", "").replace(".net", "") + " " + st["url"] + " " + " ".join(st["tekst"])
