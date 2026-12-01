@@ -124,9 +124,9 @@
   else window.addEventListener("load", function () { setTimeout(chat, 800); });
 })();
 
-/* Foto's met de klasse 'wp-fig' (bijv. partnerpagina's): knop 'Bekijk de foto' die de foto groot opent in een pop-in. */
+/* Foto's met de klasse 'wp-fig' of 'nieuws-fig' (partnerpagina's en nieuwsberichten): knop 'Bekijk de foto' die de foto groot opent in een pop-in. */
 (function () {
-  var figs = document.querySelectorAll("figure.wp-fig");
+  var figs = document.querySelectorAll("figure.wp-fig, figure.nieuws-fig");
   if (!figs.length) return;
   var dlg = document.createElement("dialog");
   dlg.className = "fotopop";
