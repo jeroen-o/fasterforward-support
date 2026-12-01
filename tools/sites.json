@@ -2166,23 +2166,36 @@
  },
  {
   "slug": "acception-nl",
-  "naam": "Acception",
+  "naam": "Acception.nl",
   "url": "https://acception.nl/",
-  "ondertitel": "Acceptatievoorwaarden van geldverstrekkers vergelijken, altijd met bron",
+  "ondertitel": "Hypotheekvoorwaarden en acceptatievoorwaarden van geldverstrekkers vergelijken, altijd met bron",
   "tekst": [
-   "Acception zet de acceptatiegidsen, voorwaarden en rentelijsten van 37 Nederlandse geldverstrekkers naast elkaar. Bij elk antwoord zie je uit welk document het komt, welke versie en op welke pagina, met het letterlijke citaat. Zo controleer je in seconden wat anders minuten zoeken kost.",
+   "Acception.nl zet de acceptatiegidsen, hypotheekvoorwaarden en rentelijsten van 37 Nederlandse geldverstrekkers naast elkaar: ruim 2.100 voorwaarden met bron uit bijna 200 documenten, en ruim 5.700 rentes. Bij elk antwoord zie je uit welk document het komt, welke versie en op welke pagina, met het letterlijke citaat. Zo controleer je in seconden wat anders minuten zoeken kost.",
    "Acception is gemaakt voor hypotheekadviseurs en mogelijk gemaakt door Blinqx Verzekering & Hypotheek."
   ],
   "secties": [
    [
     "Wat kun je ermee?",
     [
-     "Vergelijken: voorwaarden en acceptatiecriteria van geldverstrekkers naast elkaar, met de NHG Voorwaarden & Normen 2026 als referentiekolom.",
-     "Keuzehulp en zoeken in bronnen: elk resultaat toont geldverstrekker, document, versie en paginanummer.",
-     "Per doelgroep: starters, doorstromers, verzilveren, ondernemers en zzp, senioren, box 3-beleggers (verhuurhypotheek) en nieuwbouw.",
-     "Rentes en rentes per doelgroep, met per rentevaste periode de laagste rente gemarkeerd, en marktcijfers van HDN.",
-     "Een ORV- en AOV-vergelijker met voorwaarden en acceptatiegrenzen van overlijdensrisico- en arbeidsongeschiktheidsverzekeringen.",
-     "Achtergrond bij de AFM Leidraad Hypotheekadvisering 2026 en de AFM-sectorbrief over acceptatiebeleid."
+     "Vergelijken: zet tot 34 geldverstrekkers naast elkaar op ruim 80 acceptatievoorwaarden, zoals LTV, inkomen, zzp, BKR, onderpand, erfpacht, fundering en de thema's uit de AFM-sectorbrief. Klik op een cel voor het letterlijke citaat.",
+     "Keuzehulp en klantprofiel: beantwoord een paar vragen over de klantsituatie en zie per geldverstrekker welke voorwaarden passen, met bron.",
+     "Geldverstrekkers: per geldverstrekker alle voorwaarden, de gebruikte documenten met versie en een directe link naar het adviseursportaal.",
+     "Rentes: actuele rentes per rentevaste periode, risicoklasse en aflosvorm, gerangschikt, met ingangsdatum en de rentelijst als bron; ook rentes per doelgroep en woonboot-rentes.",
+     "ORV en AOV: voorwaarden en acceptatiegrenzen van overlijdensrisico- en arbeidsongeschiktheidsverzekeringen naast elkaar.",
+     "Marktcijfers van HDN (aanvragen per week, rentevaste periodes, gemiddeld hypotheekbedrag, NHG-aandeel en doorlooptijd) en een bronnenlijst met de versie van elk document."
+    ]
+   ],
+   [
+    "Per doelgroep",
+    [
+     "Starters, doorstromers, verzilveren (alle verzilverhypotheken naast elkaar), ondernemers en zzp, senioren, box 3-beleggers (verhuurhypotheek), nieuwbouw en woonboten: per geldverstrekker met bron."
+    ]
+   ],
+   [
+    "Veelgezochte onderwerpen",
+    [
+     "Aflossingsvrij, BKR, boetevrij aflossen, bouwdepot, echtscheiding, erfpacht, expats en de 30%-regeling, flexibel en variabel inkomen, fundering, gastouder, hulp van ouders, kangoeroewoning, maatwerk en explain, NHG, offerte en kosten, overbrugging, oversluiten, pensioen en alimentatie, PGB-inkomen, starterslening, studieschuld, taxatie, tijdelijke verhuur, tweede woning, verduurzaming en zzp met 1 jaar cijfers.",
+     "Achtergrond bij de NHG Voorwaarden & Normen 2027, NHG per geldverstrekker en de AFM Leidraad Hypotheekadvisering 2026."
     ]
    ],
    [
@@ -2194,6 +2207,10 @@
    ]
   ],
   "gerelateerd": [
+   [
+    "sites/levenslangrente-nl",
+    "Levenslangrente.nl"
+   ],
    [
     "sites/looptijdrente-nl",
     "Looptijdrente.nl"
@@ -2217,7 +2234,34 @@
   ],
   "afbeelding": "bronnen/sites/acception-nl.webp",
   "logo": "bronnen/sites/logo-acception-nl.webp",
-  "titel": "Acception: acceptatievoorwaarden hypotheek vergelijken"
+  "titel": "Acception.nl: hypotheek- en acceptatievoorwaarden vergelijken",
+  "links": [
+   [
+    "Vergelijken",
+    "https://acception.nl/"
+   ],
+   [
+    "Verzilveren",
+    "https://acception.nl/verzilveren/"
+   ],
+   [
+    "Senioren",
+    "https://acception.nl/senioren/"
+   ],
+   [
+    "Ondernemers en zzp",
+    "https://acception.nl/ondernemers/"
+   ],
+   [
+    "NHG Voorwaarden & Normen 2027",
+    "https://acception.nl/nhg-2027/"
+   ],
+   [
+    "AFM Leidraad Hypotheekadvisering 2026",
+    "https://acception.nl/leidraad/"
+   ]
+  ],
+  "zoekwoorden": "acception hypotheekvoorwaarden acceptatievoorwaarden acceptatiecriteria acceptatiegids voorwaarden geldverstrekkers vergelijken hypotheekrente rentes ltv bkr erfpacht zzp ondernemers starters senioren verzilveren aflossingsvrij studieschuld nhg afm leidraad orv aov"
  },
  {
   "slug": "creditlife-nl",
