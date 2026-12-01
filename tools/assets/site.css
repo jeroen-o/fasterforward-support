@@ -596,3 +596,12 @@ footer .voet-merk{display:flex;flex-direction:column;gap:10px}footer .voet-merk 
 .btn-out.btn-zoek .ic{width:20px;height:20px;flex:none}
 .btn-out.btn-zoek:hover{background:#000;color:var(--yellow)}
 .btn-out.btn-zoek:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.fotoknop{display:inline-flex;align-items:center;gap:8px;margin:8px 0 0;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;background:#fff;color:#000;border:2px solid #000;padding:7px 14px}
+.fotoknop svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fotoknop:hover{background:var(--yellow)}.fotoknop:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+dialog.fotopop{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);max-height:94vh;overflow:visible}
+dialog.fotopop::backdrop{background:rgba(0,0,0,.88)}
+dialog.fotopop img{display:block;max-width:min(96vw,1400px);max-height:84vh;width:auto;height:auto;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.fotopop-bij{color:#fff;font-size:14px;text-align:center;margin:10px auto 0;background:rgba(0,0,0,.85);padding:6px 12px;border-radius:4px;width:fit-content;max-width:90vw}.fotopop-bij:empty{display:none}
+.fotopop-sluit{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:0;background:var(--yellow);color:#000;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+@media (max-width:600px){.fotopop-sluit{top:-46px;right:0}}

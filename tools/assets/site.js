@@ -123,3 +123,37 @@
   if (document.readyState === "complete") setTimeout(chat, 800);
   else window.addEventListener("load", function () { setTimeout(chat, 800); });
 })();
+
+/* Foto's met de klasse 'wp-fig' (bijv. partnerpagina's): knop 'Bekijk de foto' die de foto groot opent in een pop-in. */
+(function () {
+  var figs = document.querySelectorAll("figure.wp-fig");
+  if (!figs.length) return;
+  var dlg = document.createElement("dialog");
+  dlg.className = "fotopop";
+  dlg.setAttribute("aria-label", "Foto vergroot");
+  dlg.innerHTML = '<button type="button" class="fotopop-sluit" aria-label="Sluiten">&times;</button><img alt=""><p class="fotopop-bij"></p>';
+  document.body.appendChild(dlg);
+  var groot = dlg.querySelector("img"), bij = dlg.querySelector(".fotopop-bij");
+  function dicht() { if (dlg.open) dlg.close(); }
+  dlg.querySelector(".fotopop-sluit").addEventListener("click", dicht);
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dicht(); });
+  figs.forEach(function (f) {
+    var img = f.querySelector("img");
+    if (!img) return;
+    var cap = f.querySelector("figcaption");
+    function open() {
+      groot.src = img.currentSrc || img.src;
+      groot.alt = img.alt || "";
+      bij.textContent = cap ? cap.textContent : "";
+      if (dlg.showModal) dlg.showModal(); else window.open(groot.src, "_blank", "noopener");
+    }
+    var knop = document.createElement("button");
+    knop.type = "button";
+    knop.className = "fotoknop";
+    knop.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Bekijk de foto';
+    knop.addEventListener("click", open);
+    img.style.cursor = "zoom-in";
+    img.addEventListener("click", open);
+    (cap || img).insertAdjacentElement("afterend", knop);
+  });
+})();
