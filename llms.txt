@@ -1753,7 +1753,7 @@
 - [NHG.nl](https://support-eblinqx-connect.nl/sites/nhg-nl/): De Nationale Hypotheek Garantie (NHG) zet zich in om verantwoorde woonfinanciering voor meer consumenten mogelijk te maken.
 - [Opnemengesprek.nl](https://support-eblinqx-connect.nl/sites/opnemengesprek-nl/): Met Opnemengesprek.nl neem je een klantgesprek op, laat je het live of achteraf uitschrijven en leg je het vast met een checklist op basis van de AFM Leidraad…
 - [ORV-API.nl](https://support-eblinqx-connect.nl/sites/orv-api-nl/): De ORV-API berekent de premies van alle overlijdensrisicoverzekeringen. Bouw er je eigen berekeningen mee, of een vergelijkingstool voor je website.
-- [PandWise](https://support-eblinqx-connect.nl/sites/pandwise-nl/): PandWise maakt een gratis feitencheck van elke woning: fundering, klimaat, geluid en een herleidbare waarde-indicatie, op basis van open data.
+- [PandWise.nl](https://support-eblinqx-connect.nl/sites/pandwise-nl/): PandWise is een gratis feitencheck voor een woning. Vul een adres in of plak een Funda-link en je krijgt in één dossier wat de openbare registers zeggen over…
 - [Pensioen & Life-event advies](https://support-eblinqx-connect.nl/sites/pensioen-life-event-advies/): Met Pensioen & Life-event advies reken je eenvoudig scenario's door voor je klant en maak je de (belasting)effecten van verschillende keuzes inzichtelijk.
 - [Pensioencijfer.nl](https://support-eblinqx-connect.nl/sites/pensioencijfer-nl/): Pensioencijfer.nl helpt consumenten aandacht te geven aan hun pensioen, met één helder cijfer.
 - [Renteadministratie.nl](https://support-eblinqx-connect.nl/sites/renteadministratie-nl/): Renteadministratie.nl is hypotheekrente-administratie- en analysesoftware van Blinqx voor geldverstrekkers.

@@ -2084,26 +2084,39 @@
  },
  {
   "slug": "pandwise-nl",
-  "naam": "PandWise",
+  "naam": "PandWise.nl",
   "url": "https://pandwise.nl/",
-  "ondertitel": "Compleet woningdossier en woningwaarderapport",
+  "ondertitel": "Gratis woningcheck: compleet woningdossier en woningwaarderapport op open data",
   "tekst": [
-   "PandWise maakt een gratis feitencheck van elke woning: fundering, klimaat, geluid en een herleidbare waarde-indicatie, op basis van open data. Je vult een adres in of plakt een Funda-link; het adres wordt uit de link gelezen.",
-   "Met de gegevens uit de woningadvertentie (vraagprijs, bod, oppervlakten, bouwjaar) berekent PandWise de afwijking en de prijs per m², ook op een uitgebracht bod."
+   "PandWise is een gratis feitencheck voor een woning. Vul een adres in of plak een Funda-link en je krijgt in één dossier wat de openbare registers zeggen over het pand, de plek en de buurt, met een herleidbare indicatie van de waarde. Bij elk cijfer staat de bron en of het is opgehaald of geschat.",
+   "Gratis, zonder account en zonder cookies: de tool draait in de browser, haalt de gegevens zelf op bij de bronnen (BAG en BRK van het Kadaster, PDOK, CBS, RIVM, 3D BAG en het WOZ-waardeloket) en slaat niets op."
   ],
   "secties": [
+   [
+    "Wat staat er in het dossier?",
+    [
+     "Waarde-indicatie: een rekenkundige indicatie met bandbreedte en vijf scenario's naar de staat van de woning, op basis van de WOZ-waarde in de buurt, de prijsindex en de kenmerken van het pand.",
+     "Pand en perceel: oppervlakte, bouwjaar, gebruiksdoel en perceel uit BAG en Kadaster, met luchtfoto, kadastrale grenzen en de afwijkingen ten opzichte van de advertentie.",
+     "Fundering: een funderingscijfer uit bouwjaar, bodem, hoogteligging, grondwater en aandachtsgebieden, met de volledige rekentabel.",
+     "Klimaat, weer, zon en ligging: overstroming, hitte, wateroverlast en droogte, windstoten en het weer per maand, en de baan van de zon over de luchtfoto.",
+     "Buurt: bewoners, voorzieningen, scholen, leefbaarheid, geluid, criminaliteit en energieverbruik, plus vergunningen, aanvragen en sloop binnen 2,5 km.",
+     "Energie en verduurzamen: het energielabel, regelingen voor verduurzaming en de normbedragen uit de leennormen per energielabel.",
+     "Bieden en verkopen: onderhandelingspunten, doorrekeningen, voorbehouden en een biedbrief of verkoopbrief zonder bedrag om zelf af te maken.",
+     "Signalen en checklist: wat aandacht vraagt in één overzicht en een checklist voor de bezichtiging; bij een appartement ook de VvE-stukken. Het rapport is te printen of per blok te delen via WhatsApp of e-mail."
+    ]
+   ],
    [
     "Voor adviseurs",
     [
      "Een adviseursrapport met je kantoornaam, je naam, je logo en een eigen toelichting.",
-     "PandWise insluiten op je eigen website of in Google Sites met een stukje code; met parameters vul je bijvoorbeeld een adres of je kantoorgegevens vooraf in."
+     "PandWise insluiten op je eigen website of in Google Sites met één regel code. Met parameters (embed, q voor een adres, auto, adviseur, kantoor en logo) vul je het adviseursrapport vooraf in. Een API en white label met eigen domein zijn nog niet beschikbaar.",
+     "Er is ook een browserextensie voor Funda."
     ]
    ],
    [
     "Goed om te weten",
     [
-     "Gratis, zonder account en zonder cookies; de tool draait in de browser en slaat niets op.",
-     "Het is een feitencheck: geen taxatie, waardebepaling of financieel advies."
+     "Een indicatie en een feitencheck: geen taxatie, waardebepaling of financieel advies. Bronnen en rekenmethode staan per dossier onder 'Bronnen en status' en in de rekentabellen."
     ]
    ]
   ],
@@ -2134,7 +2147,22 @@
    ]
   ],
   "afbeelding": "bronnen/sites/pandwise-nl.webp",
-  "titel": "PandWise: woningdossier en woningwaarderapport"
+  "titel": "PandWise.nl: gratis woningcheck en woningdossier",
+  "links": [
+   [
+    "Woning checken",
+    "https://pandwise.nl/"
+   ],
+   [
+    "Insluiten op je site",
+    "https://pandwise.nl/#insluiten"
+   ],
+   [
+    "Browserextensie voor Funda",
+    "https://pandwise.nl/extensie.html"
+   ]
+  ],
+  "zoekwoorden": "pandwise pand wise woningcheck woningdossier woningwaarderapport waarde-indicatie funda fundering funderingscijfer klimaat buurt biedstrategie verkoopstrategie biedbrief bezichtiging checklist vve energielabel bag kadaster woz insluiten browserextensie"
  },
  {
   "slug": "acception-nl",
