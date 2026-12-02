@@ -1,7 +1,7 @@
 {
 "": {
-"h": "9b67c2efa9111361",
-"d": "2026-12-01"
+"h": "6e112a007a7151b4",
+"d": "2026-12-02"
 },
 "14-nieuwe-features-en-verbeteringen": {
 "h": "b62235588a592291",
@@ -3912,8 +3912,8 @@
 "d": "2026-12-01"
 },
 "eblinqx-helpcenter": {
-"h": "a1e90dbd22969af8",
-"d": "2026-12-01"
+"h": "f35c1ad196855a93",
+"d": "2026-12-02"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
 "h": "b82c1603aa34a6fd",
@@ -3933,10 +3933,6 @@
 },
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "9c971a99d96cd91b",
-"d": "2026-12-01"
-},
-"eblinqx-helpcenter/afm-marktmonitor-invullen": {
-"h": "5f3eb1c4432f5d98",
 "d": "2026-12-01"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
@@ -3992,8 +3988,8 @@
 "d": "2026-12-01"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "ad304b15553f2a6a",
-"d": "2026-12-01"
+"h": "34f824a266115cb0",
+"d": "2026-12-02"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
 "h": "659b39ffec2a579a",
@@ -4070,6 +4066,10 @@
 "eblinqx-helpcenter/schade-uitvaart-en-levensverzekeringen-omnummeren": {
 "h": "e1a14477a287c29d",
 "d": "2026-12-01"
+},
+"eblinqx-helpcenter/schademelden-via-aplaza-extranet": {
+"h": "ef68d6892803c12a",
+"d": "2026-12-02"
 },
 "eblinqx-helpcenter/schademelding-registreren-en-verwerken": {
 "h": "74932475d9fb8ff1",
@@ -6016,8 +6016,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter": {
-"h": "b6fa69e4c06bdd66",
-"d": "2026-12-01"
+"h": "4a3f809bca33cbc0",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/aanvraagproces-voor-een-woning-zonder-huidige-hypotheek": {
 "h": "5b83dfcc33e010c4",
@@ -6076,8 +6076,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/hdn-aanvraag-voor-voormalig-aegon-hypotheek-komt-niet-door-bij-a-s-r": {
-"h": "1670aab9c666c6c1",
-"d": "2026-12-01"
+"h": "617928027fcacf39",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/hdn-berichten-van-geldverstrekkers-komen-niet-of-vertraagd-binnen": {
 "h": "c767e43955a78275",
@@ -6600,8 +6600,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/hoe-voer-ik-een-pensioen-op-in-eblinqx-hypotheekadvies": {
-"h": "400891a9e5f7d72f",
-"d": "2026-12-01"
+"h": "d7672d1dc31b00b9",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/hoe-voer-ik-een-recreatiewoning-aankoop-box-3-op-in-eblinqx-hypotheekadvies": {
 "h": "a6baff74c1be7048",
@@ -6624,8 +6624,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/hoe-voer-je-een-begunstigde-of-premiebetaler-op-die-niet-de-verzekeringnemer-is-bij-een-hd": {
-"h": "3f4f4c127c1416f6",
-"d": "2026-12-01"
+"h": "49d3079ea02d690e",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/hoe-voorkom-en-los-je-dubbele-klantregistraties-op-in-eblinqx-hypotheekadvies": {
 "h": "5688dd9ff2ace2f6",
@@ -6644,8 +6644,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/hoe-vraag-ik-een-knab-hypotheek-aan-in-eblinqx-hypotheekadvies": {
-"h": "45b1a86a322ccd91",
-"d": "2026-12-01"
+"h": "421b79e212861a6e",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/hoe-vul-ik-advies-en-bemiddelingskosten-correct-in-bij-eblinqx-hypotheekadvies": {
 "h": "6ff1c052d717c1d9",
@@ -6728,8 +6728,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/hoe-wordt-een-wga-hiaat-verzekering-basis-uitgebreid-of-wia-excedent-meegenomen-in-het-sce": {
-"h": "565a6db9c7c3e4a3",
-"d": "2026-12-01"
+"h": "14d7b30ed81dfd3f",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/hoe-wordt-het-toetsinkomen-berekend-met-de-3-2-1-methode-voor-ondernemers": {
 "h": "5c0f6f9d85b817bd",
@@ -6812,8 +6812,8 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/keuzeverklaring-per-scenario-in-adviesrapport-is-tegenstrijdig-met-het-advies-instelling-a": {
-"h": "e91a4bfef48b6737",
-"d": "2026-12-01"
+"h": "f7728affe28290f4",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/klantprofiel-downloaden": {
 "h": "e0c03f3fde4ae98c",
@@ -6852,40 +6852,44 @@
 "d": "2026-12-01"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-24-september-2026": {
-"h": "f1bb86b665546564",
-"d": "2026-12-01"
+"h": "0f35cd5b8c0fc601",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-26-augustus-2026": {
-"h": "1e481fc772852bc4",
-"d": "2026-12-01"
+"h": "6eb36dda718c750f",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-8-oktober-2026": {
-"h": "49c2d08804647e46",
-"d": "2026-12-01"
+"h": "3cecf89c908063f1",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-9-september-2026": {
-"h": "9802dda03e3641bc",
-"d": "2026-12-01"
+"h": "dd036c08a96f2620",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-dinsdag-10-november-2026": {
-"h": "97f2bd8d07bf6ca4",
-"d": "2026-12-01"
+"h": "81c86293051be546",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-woensdag-18-november-2026": {
-"h": "d689912705cfcccf",
-"d": "2026-12-01"
+"h": "a40d2e006ce472fc",
+"d": "2026-12-02"
+},
+"hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-woensdag-2-december-2026": {
+"h": "d21877cb88620756",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-woensdag-4-november-2026": {
-"h": "82c7c0c9b36753bb",
-"d": "2026-12-01"
+"h": "9333533e6a1363a3",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/release-eblinqx-hypotheekadvies-zondag-25-oktober-2026": {
-"h": "e36de313ed93d414",
-"d": "2026-12-01"
+"h": "4df141b1e5baafc3",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/rente-wijkt-af-van-actuele-rente": {
-"h": "8a2bd2c6a53d6faf",
-"d": "2026-12-01"
+"h": "d288213e3dcfcdaa",
+"d": "2026-12-02"
 },
 "hypotheekadvies-helpcenter/storing-bij-hdn": {
 "h": "5737d705eab103a6",
@@ -7432,8 +7436,8 @@
 "d": "2026-12-01"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "5d07a76675b90c69",
-"d": "2026-12-01"
+"h": "a41e431801d8bbe2",
+"d": "2026-12-02"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
 "h": "3aff7097fd81c7fc",
@@ -9004,8 +9008,8 @@
 "d": "2026-12-01"
 },
 "kennisbanken": {
-"h": "918aafc400bbd003",
-"d": "2026-12-01"
+"h": "8ae70c3b0bdff28c",
+"d": "2026-12-02"
 },
 "kent-digimap-tips-al": {
 "h": "6322b7e0ec730060",
@@ -9548,8 +9552,8 @@
 "d": "2026-12-01"
 },
 "releasenotes-hypotheekadvies": {
-"h": "01f2b71bba84ba91",
-"d": "2026-12-01"
+"h": "49f750221dbc7922",
+"d": "2026-12-02"
 },
 "releasenotes-hypotheekadvies/2023-08": {
 "h": "5cd1361a05bb6083",
@@ -9692,20 +9696,24 @@
 "d": "2026-12-01"
 },
 "releasenotes-hypotheekadvies/2026-08": {
-"h": "25791e1f0b756bec",
-"d": "2026-12-01"
+"h": "824afcfa41ed5b92",
+"d": "2026-12-02"
 },
 "releasenotes-hypotheekadvies/2026-09": {
-"h": "87fef1292211bb5a",
-"d": "2026-12-01"
+"h": "bbcce39766d94641",
+"d": "2026-12-02"
 },
 "releasenotes-hypotheekadvies/2026-10": {
-"h": "05439bf09938f2ee",
-"d": "2026-12-01"
+"h": "83612ab2886040af",
+"d": "2026-12-02"
 },
 "releasenotes-hypotheekadvies/2026-11": {
-"h": "85bce9e525bda3ce",
-"d": "2026-12-01"
+"h": "e5a2703eb4806c5a",
+"d": "2026-12-02"
+},
+"releasenotes-hypotheekadvies/2026-12": {
+"h": "c9abfdebdb6eac16",
+"d": "2026-12-02"
 },
 "releasenotes/kleine-aanpassingen": {
 "h": "e93283bc446a71d6",
@@ -10028,8 +10036,8 @@
 "d": "2026-12-01"
 },
 "tips": {
-"h": "40c15844796d6ba3",
-"d": "2026-12-01"
+"h": "df1c89cbac734da9",
+"d": "2026-12-02"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
 "h": "b2cda685eda03369",
