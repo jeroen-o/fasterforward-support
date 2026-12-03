@@ -1647,6 +1647,9 @@ def render_search(pages, cats):
             idx.append({"t": t["t"], "h": t["url"], "ext": 1, "c": "Trainingen › Blinqx Academy", "k": "video",
                         "x": " ".join(t["meta"] + t["labels"]) + " training cursus opleiding"})
     for m in fastlane_months()[0]:
+        for label, pad in FL_PDFS.get(m["slug"], []):
+            idx.append({"t": label, "h": pad, "c": "Releasenotes › eBlinqx Hypotheekadvies", "k": "releasenotes",
+                        "x": "vooraankondiging release pdf download hypotheekadvies fastlane " + m["label"]})
         idx.append({"t": f'Releasenotes eBlinqx Hypotheekadvies – {m["label"]}', "h": f'releasenotes-hypotheekadvies/{m["slug"]}/index.html',
                     "c": "Releasenotes Hypotheekadvies (Fastlane)", "k": "release", "d": m["label"], "x": m["text"]})
     for k, naam, pad, extern in RN_DIENSTEN:
@@ -2354,6 +2357,10 @@ def fl_excerpt(t):
     return (t[:240].rsplit(" ", 1)[0] + "…") if len(t) > 240 else t
 
 
+_flp = os.path.join(SRC, "fastlane", "pdfs.json")
+FL_PDFS = json.load(open(_flp, encoding="utf8")) if os.path.exists(_flp) else {}  # maand-slug -> [(label, pad)]: pdf's bij een release
+
+
 def render_fastlane():
     months, intro = fastlane_months()
     if not months:
@@ -2394,6 +2401,7 @@ def render_fastlane():
   <article>
     <h1>Releasenotes eBlinqx Hypotheekadvies – {esc(m["label"])}</h1>
     {f'<p class="meta">{m["count"]} verbeteringen</p>' if m["count"] else ""}
+    {"".join(f'<p class="fl-pdf"><a class="btn-out cta" href="{pg.rel(pad)}" download>Download de vooraankondiging (pdf) ↓</a> <span>{esc(label)}</span></p>' for label, pad in FL_PDFS.get(m["slug"], []))}
     <div class="content flnotes">{fl_resolve(pg, m["html"])}</div>
     <p class="pager">{" &nbsp; ".join(nav)}</p>
     <p class="src">Bron: <a href="{esc(m["src"])}" target="_blank" rel="noopener">{"helpcenter eBlinqx Hypotheekadvies" if "support-fastlane" in m["src"] else "fastlane.hypotheekbond.nl"}</a></p>
