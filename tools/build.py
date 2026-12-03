@@ -4610,7 +4610,9 @@ def render_404():
   document.getElementById("sugg").hidden = false;
 })();
 </script>"""
-    html_ = layout(pg, "Pagina niet gevonden", body)
+    html_ = layout(pg, "Pagina niet gevonden", body, None,
+                   "Deze pagina bestaat niet (meer). Zoek op onderwerp of kies een van de voorgestelde pagina's van Blinqx Support.")
+    html_ = html_.replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
     html_ = re.sub(r'(href|src|action)="(?!https?:|mailto:|tel:|#|/)([^"]*)"', lambda m: f'{m.group(1)}="{SITE_BASE}{m.group(2)}"', html_)
     html_ = html_.replace('href="/index.html"', f'href="{SITE_BASE}index.html"')
     write("404.html", html_)
