@@ -137,7 +137,8 @@
    ]
   ],
   "afbeelding": "bronnen/sites/fastlane-hypotheekadvies-nl.webp",
-  "titel": "Fastlane-hypotheekadvies.nl: hypotheekadviessoftware"
+  "titel": "Fastlane-hypotheekadvies.nl: hypotheekadviessoftware",
+  "doorverwijzen": "https://fastlane.hypotheekbond.nl/"
  },
  {
   "slug": "dias-nl",

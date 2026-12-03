@@ -1555,6 +1555,10 @@ def render_search(pages, cats):
                          "amazon web services microsoft google cloud intercom ockto hippoline qlik snowflake salesforce sfdc twilio flowmailer mailgun brevo sendinblue "
                          "exact payt younium zoho oneflow signrequest stiply hosting facturatie emailverwerking digitaal ondertekenen"})
         for st in sites_laden():
+            if st.get("doorverwijzen"):
+                idx.append({"t": f"{st['naam']}: {st['ondertitel']}", "h": st["doorverwijzen"], "ext": 1, "c": "Handige websites", "k": "overig",
+                            "x": st["naam"] + " " + st.get("zoekwoorden", "") + " " + st["doorverwijzen"]})
+                continue
             idx.append({"t": f"{st['naam']}: {st['ondertitel']}", "h": f"sites/{st['slug']}/index.html", "c": "Handige websites", "k": "kennisbank",
                         "x": st["naam"] + " " + st["naam"].replace(".nl", "").replace(".net", "") + " " + st["url"] + " " + " ".join(st["tekst"])
                         + " " + " ".join(k + " " + " ".join(it) for k, it in st.get("secties", [])) + " " + st.get("zoekwoorden", "")})
@@ -3541,6 +3545,17 @@ def render_sites():
     lijst = sites_laden()
     for s in lijst:
         pg = Page("sites/" + s["slug"])
+        if s.get("doorverwijzen"):
+            # pagina vervangen door een doorverwijzing naar een externe site (niet in sitemap, overzicht of zoeker)
+            naar = s["doorverwijzen"]
+            write("sites/" + s["slug"], f"""<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><title>Doorverwijzen naar {esc(naar)}</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{esc(naar)}">
+<meta http-equiv="refresh" content="0; url={esc(naar)}">
+<script>location.replace({json.dumps(naar)});</script></head>
+<body><p>Deze pagina is verhuisd naar <a href="{esc(naar)}">{esc(naar)}</a>.</p></body></html>
+""", kluis=False)
+            continue
         rel = "".join(f'<li><a href="{pg.rel(p)}">{esc(l)}</a></li>' for p, l in s["gerelateerd"])
         beeld = s.get("logo") or s.get("afbeelding")
         klein = ""
@@ -3579,7 +3594,7 @@ def render_sites():
            f'<img src="{pg.rel(s.get("logo") or s["afbeelding"])}" alt="" loading="lazy"></a>' if (s.get("logo") or s.get("afbeelding")) else "")
         + f'<h3><a href="{pg.rel("sites/" + s["slug"])}">{esc(s["naam"])}</a></h3><p>{esc(s["ondertitel"])}</p>'
         f'<p class="sitebtn"><a class="btn-out cta" href="{pg.rel("sites/" + s["slug"])}" aria-label="Meer info over {esc(s["naam"])}">Meer info</a></p></div>'
-        for s in sorted((x for x in lijst if not x.get("niet_in_overzicht")), key=lambda x: x["naam"].lower()))
+        for s in sorted((x for x in lijst if not x.get("niet_in_overzicht") and not x.get("doorverwijzen")), key=lambda x: x["naam"].lower()))
     body = f"""{crumbs(pg, [("Handige websites", None)])}
 <main class="subpage mhz"><div class="wrap">
   <h1>Handige websites</h1>
