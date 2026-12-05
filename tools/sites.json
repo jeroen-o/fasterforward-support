@@ -222,7 +222,7 @@
   "ondertitel": "Taxaties, keuringen, energielabels en meer, ook rechtstreeks vanuit eBlinqx Hypotheek (Fitrex is onderdeel van Blinqx)",
   "tekst": [
    "Fitrex begon als platform voor taxaties en biedt inmiddels diverse diensten rond de aan- en verkoop van vastgoed via één centraal platform: snel, eenvoudig en transparant. Zo'n 800 advieskantoren werken met Fitrex, met een landelijk netwerk van circa 400 onafhankelijke taxateurs en ruim 100 specialisten voor keuring, energielabel en fundering.",
-   "Fitrex is onderdeel van Blinqx en blijft werken onder eigen naam, met een eigen team in Amsterdam. Fitrex zit nu ook in de software waarin je dagelijks adviseert: als Taxatieplatform (powered by Fitrex) in eBlinqx Hypotheek."
+   "Fitrex is onderdeel van Blinqx en blijft werken onder eigen naam, met een eigen team in Amsterdam. Fitrex zit nu ook in de software waarin je dagelijks adviseert: als Taxatieplatform (powered by Fitrex) in eBlinqx Hypotheek. Een dienst aanvragen of een vraag stellen? Gebruik het contactformulier onderaan deze pagina."
   ],
   "diensten": [
    [
@@ -376,7 +376,12 @@
    ]
   ],
   "afbeelding": "bronnen/sites/fitrex-nl.webp",
-  "titel": "Fitrex: taxatieplatform in eBlinqx Hypotheek"
+  "titel": "Fitrex: taxatieplatform in eBlinqx Hypotheek",
+  "contactformulier": {
+   "email": "info@fitrex.nl",
+   "kop": "Contact opnemen met Fitrex",
+   "intro": "Vraag een dienst aan of stel je vraag aan Fitrex. Kies de diensten waar je interesse in hebt en vul je gegevens in."
+  }
  },
  {
   "slug": "finrust-nl",

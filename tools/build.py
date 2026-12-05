@@ -3553,6 +3553,40 @@ def render_historie():
                              "van Hyarchis (1985), Adviesbox, de Nationale Hypotheekbond en Faster Forward tot eBlinqx."), kluis=False)
 
 
+def site_formulier(s):
+    """Contactformulier op een sitepagina: stelt een e-mail op aan het adres uit 'contactformulier' (mailto, geen server en
+    geen externe dienst; er wordt niets opgeslagen). Met keuzevakjes voor de diensten van de site."""
+    c = s["contactformulier"]
+    vak = "".join(f'<label class="cf-vak"><input type="checkbox" name="dienst" value="{esc(n)}"> {esc(n)}</label>' for n, _, _, _ in s.get("diensten", []))
+    return f"""<h2 class="wth" id="contact">{esc(c.get("kop", "Contact opnemen"))}</h2>
+  <form class="cf" data-naar="{esc(c["email"])}" data-site="{esc(s["naam"])}" novalidate>
+    <p>{esc(c.get("intro", ""))}</p>
+    {f'<fieldset><legend>Diensten</legend><div class="cf-vakken">{vak}</div></fieldset>' if vak else ""}
+    <div class="cf-grid">
+      <label>Naam*<input name="naam" required autocomplete="name"></label>
+      <label>Kantoor<input name="kantoor" autocomplete="organization"></label>
+      <label>E-mail*<input name="email" type="email" required autocomplete="email"></label>
+      <label>Telefoon<input name="telefoon" type="tel" autocomplete="tel"></label>
+      <label class="cf-breed">Adres van de woning (indien van toepassing)<input name="adres"></label>
+      <label class="cf-breed">Vraag of toelichting<textarea name="bericht" rows="5"></textarea></label>
+    </div>
+    <p class="cf-fout" role="alert" hidden>Vul je naam en een geldig e-mailadres in.</p>
+    <p class="btn-row"><button type="submit" class="btn-out cta">E-mail opstellen aan {esc(c["email"])}</button></p>
+    <p class="cf-noot">Je mailprogramma opent met een ingevuld bericht aan {esc(c["email"])}; controleer het en klik op verzenden. Deze site slaat je gegevens niet op. Werkt het niet? Mail rechtstreeks naar <a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>.</p>
+  </form>
+  <script>
+  (function(){{var f=document.querySelector("form.cf");if(!f)return;f.addEventListener("submit",function(e){{e.preventDefault();
+    var g=function(n){{return (f.elements[n]&&f.elements[n].value||"").trim();}};var fout=f.querySelector(".cf-fout");
+    if(!g("naam")||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(g("email"))){{fout.hidden=false;return;}}fout.hidden=true;
+    var d=[].slice.call(f.querySelectorAll('input[name=dienst]:checked')).map(function(x){{return x.value;}});
+    var r=["Naam: "+g("naam"),"Kantoor: "+g("kantoor"),"E-mail: "+g("email"),"Telefoon: "+g("telefoon")];
+    if(d.length)r.push("Diensten: "+d.join(", "));if(g("adres"))r.push("Adres woning: "+g("adres"));
+    r.push("","Vraag of toelichting:",g("bericht"),"","(Verstuurd via support-eblinqx-connect.nl)");
+    var onderwerp="Aanvraag "+(d.length?d.join(", "):"informatie")+" via Blinqx Support";
+    location.href="mailto:"+f.dataset.naar+"?subject="+encodeURIComponent(onderwerp)+"&body="+encodeURIComponent(r.join("\\n"));}});}})();
+  </script>"""
+
+
 def render_sites():
     """Per website uit tools/sites.json een pagina sites/<slug>/ met beschrijving, afbeelding en knop (geen tegel)."""
     lijst = sites_laden()
@@ -3586,6 +3620,7 @@ def render_sites():
     {fig}</div>
   {('<h2 class="wth">Diensten</h2><div class="wtwhys pkaarten sitediensten">' + "".join(f'<div class="wtwhy" id="{re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")}"><h3><a href="{esc(u)}" target="_blank" rel="noopener">{esc(n)} ↗</a></h3><p>{esc(o)}</p></div>' for n, u, o, _ in s["diensten"]) + "</div>") if s.get("diensten") else ""}
   {"".join(f'<h2 class="wth">{esc(kop)}</h2>' + ("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in items) + "</ul>" if len(items) > 1 else f"<p>{esc(items[0])}</p>") for kop, items in s.get("secties", []))}
+  {site_formulier(s) if s.get("contactformulier") else ""}
   {('<p class="btn-row">' + " ".join(f'<a class="btn-out" href="{esc(u)}" target="_blank" rel="noopener">{esc(t)} ↗</a>' for t, u in s["links"]) + "</p>") if s.get("links") else ""}
   {contactblok(pg, s["contact"], s.get("contact_intro", "")) if s.get("contact") else ""}
   {adviesbox_extra(pg) if s["slug"] == "adviesbox-nl" else ""}
