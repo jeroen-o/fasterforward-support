@@ -3562,25 +3562,36 @@ def site_formulier(s):
   <form class="cf" data-naar="{esc(c["email"])}" data-site="{esc(s["naam"])}" novalidate>
     <p>{esc(c.get("intro", ""))}</p>
     {f'<fieldset><legend>Diensten</legend><div class="cf-vakken">{vak}</div></fieldset>' if vak else ""}
-    <div class="cf-grid">
+    <fieldset><legend>Je gegevens</legend><div class="cf-grid">
       <label>Naam*<input name="naam" required autocomplete="name"></label>
-      <label>Kantoor<input name="kantoor" autocomplete="organization"></label>
       <label>E-mail*<input name="email" type="email" required autocomplete="email"></label>
       <label>Telefoon<input name="telefoon" type="tel" autocomplete="tel"></label>
-      <label class="cf-breed">Adres van de woning (indien van toepassing)<input name="adres"></label>
-      <label class="cf-breed">Vraag of toelichting<textarea name="bericht" rows="5"></textarea></label>
-    </div>
-    <p class="cf-fout" role="alert" hidden>Vul je naam en een geldig e-mailadres in.</p>
+      <label>Adres van de woning (indien van toepassing)<input name="adres"></label>
+    </div></fieldset>
+    <fieldset><legend>Adviseur <span class="cf-opt">(optioneel)</span></legend>
+      <p class="cf-uitleg">Vul dit in als je via of namens een adviseur aanvraagt, zodat Fitrex ook de adviseur kan informeren.</p>
+      <div class="cf-grid">
+      <label>Naam adviseur<input name="adv_naam"></label>
+      <label>Kantoor<input name="adv_kantoor" autocomplete="organization"></label>
+      <label>E-mail adviseur<input name="adv_email" type="email"></label>
+      <label>Telefoon adviseur<input name="adv_telefoon" type="tel"></label>
+    </div></fieldset>
+    <div class="cf-grid"><label class="cf-breed">Vraag of toelichting<textarea name="bericht" rows="5"></textarea></label></div>
+    <p class="cf-fout" role="alert" hidden>Vul je naam en een geldig e-mailadres in (en een geldig e-mailadres van de adviseur, als je dat invult).</p>
     <p class="btn-row"><button type="submit" class="btn-out cta">E-mail opstellen aan {esc(c["email"])}</button></p>
     <p class="cf-noot">Je mailprogramma opent met een ingevuld bericht aan {esc(c["email"])}; controleer het en klik op verzenden. Deze site slaat je gegevens niet op. Werkt het niet? Mail rechtstreeks naar <a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>.</p>
   </form>
   <script>
   (function(){{var f=document.querySelector("form.cf");if(!f)return;f.addEventListener("submit",function(e){{e.preventDefault();
     var g=function(n){{return (f.elements[n]&&f.elements[n].value||"").trim();}};var fout=f.querySelector(".cf-fout");
-    if(!g("naam")||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(g("email"))){{fout.hidden=false;return;}}fout.hidden=true;
+    var mailok=function(v){{return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);}};
+    if(!g("naam")||!mailok(g("email"))||(g("adv_email")&&!mailok(g("adv_email")))){{fout.hidden=false;return;}}fout.hidden=true;
     var d=[].slice.call(f.querySelectorAll('input[name=dienst]:checked')).map(function(x){{return x.value;}});
-    var r=["Naam: "+g("naam"),"Kantoor: "+g("kantoor"),"E-mail: "+g("email"),"Telefoon: "+g("telefoon")];
+    var r=["Naam: "+g("naam"),"E-mail: "+g("email"),"Telefoon: "+g("telefoon")];
     if(d.length)r.push("Diensten: "+d.join(", "));if(g("adres"))r.push("Adres woning: "+g("adres"));
+    if(g("adv_naam")||g("adv_kantoor")||g("adv_email")||g("adv_telefoon")){{r.push("","Adviseur:");
+      if(g("adv_naam"))r.push("Naam: "+g("adv_naam"));if(g("adv_kantoor"))r.push("Kantoor: "+g("adv_kantoor"));
+      if(g("adv_email"))r.push("E-mail: "+g("adv_email"));if(g("adv_telefoon"))r.push("Telefoon: "+g("adv_telefoon"));}}
     r.push("","Vraag of toelichting:",g("bericht"),"","(Verstuurd via support-eblinqx-connect.nl)");
     var onderwerp="Aanvraag "+(d.length?d.join(", "):"informatie")+" via Blinqx Support";
     location.href="mailto:"+f.dataset.naar+"?subject="+encodeURIComponent(onderwerp)+"&body="+encodeURIComponent(r.join("\\n"));}});}})();
