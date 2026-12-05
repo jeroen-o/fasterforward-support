@@ -1559,6 +1559,9 @@ def render_search(pages, cats):
                 idx.append({"t": f"{st['naam']}: {st['ondertitel']}", "h": st["doorverwijzen"], "ext": 1, "c": "Handige websites", "k": "overig",
                             "x": st["naam"] + " " + st.get("zoekwoorden", "") + " " + st["doorverwijzen"]})
                 continue
+            for n_, u_, o_, t_ in st.get("diensten", []):
+                idx.append({"t": f"{n_} ({st['naam']})", "h": u_, "ext": 1, "c": f"Handige websites › {st['naam']} › Diensten", "k": "overig", "p": 1,
+                            "x": f"{st['naam']} {n_} {u_.rstrip('/').rsplit('/', 1)[-1].replace('-', ' ')} {u_.rstrip('/').rsplit('/', 1)[-1]} {o_} {t_}"})
             idx.append({"t": f"{st['naam']}: {st['ondertitel']}", "h": f"sites/{st['slug']}/index.html", "c": "Handige websites", "k": "kennisbank",
                         "x": st["naam"] + " " + st["naam"].replace(".nl", "").replace(".net", "") + " " + st["url"] + " " + " ".join(st["tekst"])
                         + " " + " ".join(k + " " + " ".join(it) for k, it in st.get("secties", [])) + " " + st.get("zoekwoorden", "")})
@@ -3579,6 +3582,7 @@ def render_sites():
   <p class="lead">{esc(s["ondertitel"])}</p>
   <div class="mhz-intro"><div>{"".join(f"<p>{esc(t)}</p>" for t in s["tekst"])}</div>
     {fig}</div>
+  {('<h2 class="wth">Diensten</h2><div class="wtwhys pkaarten sitediensten">' + "".join(f'<div class="wtwhy" id="{re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")}"><h3><a href="{esc(u)}" target="_blank" rel="noopener">{esc(n)} ↗</a></h3><p>{esc(o)}</p></div>' for n, u, o, _ in s["diensten"]) + "</div>") if s.get("diensten") else ""}
   {"".join(f'<h2 class="wth">{esc(kop)}</h2>' + ("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in items) + "</ul>" if len(items) > 1 else f"<p>{esc(items[0])}</p>") for kop, items in s.get("secties", []))}
   {('<p class="btn-row">' + " ".join(f'<a class="btn-out" href="{esc(u)}" target="_blank" rel="noopener">{esc(t)} ↗</a>' for t, u in s["links"]) + "</p>") if s.get("links") else ""}
   {contactblok(pg, s["contact"], s.get("contact_intro", "")) if s.get("contact") else ""}

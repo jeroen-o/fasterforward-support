@@ -9764,228 +9764,232 @@
 "d": "2026-12-03"
 },
 "sites": {
-"h": "12abfe32ddf901df",
-"d": "2026-12-03"
+"h": "17e7244063bd141d",
+"d": "2026-12-05"
 },
 "sites/acception-nl": {
-"h": "080ee7742dcb5051",
-"d": "2026-12-03"
+"h": "82210aa80d793cc9",
+"d": "2026-12-05"
 },
 "sites/accountancy-blinqx-ai": {
-"h": "e19ba2c32b49b814",
-"d": "2026-12-03"
+"h": "b977bce8d3d07408",
+"d": "2026-12-05"
 },
 "sites/actiefbeheer-nl": {
-"h": "5d804fcb560a2b04",
-"d": "2026-12-03"
+"h": "32548644a38cc756",
+"d": "2026-12-05"
 },
 "sites/actiefbeheerscan-nl": {
-"h": "932aa3cd1588e934",
-"d": "2026-12-03"
+"h": "a4f8e2f6b2d66194",
+"d": "2026-12-05"
 },
 "sites/adviesbox-nl": {
-"h": "950bf19bf9d99fe5",
-"d": "2026-12-03"
+"h": "41c55d4a7094a2bb",
+"d": "2026-12-05"
 },
 "sites/aplaza-nl": {
-"h": "59ef31391e73c5d5",
-"d": "2026-12-03"
+"h": "6eb2bd81692993f5",
+"d": "2026-12-05"
 },
 "sites/beheer-mijnhuiszaken-nl": {
-"h": "3cf9b27d724334c2",
-"d": "2026-12-03"
+"h": "bc7a245bde0a2474",
+"d": "2026-12-05"
 },
 "sites/creditlife-nl": {
-"h": "df163b80dca7cb5a",
-"d": "2026-12-03"
+"h": "824cc8d5c93dc467",
+"d": "2026-12-05"
 },
 "sites/dennes-roes-nl": {
-"h": "90a421ebc2a0c753",
-"d": "2026-12-03"
+"h": "4ee9e1da000b9e9e",
+"d": "2026-12-05"
 },
 "sites/dias-nl": {
-"h": "94b94b925fdb681d",
-"d": "2026-12-03"
+"h": "7b4419c622266e36",
+"d": "2026-12-05"
 },
 "sites/duurzaamheidsprofiel-nl": {
-"h": "8c3f4118926cf451",
-"d": "2026-12-03"
+"h": "e156bd1c0bd8eb86",
+"d": "2026-12-05"
 },
 "sites/eindelooptijd-nl": {
-"h": "71c2e78992c5e7c2",
-"d": "2026-12-03"
+"h": "55fdd4d5cda6e574",
+"d": "2026-12-05"
 },
 "sites/fasterforward-nl": {
-"h": "71871b4afe27f73f",
-"d": "2026-12-03"
+"h": "2810dc1b5b6c21d0",
+"d": "2026-12-05"
 },
 "sites/finconnect-nl": {
-"h": "942f21514b8f61d8",
-"d": "2026-12-03"
+"h": "2890496292796bc9",
+"d": "2026-12-05"
 },
 "sites/findata-nl": {
-"h": "0305eabc0c8406ed",
-"d": "2026-12-03"
+"h": "3bac29302dda82f5",
+"d": "2026-12-05"
 },
 "sites/finly-nl": {
-"h": "4c46d395efea0653",
-"d": "2026-12-03"
+"h": "e9a4c208455222c0",
+"d": "2026-12-05"
 },
 "sites/finrust-nl": {
-"h": "39941aec35459912",
-"d": "2026-12-03"
+"h": "25cb166e9fceee5e",
+"d": "2026-12-05"
 },
 "sites/fiscale-aangifte": {
-"h": "0d8819d527d5b4a3",
-"d": "2026-12-03"
+"h": "33e9ddc8deed38fa",
+"d": "2026-12-05"
+},
+"sites/fitrex-nl": {
+"h": "6a8647659952869d",
+"d": "2026-12-05"
 },
 "sites/funderingscijfer-nl": {
-"h": "d6c7462c29bc8539",
-"d": "2026-12-03"
+"h": "eb80f4cd9364a084",
+"d": "2026-12-05"
 },
 "sites/hdn-nl": {
-"h": "ee14ae6ea6afbeed",
-"d": "2026-12-03"
+"h": "a8d6042742a7ab32",
+"d": "2026-12-05"
 },
 "sites/hippoline-nl": {
-"h": "3fe77d138aa2cb7c",
-"d": "2026-12-03"
+"h": "09677af225814fb5",
+"d": "2026-12-05"
 },
 "sites/hyarchis-com": {
-"h": "4f47e9e4653b047e",
-"d": "2026-12-03"
+"h": "4942501a0d05db36",
+"d": "2026-12-05"
 },
 "sites/hypotheekbond-nl": {
-"h": "34064d2318b0bfb2",
-"d": "2026-12-03"
+"h": "27ca44524290c6f7",
+"d": "2026-12-05"
 },
 "sites/hypotheekbos-nl": {
-"h": "d69d8b02df2e8678",
-"d": "2026-12-03"
+"h": "4883a6e9a5400a2d",
+"d": "2026-12-05"
 },
 "sites/hypotheekcijfer-nl": {
-"h": "02a42ff2ed618574",
-"d": "2026-12-03"
+"h": "34afb740f57966ab",
+"d": "2026-12-05"
 },
 "sites/hypotheekonderzoek-nl": {
-"h": "3e18195d88f345aa",
-"d": "2026-12-03"
+"h": "91bb38dd79732111",
+"d": "2026-12-05"
 },
 "sites/hypotheekrente-api-nl": {
-"h": "451b4ca633019110",
-"d": "2026-12-03"
+"h": "54a5baec5b682b00",
+"d": "2026-12-05"
 },
 "sites/hypotheekservicegesprek-nl": {
-"h": "12e421fa80c32613",
-"d": "2026-12-03"
+"h": "bc17e988106aeb91",
+"d": "2026-12-05"
 },
 "sites/klimaatcijfer-nl": {
-"h": "0eab1111a1b1e23d",
-"d": "2026-12-03"
+"h": "4e8924cf220db265",
+"d": "2026-12-05"
 },
 "sites/levenslangrente-nl": {
-"h": "58a33dcbf20bf465",
-"d": "2026-12-03"
+"h": "2731a75ef9b2bddf",
+"d": "2026-12-05"
 },
 "sites/looptijdrente-nl": {
-"h": "c9b8c1edd0c9ae90",
-"d": "2026-12-03"
+"h": "5d0979758cda917c",
+"d": "2026-12-05"
 },
 "sites/marketingbieb-nl": {
-"h": "122f68d2be4a5b2e",
-"d": "2026-12-03"
+"h": "54f96718f8e4f6ac",
+"d": "2026-12-05"
 },
 "sites/mijnhuiszaken-nl": {
-"h": "44d9c10182fc8352",
-"d": "2026-12-03"
+"h": "e27c1048be6aa358",
+"d": "2026-12-05"
 },
 "sites/my-tp-net": {
-"h": "56960835b37bef3e",
-"d": "2026-12-03"
+"h": "2539bb5063651fba",
+"d": "2026-12-05"
 },
 "sites/nazorg-formulieren-nl": {
-"h": "c222e904fb51c1bd",
-"d": "2026-12-03"
+"h": "0abfb5a91439712c",
+"d": "2026-12-05"
 },
 "sites/nhg-nl": {
-"h": "ad7c5119a755fd8f",
-"d": "2026-12-03"
+"h": "961241df2efbe602",
+"d": "2026-12-05"
 },
 "sites/opnemengesprek-nl": {
-"h": "e83a137a07313dc1",
-"d": "2026-12-03"
+"h": "78bc396b549f02fa",
+"d": "2026-12-05"
 },
 "sites/orv-api-nl": {
-"h": "c3fdc1ae2896c482",
-"d": "2026-12-03"
+"h": "0e4e8b943bd4d2b8",
+"d": "2026-12-05"
 },
 "sites/pandwise-nl": {
-"h": "3035f38213dddf5b",
-"d": "2026-12-03"
+"h": "febd68d25fef3edb",
+"d": "2026-12-05"
 },
 "sites/pensioen-life-event-advies": {
-"h": "b21f825e04d92df4",
-"d": "2026-12-03"
+"h": "54a7300ccee961a3",
+"d": "2026-12-05"
 },
 "sites/pensioencijfer-nl": {
-"h": "8e53af6d9a70dcd9",
-"d": "2026-12-03"
+"h": "79657843655efa1e",
+"d": "2026-12-05"
 },
 "sites/renteadministratie-nl": {
-"h": "489d025819d39612",
-"d": "2026-12-03"
+"h": "509cea70c2f49338",
+"d": "2026-12-05"
 },
 "sites/rwwr-nl": {
-"h": "0bfe3a1f5c43d551",
-"d": "2026-12-03"
+"h": "04e9e4aff6ff8421",
+"d": "2026-12-05"
 },
 "sites/schermdelen-nl": {
-"h": "73be87b198b85fb3",
-"d": "2026-12-03"
+"h": "de0e20fd59cfe2c5",
+"d": "2026-12-05"
 },
 "sites/sivi-nl": {
-"h": "fbc257e5d2ed1ae7",
-"d": "2026-12-03"
+"h": "ae81f764d5e77200",
+"d": "2026-12-05"
 },
 "sites/toetsinkomenberekenen-nl": {
-"h": "3f3dec3a1b412a6a",
-"d": "2026-12-03"
+"h": "bf46e6a225735794",
+"d": "2026-12-05"
 },
 "sites/toolsvoorvastgoed-nl": {
-"h": "fed25b833052cbf5",
-"d": "2026-12-03"
+"h": "491d995be148e033",
+"d": "2026-12-05"
 },
 "sites/tulpmakelaars-nl": {
-"h": "60957a02d15223e3",
-"d": "2026-12-03"
+"h": "f5032f14b7d372c1",
+"d": "2026-12-05"
 },
 "sites/uwkluis-nl": {
-"h": "22af595bb23da1da",
-"d": "2026-12-03"
+"h": "d5b4e25c6c800f2f",
+"d": "2026-12-05"
 },
 "sites/veiligophalen-nl": {
-"h": "0304ffec90107777",
-"d": "2026-12-03"
+"h": "2bb46c2992f8323f",
+"d": "2026-12-05"
 },
 "sites/verzekeringhypotheek-blinqx-tech": {
-"h": "ba7b6aa0f31b2629",
-"d": "2026-12-03"
+"h": "7eff1a740293ef94",
+"d": "2026-12-05"
 },
 "sites/webdelen-nl": {
-"h": "286a1fa7951e64ac",
-"d": "2026-12-03"
+"h": "7bde57414165a608",
+"d": "2026-12-05"
 },
 "sites/werkgeversverklaring-nl": {
-"h": "38797d05db5fd0f9",
-"d": "2026-12-03"
+"h": "5f7d506c988ae3f3",
+"d": "2026-12-05"
 },
 "sites/woningcijfer-nl": {
-"h": "e6c60cc9d3ea2839",
-"d": "2026-12-03"
+"h": "77b4a0dca7d23a79",
+"d": "2026-12-05"
 },
 "sites/yes-co-nl": {
-"h": "56f221008551b0cd",
-"d": "2026-12-03"
+"h": "35542c74a4855526",
+"d": "2026-12-05"
 },
 "sms-berichten-op-een-slimme-manier-inzetten": {
 "h": "eb3c15fee46ddf5e",
