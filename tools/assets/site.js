@@ -131,9 +131,9 @@
   var dlg = document.createElement("dialog");
   dlg.className = "fotopop";
   dlg.setAttribute("aria-label", "Foto vergroot");
-  dlg.innerHTML = '<button type="button" class="fotopop-sluit" aria-label="Sluiten">&times;</button><img alt=""><p class="fotopop-bij"></p>';
+  dlg.innerHTML = '<button type="button" class="fotopop-sluit" aria-label="Sluiten">&times;</button><p class="fotopop-bij"></p>';
   document.body.appendChild(dlg);
-  var groot = dlg.querySelector("img"), bij = dlg.querySelector(".fotopop-bij");
+  var groot = document.createElement("img"), bij = dlg.querySelector(".fotopop-bij");
   function dicht() { if (dlg.open) dlg.close(); }
   dlg.querySelector(".fotopop-sluit").addEventListener("click", dicht);
   dlg.addEventListener("click", function (e) { if (e.target === dlg) dicht(); });
@@ -143,6 +143,7 @@
     var cap = f.querySelector("figcaption");
     function open() {
       groot.src = img.currentSrc || img.src;
+      if (!groot.parentNode) dlg.insertBefore(groot, bij);
       groot.alt = img.alt || "";
       bij.textContent = cap ? cap.textContent : "";
       if (dlg.showModal) dlg.showModal(); else window.open(groot.src, "_blank", "noopener");

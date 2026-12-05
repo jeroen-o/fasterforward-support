@@ -1293,11 +1293,13 @@ def render_eigen_nieuws():
         lds = []  # het artikel zelf krijgt Article-gegevens via tools/seo.py
         for e in d.get("events", []):
             lds.append({"@context": "https://schema.org", "@type": "Event", "name": e["naam"], "startDate": e["start"], "endDate": e["eind"],
-                        "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-                        "location": {"@type": "Place", "name": e["locatie"], "address": {"@type": "PostalAddress", "streetAddress": e["adres"],
-                                                                                          "addressLocality": e["plaats"], "addressCountry": "NL"}},
+                        "eventStatus": "https://schema.org/EventScheduled",
+                        "eventAttendanceMode": "https://schema.org/" + ("OnlineEventAttendanceMode" if e.get("online") else "OfflineEventAttendanceMode"),
+                        "location": ({"@type": "VirtualLocation", "url": d.get("event_url")} if e.get("online") else
+                                     {"@type": "Place", "name": e["locatie"], "address": {"@type": "PostalAddress", "streetAddress": e["adres"],
+                                                                                          "addressLocality": e["plaats"], "addressCountry": "NL"}}),
                         "organizer": {"@type": "Organization", "name": d.get("organisator", "")},
-                        "performer": [{"@type": "Person", "name": "Dennes Roes"}, {"@type": "Person", "name": "Rob Timmermans"}, {"@type": "Person", "name": "Mark de Bruijn"}],
+                        "performer": [{"@type": "Person", "name": x} for x in d.get("sprekers", [])] or None,
                         "offers": {"@type": "Offer", "price": d.get("prijs"), "priceCurrency": "EUR", "url": d.get("event_url"), "availability": "https://schema.org/InStock"},
                         "description": d["samenvatting"], "url": d.get("event_url")})
         ld = "".join(f'<script type="application/ld+json">{json.dumps({k: v for k, v in x.items() if v is not None}, ensure_ascii=False).replace("</", "<\\/")}</script>' for x in lds)

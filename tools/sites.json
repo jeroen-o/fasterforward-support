@@ -219,10 +219,10 @@
   "slug": "fitrex-nl",
   "naam": "Fitrex",
   "url": "https://fitrex.nl/diensten/",
-  "ondertitel": "Platform voor taxaties, keuringen, energielabels, bankgaranties en meer rond de aan- en verkoop van vastgoed",
+  "ondertitel": "Taxaties, keuringen, energielabels en meer, ook rechtstreeks vanuit eBlinqx Hypotheek (Fitrex is onderdeel van Blinqx)",
   "tekst": [
-   "Fitrex begon als platform voor taxaties en biedt inmiddels diverse diensten rond de aan- en verkoop van vastgoed via één centraal platform: snel, eenvoudig en transparant. Als adviseur vraag je de diensten voor je klant aan via het TMS (Taxatie Management Systeem) van Fitrex.",
-   "Hieronder alle diensten van Fitrex op een rij; elke dienst is ook los te vinden in de zoeker."
+   "Fitrex begon als platform voor taxaties en biedt inmiddels diverse diensten rond de aan- en verkoop van vastgoed via één centraal platform: snel, eenvoudig en transparant. Zo'n 800 advieskantoren werken met Fitrex, met een landelijk netwerk van circa 400 onafhankelijke taxateurs en ruim 100 specialisten voor keuring, energielabel en fundering.",
+   "Fitrex is onderdeel van Blinqx en blijft werken onder eigen naam, met een eigen team in Amsterdam. Fitrex zit nu ook in de software waarin je dagelijks adviseert: als Taxatieplatform (powered by Fitrex) in eBlinqx Hypotheek."
   ],
   "diensten": [
    [
@@ -288,6 +288,30 @@
   ],
   "secties": [
    [
+    "Taxatieplatform (powered by Fitrex) in eBlinqx Hypotheek",
+    [
+     "Aanvragen vanuit het dossier: kies in het klantdossier een taxatie, bouwkundige keuring of energielabel.",
+     "Gegevens gaan vanzelf mee: klant- en woninggegevens staan al in eBlinqx en gaan automatisch mee, je typt niets dubbel.",
+     "Fitrex kiest per opdracht een onafhankelijke taxateur of specialist (aangesloten bij NWWI en NRVT, volgens de eisen van geldverstrekkers en NHG) en bewaakt de doorlooptijd: binnen 1 werkdag een afspraak, binnen 5 werkdagen een digitaal rapport.",
+     "Status en rapport in je dossier: je volgt de voortgang in eBlinqx en krijgt het rapport daar terug.",
+     "De module staat al aan in elk account met eBlinqx Hypotheek. Aanvragen kost niets extra binnen je licentie; de diensten zelf reken je af met Fitrex, die rechtstreeks factureert."
+    ]
+   ],
+   [
+    "Zo start je",
+    [
+     "Werk je al met Fitrex? Richt je bestaande aansluiting in eBlinqx Hypotheek in. Fitrex B.V. blijft je contractpartij en je afspraken blijven staan.",
+     "Nog geen Fitrex-account? Vraag een nieuwe aansluiting aan en vraag daarna je eerste taxatie aan vanuit je dossier.",
+     "Andere taxatiepartijen kun je blijven gebruiken: bestaande koppelingen in eBlinqx Hypotheek blijven werken. Vragen over een opdracht stel je aan Fitrex, vragen over het aanvragen in eBlinqx aan de support van Blinqx."
+    ]
+   ],
+   [
+    "Webinar 12 januari 2027",
+    [
+     "In het webinar (45 minuten, dinsdag 12 januari 2027 om 11.00 uur) zie je de aanvraag stap voor stap, plus digitale aanlevering, documentcontrole door AI-collega Quinn en AdviesCoach (bèta). Kun je er niet bij? Meld je toch aan, dan krijg je de opname."
+    ]
+   ],
+   [
     "Contact",
     [
      "Fitrex Taxaties B.V., Klaprozenweg 75-D1, 1033 NN Amsterdam, 020 262 38 88, info@fitrex.nl."
@@ -296,24 +320,32 @@
   ],
   "links": [
    [
+    "Fitrex in eBlinqx Hypotheek",
+    "https://verzekeringhypotheek.blinqx.tech/oplossingen/fitrex"
+   ],
+   [
+    "Aanmelden webinar",
+    "https://verzekeringhypotheek.blinqx.tech/oplossingen/fitrex#webinar"
+   ],
+   [
     "Alle diensten",
     "https://fitrex.nl/diensten/"
    ],
    [
-    "Werkwijze",
-    "https://fitrex.nl/werkwijze/"
-   ],
-   [
-    "Aanmelden als intermediair",
-    "https://fitrex.nl/aanmelden-nieuwe-intermediair/"
+    "Aansluiting aanvragen",
+    "https://fitrex.nl/contact/"
    ],
    [
     "Inloggen (TMS)",
     "https://tms.fitrex.nl/login"
    ]
   ],
-  "zoekwoorden": "fitrex taxatie taxaties taxateur desktoptaxatie desktop taxatie calcasa wizzer bijzonder beheer bouwkundige keuring bouwtechnische keuring aankoopbegeleiding incasso energielabel notaris notarisservice bankgarantie funderingsquickscan fundering tms",
+  "zoekwoorden": "fitrex taxatie taxaties taxateur desktoptaxatie desktop taxatie calcasa wizzer bijzonder beheer bouwkundige keuring bouwtechnische keuring aankoopbegeleiding incasso energielabel notaris notarisservice bankgarantie funderingsquickscan fundering tms taxatieplatform powered by fitrex eblinqx hypotheek koppeling taxatie aanvragen vanuit dossier webinar",
   "gerelateerd": [
+   [
+    "fitrex-webinar-eblinqx-hypotheek-2027",
+    "Webinar: Taxatieplatform (powered by Fitrex) in eBlinqx Hypotheek"
+   ],
    [
     "partners/nationale-waarborg",
     "Nationale Waarborg (bankgaranties)"
@@ -333,10 +365,18 @@
    [
     "woningwaarderapport",
     "Woningwaarderapport"
+   ],
+   [
+    "procesversneller",
+    "Procesversneller"
+   ],
+   [
+    "adviescoach",
+    "AdviesCoach"
    ]
   ],
   "afbeelding": "bronnen/sites/fitrex-nl.webp",
-  "titel": "Fitrex: taxaties, keuringen, energielabels en bankgaranties"
+  "titel": "Fitrex: taxatieplatform in eBlinqx Hypotheek"
  },
  {
   "slug": "finrust-nl",

@@ -34,5 +34,10 @@
  ],
  "event_url": "https://informatieronde.dfobv.nl/",
  "prijs": "24.50",
- "organisator": "Bureau DFO"
+ "organisator": "Bureau DFO",
+ "sprekers": [
+  "Dennes Roes",
+  "Rob Timmermans",
+  "Mark de Bruijn"
+ ]
 }
