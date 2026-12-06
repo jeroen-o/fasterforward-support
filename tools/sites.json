@@ -1040,11 +1040,11 @@
  {
   "slug": "pensioencijfer-nl",
   "naam": "Pensioencijfer.nl",
-  "url": "https://www.pensioencijfer.nl/",
-  "ondertitel": "Aandacht voor je pensioen",
+  "url": "https://pensioencijfer.nl/",
+  "ondertitel": "Pensioencheck: kun je straks je levensstijl voortzetten? Eén cijfer van 1 tot 10 en een persoonlijk rapport",
   "tekst": [
-   "Pensioencijfer.nl helpt consumenten aandacht te geven aan hun pensioen, met één helder cijfer. Het werkt volgens het bewezen principe van Hypotheekcijfer.nl, toegepast op pensioen.",
-   "De Kring van Pensioenspecialisten (KPS) riep Pensioencijfer.nl uit tot winnaar van de KPS Hackathon 2024. De jury: bewezen succesvol in de hypotheekbranche met Hypotheekcijfer.nl, bestaande technieken gecombineerd met een cijfer, en het past goed bij doorlopend beheer en nodigt consumenten uit zich te verdiepen."
+   "Pensioencijfer.nl maakt pensioen concreet met één cijfer van 1 tot 10. Met de gratis pensioencheck (ongeveer 15 minuten) zie je of je straks je levensstijl kunt voortzetten, uitgewerkt per belangrijk moment, met bruto en netto bedragen, en krijg je het persoonlijke rapport 'Jouw pensioen. Nu en later' met aandachtspunten en tips. De gegevens blijven in de eigen browser.",
+   "Pensioencijfer is een oplossing van Blinqx Verzekering & Hypotheek en werkt volgens het bewezen principe van Hypotheekcijfer.nl. De Kring van Pensioenspecialisten (KPS) koos Pensioencijfer.nl als winnaar van de KPS Hackathon 2024."
   ],
   "gerelateerd": [
    [
@@ -1070,10 +1070,139 @@
    [
     "sites/hypotheekcijfer-nl",
     "Hypotheekcijfer.nl"
+   ],
+   [
+    "sites/finrust-nl",
+    "FinRust"
+   ],
+   [
+    "procesversneller",
+    "Procesversneller"
    ]
   ],
   "afbeelding": "bronnen/sites/pensioencijfer-nl.webp",
-  "logo": "bronnen/sites/logo-pensioencijfer-nl.webp"
+  "logo": "bronnen/sites/logo-pensioencijfer-nl.webp",
+  "secties": [
+   [
+    "De momenten die er echt toe doen",
+    [
+     "5 jaar voor je pensioen: wat levert eerder stoppen op, en wat kost het je?",
+     "Je AOW-leeftijd: je AOW en pensioen gaan in; hoeveel houd je netto over?",
+     "AOW-leeftijd van je partner: het moment waarop het huishoudinkomen opnieuw verandert.",
+     "Einde renteaftrek: stijgen je woonlasten juist als je inkomen daalt? Ook: kun je een aflossingsvrije hypotheek aflossen en lopen er schulden door na je pensioen?",
+     "En als het tegenzit: kan de achterblijvende partner bij overlijden het huishouden blijven betalen, met AOW, eigen pensioen en partnerpensioen?"
+    ]
+   ],
+   [
+    "Zo werkt het",
+    [
+     "Log in met de gegevens uit de brief van je pensioenuitvoerder, of start direct zonder account.",
+     "Vul je gegevens in: snel via Ockto (brondata met DigiD van Belastingdienst, MijnOverheid, Mijn Pensioenoverzicht en UWV), door documenten te uploaden of handmatig.",
+     "Bekijk je pensioencijfer en download het rapport; bespreek het met je adviseur. Het rapport laat zien hoe je je cijfer kunt verbeteren: extra sparen of beleggen, jaarruimte benutten, langer doorwerken of deeltijdpensioen, woonlasten verlagen, nabestaanden regelen of advies vragen."
+    ]
+   ],
+   [
+    "Voor adviseurs en accountants",
+    [
+     "Een concreet startpunt voor het pensioengesprek: je klant komt binnen met een cijfer en een rapport. Zet de pensioencheck op je eigen website en creëer extra contactmomenten.",
+     "Gegevens gaan door naar de Financiële Planner van FinRust en de pensioensoftware van Akkermans FinteQX in eBlinqx; rapport en uitgangspunten worden vastgelegd in het klantdossier.",
+     "Ook voor accountants: ondernemers en dga's krijgen inzicht in hun pensioen en jaarruimte."
+    ]
+   ],
+   [
+    "Voor pensioenuitvoerders, verzekeraars, PPI's en werkgevers",
+    [
+     "Activeer deelnemers met één cijfer, in je eigen huisstijl: als uitnodiging bij een brief (afgestemd op 32, 22 of 12 jaar voor de AOW), in het deelnemersportaal of als onderdeel van de Wtp-communicatie.",
+     "Geaggregeerd portefeuille-inzicht per regeling of werkgever. Blinqx werkt volgens ISO 27001, ISO 27018, SOC 2 en ISAE 3402.",
+     "Ter vergelijking: bij Hypotheekcijfer.nl leidde een meetmoment bij lopende hypotheken tot een conversie van 25% op meer dan 500.000 brieven."
+    ]
+   ],
+   [
+    "Gratis pensioentools",
+    [
+     "Wanneer krijg ik AOW? Wat is mijn netto pensioen? Heb ik een pensioengat? Wat als ik eerder stop? Hoeveel jaarruimte heb ik? Indicatief, met de normen van 2026."
+    ]
+   ],
+   [
+    "Goed om te weten",
+    [
+     "De uitkomsten zijn een indicatie op basis van de ingevulde gegevens en de fiscale normen van 2026. Het Pensioencijfer is geen financieel advies in de zin van de Wft en geen pensioenadvies. Tarieven en voorwaarden voor organisaties: op aanvraag."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Doe de pensioencheck",
+    "https://pensioencijfer.nl/bepaal-je-pensioencijfer/"
+   ],
+   [
+    "Voorbeeldrapport",
+    "https://pensioencijfer.nl/voorbeeldrapport/"
+   ],
+   [
+    "Demo",
+    "https://pensioencijfer.nl/demo/"
+   ],
+   [
+    "Voor adviseurs",
+    "https://pensioencijfer.nl/voor-adviseurs/"
+   ],
+   [
+    "Voor uitvoerders",
+    "https://pensioencijfer.nl/voor-pensioenuitvoerders/"
+   ],
+   [
+    "Pensioentools",
+    "https://pensioencijfer.nl/tools/"
+   ]
+  ],
+  "contact_intro": "Meer weten over Pensioencijfer voor je kantoor of organisatie? Neem contact op met een van onze contactpersonen.",
+  "contact": [
+   {
+    "naam": "Oscar Kuypers",
+    "rol": "Business Development Manager Blinqx V&H",
+    "telefoon": "+31 6 28 321 881",
+    "email": "oscar.kuypers@blinqx.tech",
+    "foto": "bronnen/team/oscar-kuypers.webp"
+   },
+   {
+    "naam": "Jeroen Oversteegen",
+    "rol": "Non Executive Director Business Partners",
+    "telefoon": "+31 6 21 247 257",
+    "email": "jeroen.oversteegen@blinqx.tech",
+    "foto": "bronnen/team/jeroen-oversteegen.webp"
+   },
+   {
+    "naam": "Igor Driessen",
+    "rol": "Director Banking & Financial Services",
+    "telefoon": "+31 6 20 615 614",
+    "email": "igor.driessen@blinqx.tech",
+    "foto": "bronnen/team/igor-driessen.webp"
+   },
+   {
+    "naam": "Bob van Dam",
+    "rol": "Product Enablement Manager",
+    "telefoon": "06 43 81 19 40",
+    "email": "bob.van.dam@blinqx.tech",
+    "foto": "bronnen/team/bob-van-dam.webp"
+   },
+   {
+    "naam": "Dennes Roes",
+    "rol": "Directeur Hypotheken Blinqx V&H",
+    "telefoon": "06 51 11 78 93",
+    "email": "dennes.roes@blinqx.tech",
+    "foto": "bronnen/team/dennes-roes.webp"
+   },
+   {
+    "naam": "Jos van Driesum",
+    "rol": "CPO Blinqx V&H",
+    "telefoon": "06 44 08 14 47",
+    "email": "jos.van.driesum@blinqx.tech",
+    "foto": "bronnen/team/jos-van-driesum.webp"
+   }
+  ],
+  "zoekwoorden": "pensioencijfer pensioencheck pensioen check aow aow-leeftijd netto pensioen pensioengat jaarruimte eerder stoppen deeltijdpensioen partnerpensioen nabestaanden wtp pensioenuitvoerder deelnemers finrust akkermans finteqx ockto kps hackathon",
+  "titel": "Pensioencijfer.nl: pensioencheck met één cijfer"
  },
  {
   "slug": "duurzaamheidsprofiel-nl",
