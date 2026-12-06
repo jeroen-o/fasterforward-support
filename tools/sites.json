@@ -1043,7 +1043,7 @@
   "url": "https://pensioencijfer.nl/",
   "ondertitel": "Pensioencheck: kun je straks je levensstijl voortzetten? Eén cijfer van 1 tot 10 en een persoonlijk rapport",
   "tekst": [
-   "Pensioencijfer.nl maakt pensioen concreet met één cijfer van 1 tot 10. Met de gratis pensioencheck (ongeveer 15 minuten) zie je of je straks je levensstijl kunt voortzetten, uitgewerkt per belangrijk moment, met bruto en netto bedragen, en krijg je het persoonlijke rapport 'Jouw pensioen. Nu en later' met aandachtspunten en tips. De gegevens blijven in de eigen browser.",
+   "Pensioencijfer.nl maakt pensioen concreet met één cijfer van 1 tot 10. Met de gratis pensioencheck zie je of je straks genoeg inkomen hebt om je levensstijl voort te zetten, met per belangrijk moment je bruto en netto inkomen, je vaste lasten en wat je overhoudt. Je krijgt een persoonlijk rapport met een cijfer per moment en bij overlijden, en tips om je pensioen te verbeteren.",
    "Pensioencijfer is een oplossing van Blinqx Verzekering & Hypotheek en werkt volgens het bewezen principe van Hypotheekcijfer.nl. De Kring van Pensioenspecialisten (KPS) koos Pensioencijfer.nl als winnaar van de KPS Hackathon 2024."
   ],
   "gerelateerd": [
@@ -1086,27 +1086,33 @@
    [
     "De momenten die er echt toe doen",
     [
-     "5 jaar voor je pensioen: wat levert eerder stoppen op, en wat kost het je?",
-     "Je AOW-leeftijd: je AOW en pensioen gaan in; hoeveel houd je netto over?",
-     "AOW-leeftijd van je partner: het moment waarop het huishoudinkomen opnieuw verandert.",
-     "Einde renteaftrek: stijgen je woonlasten juist als je inkomen daalt? Ook: kun je een aflossingsvrije hypotheek aflossen en lopen er schulden door na je pensioen?",
-     "En als het tegenzit: kan de achterblijvende partner bij overlijden het huishouden blijven betalen, met AOW, eigen pensioen en partnerpensioen?"
+     "5 jaar voor je AOW: wil je eerder stoppen met werken? Je pensioen gaat dan eerder in en is lager, en tot je AOW-leeftijd krijg je nog geen AOW.",
+     "Je AOW-leeftijd: je AOW en ouderdomspensioen gaan in. Houd je genoeg over om je levensstijl voort te zetten?",
+     "AOW-leeftijd van je partner: het huishoudinkomen verandert opnieuw.",
+     "Hypotheek afgelost? Stijgen je woonlasten juist als je inkomen daalt, omdat de renteaftrek stopt of een aflossingsvrije hypotheek afgelost moet worden? Of dalen je lasten juist?",
+     "En bij overlijden van jou of je partner: kan de achterblijvende partner het huishouden blijven betalen?"
     ]
    ],
    [
-    "Zo werkt het",
+    "Wat heb je nodig voor de check?",
     [
-     "Log in met de gegevens uit de brief van je pensioenuitvoerder, of start direct zonder account.",
-     "Vul je gegevens in: snel via Ockto (brondata met DigiD van Belastingdienst, MijnOverheid, Mijn Pensioenoverzicht en UWV), door documenten te uploaden of handmatig.",
-     "Bekijk je pensioencijfer en download het rapport; bespreek het met je adviseur. Het rapport laat zien hoe je je cijfer kunt verbeteren: extra sparen of beleggen, jaarruimte benutten, langer doorwerken of deeltijdpensioen, woonlasten verlagen, nabestaanden regelen of advies vragen."
+     "De brief met je persoonlijke code (als je die hebt ontvangen), je pensioenoverzicht van mijnpensioenoverzicht.nl, een recente loonstrook of je UWV-verzekeringsbericht, een overzicht van spaargeld, beleggingen en lijfrentes, het jaaroverzicht van je hypotheek of je huurbedrag, en overige verplichtingen zoals studieschuld, kredieten, partneralimentatie, erfpacht of private lease. Heb je niet alles, dan geeft de check nog steeds veel inzicht."
     ]
    ],
    [
-    "Voor adviseurs en accountants",
+    "Hoe blijft je pensioen op koers?",
     [
-     "Een concreet startpunt voor het pensioengesprek: je klant komt binnen met een cijfer en een rapport. Zet de pensioencheck op je eigen website en creëer extra contactmomenten.",
-     "Gegevens gaan door naar de Financiële Planner van FinRust en de pensioensoftware van Akkermans FinteQX in eBlinqx; rapport en uitgangspunten worden vastgelegd in het klantdossier.",
-     "Ook voor accountants: ondernemers en dga's krijgen inzicht in hun pensioen en jaarruimte."
+     "Extra sparen of beleggen, je jaarruimte benutten met een lijfrente of bankspaarrekening, langer doorwerken, deeltijdpensioen, kiezen voor hoog-laag, partnerpensioen goed regelen, je hypotheek aflossen vóór je pensioen, of kleiner of goedkoper wonen. Twijfel je wat past? Bespreek het met je financieel adviseur."
+    ]
+   ],
+   [
+    "Voor pensioenadviseurs en accountants",
+    [
+     "Breng snel in beeld welke klanten een pensioentekort hebben en gebruik het rapport als start van een goed gesprek: het laat zien waar het knelt en welke mogelijkheden er zijn.",
+     "Klantbeheer: benader actief klanten met een pensioengat, een naderende pensioendatum of een aflossingsvrije hypotheek.",
+     "Rapport op je eigen naam: vul je gegevens in en upload je logo, dan komt het rapport van de pensioencheck op naam van je kantoor. Die gegevens blijven in je eigen browsertabblad.",
+     "Met een Blinqx-account haal je gegevens op via Ockto of laat je documenten uploaden en uitlezen; zonder account vult je klant de check handmatig in.",
+     "De gegevens sluiten aan op de Financiële Planner en Inzichttool van FinRust en de pensioensoftware van Akkermans FinteQX in eBlinqx. Ook voor accountants: inzicht in pensioen en jaarruimte voor ondernemers en dga's."
     ]
    ],
    [
@@ -1144,8 +1150,8 @@
     "https://pensioencijfer.nl/demo/"
    ],
    [
-    "Voor adviseurs",
-    "https://pensioencijfer.nl/voor-adviseurs/"
+    "Voor pensioenadviseurs",
+    "https://pensioencijfer.nl/voor-pensioenadviseurs/"
    ],
    [
     "Voor uitvoerders",
@@ -1201,7 +1207,7 @@
     "foto": "bronnen/team/jos-van-driesum.webp"
    }
   ],
-  "zoekwoorden": "pensioencijfer pensioencheck pensioen check aow aow-leeftijd netto pensioen pensioengat jaarruimte eerder stoppen deeltijdpensioen partnerpensioen nabestaanden wtp pensioenuitvoerder deelnemers finrust akkermans finteqx ockto kps hackathon",
+  "zoekwoorden": "pensioencijfer pensioencheck pensioen check aow aow-leeftijd netto pensioen pensioengat jaarruimte eerder stoppen deeltijdpensioen partnerpensioen nabestaanden wtp pensioenuitvoerder deelnemers finrust akkermans finteqx ockto kps hackathon pensioenadviseur rapport op naam logo klantbeheer pensioentekort hoog-laag lijfrente bankspaarrekening",
   "titel": "Pensioencijfer.nl: pensioencheck met één cijfer"
  },
  {
