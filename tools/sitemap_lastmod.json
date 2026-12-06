@@ -1,7 +1,7 @@
 {
 "": {
-"h": "ff0274ce6417f759",
-"d": "2026-12-05"
+"h": "cc0ef09247e74716",
+"d": "2026-12-06"
 },
 "14-nieuwe-features-en-verbeteringen": {
 "h": "bb35b41a7cc17354",
@@ -3916,8 +3916,8 @@
 "d": "2026-12-05"
 },
 "eblinqx-helpcenter": {
-"h": "fa477fb0953f4e56",
-"d": "2026-12-05"
+"h": "96ec948b35aabaf0",
+"d": "2026-12-06"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
 "h": "b1201c5d3a72706c",
@@ -4112,8 +4112,12 @@
 "d": "2026-12-05"
 },
 "eblinqx-helpcenter/verbeteringen-klantportaal-quinn-mail-en-boekhoudkundige-optimalisaties": {
-"h": "80700b0bf3f5f594",
-"d": "2026-12-05"
+"h": "2cd0a981ba996015",
+"d": "2026-12-06"
+},
+"eblinqx-helpcenter/verbeteringen-quinn-mail-en-voorbereiding-op-hdn-26-1": {
+"h": "3bab98248ae0feba",
+"d": "2026-12-06"
 },
 "eblinqx-helpcenter/welke-maatschappij-koppelt-met-hdn": {
 "h": "0de09773ec2b8bac",
@@ -9036,8 +9040,8 @@
 "d": "2026-12-05"
 },
 "kennisbanken": {
-"h": "a5828d9ee5bf7186",
-"d": "2026-12-05"
+"h": "3d98486a56ff3bac",
+"d": "2026-12-06"
 },
 "kent-digimap-tips-al": {
 "h": "acd52a37057ce130",
@@ -9548,8 +9552,8 @@
 "d": "2026-12-05"
 },
 "releasenotes": {
-"h": "95fce4c71842143c",
-"d": "2026-12-05"
+"h": "cb8d52179e8de98d",
+"d": "2026-12-06"
 },
 "releasenotes-adviesbox": {
 "h": "262e0fe7c5638b7d",
