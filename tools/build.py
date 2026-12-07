@@ -53,7 +53,11 @@ SITE_BASE = os.environ.get("SITE_BASE", "/")
 WAYBACK_DIR = os.path.join(SRC, "wayback")      # uitvoer van tools/wayback-ophalen.py
 # Dubbele artikelen: de oude versie verwijst door naar de nieuwe (oud pad -> nieuw pad)
 VERVANGEN = {"kennisbank/handleiding-faster-forward-on-route": "kennisbank/handleiding-eblinqx-on-route"}
-WPDB_DIR = os.path.join(SRC, "wpdb-2026-10-21")  # WordPress-databaseback-up (tools/wpdb_export.py)
+WPDB_DIR = os.path.join(SRC, "wpdb-2026-10-21")
+# inhoudelijke correcties op artikelen uit de databaseback-up (slug -> [(oude tekst, nieuwe tekst)])
+TEKST_CORRECTIES = {
+    "two-factor-authentication": [("iedere 60 seconden", "iedere 30 seconden")],  # bevestigd door Blinqx, december 2026
+}  # WordPress-databaseback-up (tools/wpdb_export.py)
 HANDLEIDING_DATUM = "30 oktober 2026"  # datum waarop de handleidingteksten zijn toegevoegd
 LIVE_DIR = os.path.join(SRC, "live-2026-10-20")  # pagina's van de live site, 20 oktober 2026
 SKIP_PATH = re.compile(r"^(wp-content|wp-includes|wp-json|wp-admin|feed|comments|author|tag|tags|page|xmlrpc|"
@@ -292,6 +296,8 @@ def load_sources():
             if not d["html"].strip():
                 continue
             p = get(BASE + "/" + d["pad"] + "/")
+            for oud_, nieuw_ in TEKST_CORRECTIES.get(d["pad"].strip("/").split("/")[-1], []):
+                d["html"] = d["html"].replace(oud_, nieuw_)
             doc = (f'<html><head><title>{html.escape(d["titel"])}</title></head><body><div id="content">'
                    f'<h1>{html.escape(d["titel"])}</h1><div class="hkb-article__content">{d["html"]}</div>'
                    f'<div class="clear"></div></div></body></html>')
