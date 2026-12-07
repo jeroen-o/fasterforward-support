@@ -1556,6 +1556,10 @@ def render_search(pages, cats):
                          "privacy avg privacy statement contract blinqx verzekering hypotheek adviesbox online findata access ockto hyarchis "
                          "amazon web services microsoft google cloud intercom ockto hippoline qlik snowflake salesforce sfdc twilio flowmailer mailgun brevo sendinblue "
                          "exact payt younium zoho oneflow signrequest stiply hosting facturatie emailverwerking digitaal ondertekenen"})
+        idx.append({"t": "Propositieplaat: alle diensten van Blinqx Verzekering & Hypotheek op één plaat", "h": "brochures/propositieplaat/index.html",
+                    "c": "Brochures", "k": "kennisbank",
+                    "x": "propositieplaat propositie plaat overzicht alle diensten producten oplossingen adviescirkel eblinqx platform hypotheek verzekering crm makelaardij "
+                         "websitetools mijnhuiszaken woonprijs procesversneller klantportaal adviescoach finrust acception hdn premievergelijk fitrex signalen campagnes ai quinn"})
         for st in sites_laden():
             if st.get("doorverwijzen"):
                 idx.append({"t": f"{st['naam']}: {st['ondertitel']}", "h": st["doorverwijzen"], "ext": 1, "c": "Handige websites", "k": "overig",
@@ -4189,6 +4193,13 @@ def render_wegwijzer():
                                          "Wegwijzer eBlinqx V&H: bij een storing direct bellen, vragen eerst aan Fin en Quinn, en wie je helpt bij wensen, contract, inrichting, conversie en training."))
 
 
+def render_propositieplaat():
+    """Propositieplaat (bronnen/propositieplaat.html): alle diensten van Blinqx V&H op één plaat, A4 liggend printbaar."""
+    f = os.path.join(SRC, "propositieplaat.html")
+    if os.path.exists(f):
+        write("brochures/propositieplaat", open(f, encoding="utf8").read().replace("{R}", "../../"), kluis=False)
+
+
 def render_brochures():
     """Brochures 2026 op het eigen domein: de brochure-viewer (gespiegeld door tools/brochures_sync.py naar
     bronnen/brochures-site/) komt op brochures/viewer/, met daarboven een overzichtspagina brochures/ voor bezoekers en zoekmachines."""
@@ -4228,7 +4239,7 @@ def render_brochures():
 <main class="subpage"><div class="wrap">
   <h1>Brochures 2026</h1>
   <p class="lead">{esc(intro)}</p>
-  <p><a class="btn-out cta" href="{pg.rel("brochures/viewer")}">Open de brochure-viewer »</a></p>
+  <p class="btn-row"><a class="btn-out cta" href="{pg.rel("brochures/viewer")}">Open de brochure-viewer »</a> <a class="btn-out" href="{pg.rel("brochures/propositieplaat")}">Propositieplaat: alle diensten op één plaat »</a></p>
   {blokken}
   <p class="note">Tip: print met marges op ‘geen’ en achtergrondafbeeldingen aan; alle brochures zijn op A4.</p>
 </div></main>
@@ -4897,6 +4908,7 @@ def main():
     render_finrust()
     render_helpcenters()
     render_brochures()
+    render_propositieplaat()
     render_wegwijzer()
     render_eigen_nieuws()
     render_elearning()

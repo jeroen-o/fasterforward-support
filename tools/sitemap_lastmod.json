@@ -3564,8 +3564,12 @@
 "d": "2026-12-05"
 },
 "brochures": {
-"h": "cd5f4a648a7dc2d7",
-"d": "2026-12-05"
+"h": "e89885339ce4395b",
+"d": "2026-12-07"
+},
+"brochures/propositieplaat": {
+"h": "5e770b125cc12d96",
+"d": "2026-12-07"
 },
 "brochures/viewer": {
 "h": "d2d4eebd3532d80c",
