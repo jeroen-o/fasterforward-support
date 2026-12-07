@@ -3696,8 +3696,8 @@
 "d": "2026-12-05"
 },
 "categorien/beginnen-met-eblinqx": {
-"h": "4f00626f3b250a83",
-"d": "2026-12-05"
+"h": "5f7dc2c69306281f",
+"d": "2026-12-07"
 },
 "categorien/boekhouding": {
 "h": "0eb869bf18943568",
@@ -7384,8 +7384,8 @@
 "d": "2026-12-05"
 },
 "kennisbank": {
-"h": "a71b84af5bf72b90",
-"d": "2026-12-05"
+"h": "b2bc6602e556a1e8",
+"d": "2026-12-07"
 },
 "kennisbank/1-prolongatie-import": {
 "h": "7ce740ea939bff9b",
@@ -8346,6 +8346,10 @@
 "kennisbank/inlezen-boeking": {
 "h": "0884bc4e1bc0b494",
 "d": "2026-12-05"
+},
+"kennisbank/inloggen-met-verificatiecode-tweestapsverificatie": {
+"h": "49f1237b6f0ef573",
+"d": "2026-12-07"
 },
 "kennisbank/instellen-boekhouding-elements": {
 "h": "7e0a630c77f726d6",
@@ -10576,8 +10580,8 @@
 "d": "2026-12-05"
 },
 "waar-kan-ik-terecht": {
-"h": "3cd3edc12e14cc23",
-"d": "2026-12-05"
+"h": "8f42e994c864952b",
+"d": "2026-12-07"
 },
 "waar-vind-ik-mijn-handtekening": {
 "h": "664a0bc48b327352",
