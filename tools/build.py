@@ -4219,6 +4219,18 @@ def render_brochures():
         if os.path.isdir(doel):
             shutil.rmtree(doel)
         shutil.copytree(spiegel, doel)
+        # Printen op iPhone/iPad (Safari en Chrome op iOS gebruiken WebKit): iOS negeert de randloze A4 (@page margin 0) en
+        # houdt eigen marges aan, waardoor elke brochurepagina net te hoog is en een strook op een extra vel belandt (76 i.p.v.
+        # 38 pagina's). Alleen daar de pagina's bij het printen iets kleiner schalen, zodat elke pagina op één vel past.
+        fix = ('<style id="ios-print-fit">@media print{html.ios-print .page{zoom:.88}html.ios-print body{text-align:center}}</style>'
+               '<script>(function(){var u=navigator.userAgent||"";if(/apple/i.test(navigator.vendor||"")&&(/iPhone|iPad|iPod/.test(u)||'
+               '(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)))document.documentElement.classList.add("ios-print");})();</script>')
+        for fn in os.listdir(doel):
+            if fn.endswith(".html"):
+                fp = os.path.join(doel, fn)
+                t = open(fp, encoding="utf8").read()
+                if "doc-page" in t and "ios-print-fit" not in t:
+                    open(fp, "w", encoding="utf8").write(t.replace("</head>", fix + "</head>", 1))
     pg = Page("brochures")
 
     def oms(b):
