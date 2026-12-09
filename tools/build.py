@@ -4230,7 +4230,14 @@ def render_brochures():
                 fp = os.path.join(doel, fn)
                 t = open(fp, encoding="utf8").read()
                 if "doc-page" in t and "ios-print-fit" not in t:
-                    open(fp, "w", encoding="utf8").write(t.replace("</head>", fix + "</head>", 1))
+                    t = t.replace("</head>", fix + "</head>", 1)
+                # afbeeldingen die in de bron ontbreken niet tonen (anders een leeg kader met rand in viewer en print)
+                ontbreekt = [m.group(0) for m in re.finditer(r'<img\b[^>]*\ssrc="(?!https?:|data:|//)([^"#?]+)"[^>]*>', t)
+                             if not os.path.exists(os.path.join(doel, m.group(1)))]
+                for tag in ontbreekt:
+                    print("brochure-afbeelding ontbreekt in de bron:", fn, re.search(r'src="([^"]+)"', tag).group(1))
+                    t = t.replace(tag, "")
+                open(fp, "w", encoding="utf8").write(t)
     pg = Page("brochures")
 
     def oms(b):
