@@ -3924,7 +3924,7 @@
 "d": "2026-12-05"
 },
 "eblinqx-helpcenter": {
-"h": "96ec948b35aabaf0",
+"h": "f14f7e3b2675a85f",
 "d": "2026-12-09"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
@@ -3946,6 +3946,10 @@
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "dee6bbb184dde37a",
 "d": "2026-12-05"
+},
+"eblinqx-helpcenter/afm-marktmonitor-invullen": {
+"h": "3f01460137a5a27e",
+"d": "2026-12-09"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
 "h": "735c79d7af5b318f",
@@ -4000,7 +4004,7 @@
 "d": "2026-12-05"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "657a5fe863a1ef2f",
+"h": "46fc26178ba6b34a",
 "d": "2026-12-09"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
@@ -7488,7 +7492,7 @@
 "d": "2026-12-05"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "a06c58932995a6fa",
+"h": "19f1ada2485f544b",
 "d": "2026-12-09"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
@@ -9064,7 +9068,7 @@
 "d": "2026-12-05"
 },
 "kennisbanken": {
-"h": "3fc37fcaec0d66b0",
+"h": "13687fff28fcd3bb",
 "d": "2026-12-09"
 },
 "kent-digimap-tips-al": {
@@ -10092,7 +10096,7 @@
 "d": "2026-12-05"
 },
 "tips": {
-"h": "8cac08e73d4f93ac",
+"h": "dc84501e682f006f",
 "d": "2026-12-09"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
