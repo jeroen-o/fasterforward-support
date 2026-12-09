@@ -1,7 +1,7 @@
 {
 "": {
-"h": "88b1de5f2fa0dc3d",
-"d": "2026-12-07"
+"h": "754917e80fb95350",
+"d": "2026-12-09"
 },
 "14-nieuwe-features-en-verbeteringen": {
 "h": "bb35b41a7cc17354",
@@ -3482,6 +3482,10 @@
 "aplaza-inbox-uitgebreid": {
 "h": "f5bcd2f4841d73b1",
 "d": "2026-12-05"
+},
+"asn-bank-verkoopt-fitrex-aan-blinqx": {
+"h": "78eaa96c3664df9d",
+"d": "2026-12-09"
 },
 "augustus-2023": {
 "h": "394a113704771a3a",
@@ -9236,8 +9240,8 @@
 "d": "2026-12-05"
 },
 "nieuws": {
-"h": "ecb346b6ad7dc33b",
-"d": "2026-12-05"
+"h": "f0bcbef14e694159",
+"d": "2026-12-09"
 },
 "nieuwsbrief": {
 "h": "a4268902316cea27",
@@ -9872,8 +9876,8 @@
 "d": "2026-12-05"
 },
 "sites/fitrex-nl": {
-"h": "4ad9ed7d06cd5ed1",
-"d": "2026-12-05"
+"h": "f3a9c150d89c8b4f",
+"d": "2026-12-09"
 },
 "sites/funderingscijfer-nl": {
 "h": "2c1def53adb5947d",
