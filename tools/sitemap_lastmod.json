@@ -6072,7 +6072,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter": {
-"h": "8d2aa73fe808abcc",
+"h": "8816ac718bb9215d",
+"d": "2026-12-10"
+},
+"hypotheekadvies-helpcenter/aandeel-in-de-woning-invullen-bij-een-alleenstaande-klant": {
+"h": "f49f5f4b4d17f3dc",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/aanvraagproces-voor-een-woning-zonder-huidige-hypotheek": {
@@ -6099,6 +6103,10 @@
 "h": "15a35741fc6343f3",
 "d": "2026-12-10"
 },
+"hypotheekadvies-helpcenter/dekkingen-kiezen-bij-verzekeringen-samenstellen-in-eblinqx-hypotheekadvies": {
+"h": "7bb0a3081890f0ae",
+"d": "2026-12-10"
+},
 "hypotheekadvies-helpcenter/draagplichtovereenkomst-verwerken-in-eblinqx-hypotheekadvies": {
 "h": "a3dcba6026b5c00a",
 "d": "2026-12-10"
@@ -6116,7 +6124,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/engelse-samenvatting-toevoegen-aan-adviesrapport-voor-internationale-klanten": {
-"h": "82ff5795264250f0",
+"h": "ffe71f99868576de",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/feedback-geven-hoe-werkt-de-nieuwe-feedbackknop": {
@@ -6155,6 +6163,10 @@
 "h": "a8c0836a62e9373c",
 "d": "2026-12-10"
 },
+"hypotheekadvies-helpcenter/hoe-berekent-eblinqx-hypotheekadvies-de-anw-uitkering": {
+"h": "7ddec042feca42db",
+"d": "2026-12-10"
+},
 "hypotheekadvies-helpcenter/hoe-combineer-ik-een-familiehypotheek-met-een-reguliere-hypotheek-in-eblinqx-hypotheekadvi": {
 "h": "c1449d80ef7ffde7",
 "d": "2026-12-10"
@@ -6176,7 +6188,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-deel-ik-het-klantprofiel-via-uwkluis": {
-"h": "c376a650cf240957",
+"h": "b60fda9a578849e4",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-dien-ik-een-oha-aanvraag-in-bij-ing-via-fastlane": {
@@ -6204,11 +6216,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-geef-ik-aan-dat-de-woning-als-onvoorwaardelijk-verkocht-is": {
-"h": "c48182069502fc58",
+"h": "6d2dfbc32261dd12",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-geef-ik-aan-dat-een-orv-uitkering-gebruikt-wordt-voor-hypotheekaflossing": {
-"h": "90c63536429a7554",
+"h": "d81747ba6f116937",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-geef-ik-de-juiste-eigenaar-per-leningdeel-weer-bij-ontslag-hoofdelijke-aansprakelijkhe": {
@@ -6256,7 +6268,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-kies-ik-tussen-verzekerd-kapitaal-en-maandbedrag-bij-orv-in-fastlane-bij-cbi": {
-"h": "e17825287b4a4df9",
+"h": "8140ecd71f084f2c",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-komen-financieringskosten-van-een-consumptief-leningdeel-in-box-3-terecht-bij-een-hypo": {
@@ -6348,11 +6360,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-los-ik-fouten-bij-invoer-van-een-bestaand-leningdeel-op": {
-"h": "b10b9ad46d4257bc",
+"h": "b238617fed6676c6",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-los-ik-fouten-op-bij-het-invoeren-van-een-bestaand-leningdeel-met-lage-rente": {
-"h": "d07955cac04273d0",
+"h": "e018606d60db06e8",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-los-ik-foutmelding-10000-bij-inkomensbepaling-loondienst-op": {
@@ -6404,7 +6416,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-los-ik-hdn-poortwachter-foutcodes-op-bij-tp-nummers": {
-"h": "54958a8d05a6e3fc",
+"h": "36b1aa16f222d39b",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-los-ik-het-probleem-op-waarbij-een-bestaande-hypotheek-niet-automatisch-wordt-meegenom": {
@@ -6424,7 +6436,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-maak-ik-een-nieuw-dossier-aan-bij-doorstroming-van-bestaande-klanten": {
-"h": "49266fd94ead98e9",
+"h": "ad7112850cfb0804",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-maak-ik-een-ontbrekende-aanbieder-zichtbaar-in-eblinqx-hypotheekadvies": {
@@ -6456,7 +6468,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-registreer-ik-een-duo-studieschuld-in-eblinqx-hypotheekadvies": {
-"h": "de1a190208d2fe59",
+"h": "76ebb7a381941e38",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-registreer-ik-een-uitkerende-lijfrenterekening-in-eblinqx-hypotheekadvies": {
@@ -6464,7 +6476,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-registreer-ik-vervroegd-pensioen-bij-een-klant": {
-"h": "0d93d204e5bfe5fa",
+"h": "dddd82a55acdd68f",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-selecteer-ik-nhg-met-of-zonder-kosten-per-leningdeel": {
@@ -6480,7 +6492,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-start-ik-met-een-verzekerd-bedrag-bij-invoer-orv": {
-"h": "8dba01600516fe80",
+"h": "c4c5bbd85d1ccbad",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-de-koppeling-met-faster-forward-in-eblinqx-hypotheekadvies-in": {
@@ -6488,7 +6500,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-de-opnameperiode-in-bij-een-bestaande-orv": {
-"h": "3aac203984430fef",
+"h": "01967973a50fdee7",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-de-rekendatum-correct-in-voor-hypotheekberekeningen": {
@@ -6500,7 +6512,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-zelf-de-opnameperiode-in-bij-een-bestaande-orv": {
-"h": "a750e3d7f341ad20",
+"h": "39d0da05c418f099",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-zelf-de-toetsrente-in-voor-eblinqx-hypotheekadvies": {
@@ -6520,7 +6532,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-vergelijk-en-aanvraag-je-een-orv-van-a-s-r-in-eblinqx-hypotheekadvies": {
-"h": "336388f9cf9893c7",
+"h": "99b0a26364a2bee7",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-vergelijk-ik-bestaande-leningdelen-met-nieuwe-rentevoorwaarden": {
@@ -6592,7 +6604,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-vind-ik-acceptatievoorwaarden-van-geldverstrekkers-in-eblinqx-hypotheekadvies": {
-"h": "07f2d579760ab6c8",
+"h": "e74ebfca7a184c2a",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-vind-ik-de-maximale-leencapaciteit-bij-een-klant-die-binnen-10-jaar-aow-ontvangt": {
@@ -6616,11 +6628,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-voeg-ik-een-tweede-partner-toe-in-eblinqx-hypotheekadvies": {
-"h": "1daebf878e8fce75",
+"h": "bb6ebda08a9bcf4b",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-voeg-ik-een-woonlastenbeschermer-toe-en-wat-zijn-de-maximale-bedragen": {
-"h": "b8d558ea7ef01761",
+"h": "67f1e82146efb87f",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-voeg-ik-extra-jaarlijkse-aflossingen-toe-aan-een-leningdeel": {
@@ -6768,7 +6780,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-wordt-aow-berekend-bij-ontslag-hoofdelijke-aansprakelijkheid-oha": {
-"h": "d41810716b4ba549",
+"h": "4d365621120419b7",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-wordt-de-toetslast-berekend-bij-scenario-10-jaar-voor-aow-met-meerdere-aanvragers": {
@@ -6796,7 +6808,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-wordt-vakantiegeld-herberekend-bij-wijzigen-maandinkomen": {
-"h": "02c50944d5dd6d11",
+"h": "28b4242ec30435c7",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/hoe-wordt-wga-inkomen-verwerkt-bij-de-toetsing-in-eblinqx-hypotheekadvies": {
@@ -6856,11 +6868,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/kan-ik-het-klantprofiel-digitaal-door-de-klant-laten-invullen": {
-"h": "7e88a3b7286dea92",
+"h": "e08397fcf8a2a546",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/kan-ik-mijn-aanvraag-tussentijds-opslaan-in-eblinqx-hypotheekadvies": {
-"h": "29469fae3eede2d7",
+"h": "d19a4b5c5878b4f7",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/kan-ik-mijn-eigen-huisstijl-toepassen-in-eblinqx-hypotheekadvies-rapportages": {
@@ -6877,6 +6889,10 @@
 },
 "hypotheekadvies-helpcenter/mijn-factuur-is-meer-gestegen-dan-het-gecommuniceerde-indexatiepercentage-waarom": {
 "h": "72767e18f0ab8694",
+"d": "2026-12-10"
+},
+"hypotheekadvies-helpcenter/netto-pensioenregeling-vastleggen-in-eblinqx-hypotheekadvies": {
+"h": "bfb6ed436c3deb2b",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/nieuwe-gebruiker-aanmaken-in-hypotheekadvies": {
@@ -6947,6 +6963,10 @@
 "h": "20238639759cd366",
 "d": "2026-12-10"
 },
+"hypotheekadvies-helpcenter/restant-eindkapitaal-vastleggen-bij-een-annuitair-dalende-orv": {
+"h": "516d646a2e1e2afd",
+"d": "2026-12-10"
+},
 "hypotheekadvies-helpcenter/storing-bij-hdn": {
 "h": "4d7dc5684aa6a6fd",
 "d": "2026-12-10"
@@ -6980,7 +7000,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/voorwaarden-van-geldverstrekkers-vergelijken-in-eblinqx-hypotheekadvies": {
-"h": "3fc5fd098abe7377",
+"h": "fb91ea254b4cf8bf",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waar-is-het-netto-maandinkomen-bij-arbeidsongeschiktheid-op-gebaseerd": {
@@ -7004,7 +7024,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waar-voer-ik-ontbrekende-aow-jaren-kortingsjaren-in-eblinqx-hypotheekadvies-in": {
-"h": "dd0fc2a6adb2389b",
+"h": "43dd5890e73bfcf5",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-blijven-instellingen-bij-meerekenen-in-maandlasten-niet-staan-en-hoe-los-ik-dit-op": {
@@ -7012,7 +7032,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-geeft-rapportage-geen-resultaat-bij-meerdere-onderpanden": {
-"h": "0e453bae1affbb8f",
+"h": "e04e716ad4594f9f",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-is-de-aanvraagknop-niet-zichtbaar-in-eblinqx-hypotheekadvies": {
@@ -7028,7 +7048,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-is-het-inkomen-niet-aanpasbaar-en-ontbreekt-het-potloodje-in-het-dossier": {
-"h": "dcb07eef73523d9e",
+"h": "4c0cf50a021959d4",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-is-het-niet-mogelijk-om-een-geldverstrekker-te-kiezen-in-de-orientatiemodule": {
@@ -7052,7 +7072,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-kan-het-arbeidsongeschiktheidsinkomen-hoger-zijn-dan-het-inkomen-bij-werken": {
-"h": "0a7c8e5e46118f41",
+"h": "880e2a2d882ed505",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-kan-het-tekort-bij-cbi-per-persoon-onverwacht-verschillen": {
@@ -7068,7 +7088,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-kan-ik-de-eigenwoningreserve-in-het-tabblad-woning-niet-aanpassen-of-verwijderen": {
-"h": "2ed486e19beea074",
+"h": "4b650de6a25257bc",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-kan-ik-geen-hypotheekaanvraag-doen-bij-westlandutrecht-bank-via-hdn": {
@@ -7088,7 +7108,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-kan-ik-partnergegevens-niet-aanpassen-in-blinqx-verzekering-hypotheek": {
-"h": "3cafca63f8edd19e",
+"h": "368e131849376cb9",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-komt-de-rente-van-mijn-nieuwe-ing-leningdeel-niet-in-het-voorstel-en-kan-ik-de-opti": {
@@ -7176,11 +7196,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-worden-meerdere-orv-dekkingen-niet-automatisch-meegenomen-in-de-overlijdensanalyse": {
-"h": "4c4782efe7f8cd1d",
+"h": "f1024c9e37a001e7",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-worden-vinkjes-voor-meerekenen-in-maandlasten-niet-opgeslagen": {
-"h": "5e2d52d3c0247ee4",
+"h": "3092bd4331cfcfac",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-alleen-de-laatste-hypotheek-meegenomen-bij-de-berekening-in-fastlane": {
@@ -7188,7 +7208,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-allianz-orv-voor-alleenstaande-premie-niet-getoond-in-fastlane": {
-"h": "dc335c2f44a9463c",
+"h": "4b634d2ab0ca4e26",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-borgtochtprovisie-automatisch-toegevoegd-aan-inbreng-eigen-geld-bij-nhg": {
@@ -7200,7 +7220,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-de-maandlastenbeschermer-zelfstandigen-van-taf-niet-getoond": {
-"h": "d273ba4272be2c45",
+"h": "1ceaca1450c163d0",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-de-obvion-rentekorting-van-0-05-niet-getoond-in-eblinqx-hypotheekadvies": {
@@ -7208,7 +7228,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-het-rentepercentage-bij-orv-aanvragen-afgerond": {
-"h": "9d660d84fef82add",
+"h": "5364fe112af7f69c",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-het-veld-bruto-jaarinkomen-bij-pensioenregeling-automatisch-ingevuld": {
@@ -7216,11 +7236,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-loondoorbetaling-bij-ziekte-niet-aangepast-na-wijziging-van-inkomen": {
-"h": "ba16a9db68809944",
+"h": "ef93da3b071a0dd2",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-mijn-bestaande-orv-niet-meegenomen-in-de-overlijdensberekening": {
-"h": "904aa00f6a4ed59b",
+"h": "d0942df06064eff6",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-wga-uitgebreid-niet-meegenomen-bij-verantwoord-blijven-lenen": {
@@ -7228,7 +7248,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-zie-ik-ao-ww-tekstblokken-bij-clienten-zonder-normaal-inkomen": {
-"h": "71e3fe0c358ec909",
+"h": "8eef386b75ccb30a",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-zijn-bestaande-leningdelen-niet-volledig-zichtbaar-bij-hypotheek-samenstellen-in-ee": {
@@ -7236,7 +7256,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-zijn-er-geen-opties-zichtbaar-bij-het-toevoegen-van-een-abonnement": {
-"h": "291a3e84e725bc60",
+"h": "d89256bc2834c765",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/waarom-zijn-er-verschillen-in-het-cbi-bij-invoer-en-bij-verantwoord-blijven-wonen": {
@@ -7268,7 +7288,7 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/wat-betekent-de-melding-geen-autorisatie-orv-bij-scildon-in-orv-vergelijking": {
-"h": "4c61cf1ac00ce1e0",
+"h": "a587945fca036e78",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/wat-betekent-de-melding-over-box-1-en-box-3-bij-het-oversluiten-van-een-persoonlijke-lenin": {
@@ -7300,11 +7320,11 @@
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/welke-looptijd-kan-ik-kiezen-bij-een-orv-vergelijking-in-eblinqx-hypotheekadvies": {
-"h": "5b475710be93d637",
+"h": "b5520361f5256abb",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/welke-maximale-looptijden-en-ingangsdatums-gelden-voor-woonlastenbeschermers-van-taf-en-cr": {
-"h": "37a5f09206274200",
+"h": "9292a29417ac8627",
 "d": "2026-12-10"
 },
 "hypotheekadvies-helpcenter/welke-opties-zijn-er-voor-het-aankopen-van-erfpachtgrond": {
@@ -9068,7 +9088,7 @@
 "d": "2026-12-10"
 },
 "kennisbanken": {
-"h": "71086f8f54e66956",
+"h": "3fc2fdd569fe7af1",
 "d": "2026-12-10"
 },
 "kent-digimap-tips-al": {
