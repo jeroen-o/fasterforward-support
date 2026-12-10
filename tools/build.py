@@ -404,6 +404,13 @@ def load_sources():
             p["raw"] = {"title": d["titel"], "html": d["html"], "posted": "", "updated": d.get("datum", HANDLEIDING_DATUM),
                         "hero": None, "ogimg": None, "crumbs": []}
             p["rawsrc"] = "handleiding"
+        elif d.get("type") == "vervanging":  # bestaand artikel krijgt een nieuwe, volledige tekst (zelfde adres)
+            p = pages.get(norm(BASE + "/kennisbank/" + d["doel"] + "/"))
+            if p and p.get("raw"):
+                p["raw"]["html"] = d["html"]
+                p["raw"]["title"] = p["t"] = d["titel"]
+                p["raw"]["updated"] = fmt_date(date.fromisoformat(d["datum"])) if d.get("datum") else HANDLEIDING_DATUM
+                p["summary"] = d.get("samenvatting", p.get("summary", ""))
         elif d.get("type") == "aanvulling":
             p = pages.get(norm(BASE + "/kennisbank/" + d["doel"] + "/"))
             if p and p.get("raw"):
@@ -3958,6 +3965,8 @@ def hc_artikelen(c):
             m = eigen.get(titel_sleutel(a["titel"]))
             if not m:
                 uit.append(a)
+            elif m[1] is None:
+                continue
             elif a["tekst"]:
                 nieuw = woorden(a["tekst"]) - m[1]
                 if len(nieuw) > 0.25 * max(1, len(woorden(a["tekst"]))):
@@ -4024,6 +4033,13 @@ def eigen_kb_titels():
                 tekst = re.sub(r"<[^>]+>", " ", s[i:s.find("</article>", i)]) if i > 0 else ""
                 pad = os.path.relpath(os.path.dirname(f), ROOT).replace(os.sep, "/")
                 _EIGEN_KB[titel_sleutel(re.sub(r"<[^>]+>", "", m.group(1)))] = (pad, woorden(tekst))
+        # vervangen artikelen met een nieuwe titel: de oude titel blijft herkenbaar (anders komt de helpcenter-kopie terug)
+        for f in glob.glob(os.path.join(SRC, "handleidingen", "*.json")):
+            d = json.load(open(f, encoding="utf8"))
+            if d.get("type") == "vervanging" and d.get("oude_titel"):
+                nieuw_ = _EIGEN_KB.get(titel_sleutel(d["titel"]))
+                if nieuw_:
+                    _EIGEN_KB[titel_sleutel(d["oude_titel"])] = (nieuw_[0], None)  # None: volledig vervangen, kopie niet tonen
     return _EIGEN_KB
 
 

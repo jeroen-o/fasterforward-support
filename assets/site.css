@@ -617,3 +617,4 @@ form.cf fieldset{border:0;padding:0;margin:0 0 12px}form.cf legend{font-weight:7
 @media (max-width:600px){.cf-grid{grid-template-columns:1fr}}
 form.cf button{font-family:inherit;font-weight:700}
 .cf-opt{font-weight:400;color:#5B6573}.cf-uitleg{font-size:13.5px;color:#5B6573;margin:0 0 8px}form.cf fieldset+fieldset{border-top:1px solid #E3E8EE;padding-top:12px}
+.content .note>b:first-child{display:block;margin-bottom:4px}
