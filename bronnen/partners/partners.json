@@ -672,5 +672,36 @@
     "jeroen.oversteegen@blinqx.tech"
    ]
   ]
+ },
+ {
+  "slug": "intellecta",
+  "titel": "Intellecta",
+  "tags": [
+   "Hypotheekadvies",
+   "Rekentools"
+  ],
+  "samenvatting": "Intellecta ontwikkelt slimme rekentools voor de adviespraktijk. Met InkomensAnalyse bereken je het inkomen van ondernemers snel, transparant en herleidbaar tot de bron.",
+  "html": "<p>Intellecta ontwikkelt slimme rekentools voor de adviespraktijk. Met <strong>InkomensAnalyse</strong> bereken je het inkomen van ondernemers snel, transparant en herleidbaar tot de bron. InkomensAnalyse is beschikbaar als bètaversie vanaf 14 december.</p>\n<h2>Over Intellecta</h2>\n<p>Intellecta ontwikkelt tools die het rekenwerk eenvoudiger maken, zodat jij ondernemers met inzicht en vertrouwen kunt adviseren. De oprichters komen zelf uit de adviespraktijk en kennen het uitzoekwerk dat een ondernemersdossier vraagt: jaarrekeningen doorgronden, correcties toepassen en bepalen welke route past, terwijl je bij aanvang nog niet weet op welk toetsinkomen je uitkomt. Vanuit één uitgangspunt bouwt Intellecta aan eenvoud: de ondernemer verdient dezelfde aandacht als ieder ander.</p>\n<p>De oprichters: <strong>Gijs Dekkers</strong> (product en bedrijfsvoering), <strong>Lex Ortmans</strong> (strategie en partners) en <strong>Lars Fafié</strong> (commercie en financiën). Impact leidt adviseurs op in het werken met de analysetool.</p>\n<h2>InkomensAnalyse: ondernemersinkomen, helder onderbouwd</h2>\n<p>De rekentool helpt je het ondernemersinkomen snel, transparant en betrouwbaar te berekenen, van de aangeleverde stukken tot een onderbouwde uitkomst, in drie stappen:</p>\n<ol>\n<li><strong>Van stukken naar cijfers:</strong> jaarrekeningen, loonstroken en aangiftes worden uitgelezen. De cijfers worden eerst aan jou voorgelegd.</li>\n<li><strong>Jij controleert en bevestigt:</strong> jij kent het dossier en bevestigt de gegevens voordat de berekening start. De regie blijft bij jou.</li>\n<li><strong>Een herleidbare uitkomst:</strong> je ziet de gevolgde route, de correcties en het document waaruit elk bedrag komt. Voor jou én de acceptant.</li>\n</ol>\n<p>Ook complexe structuren, zoals een dga met een holding en meerdere werkmaatschappijen, worden geconsolideerd doorgerekend. De berekening volgt het NHG-toetskader Inkomensverklaring Ondernemer.</p>\n<h2>Wat levert het je op als adviseur?</h2>\n<ul>\n<li><strong>Jij bepaalt, Intellecta rekent:</strong> de tool ondersteunt je werk. Intellecta neemt geen advies- of acceptatiebesluit over.</li>\n<li><strong>Vaste regels, dezelfde uitkomst:</strong> het toetsinkomen wordt berekend volgens vaste rekenregels. Dezelfde stukken leveren dezelfde uitkomst op.</li>\n<li><strong>Herleidbaar tot de bron:</strong> elke uitkomst heeft een onderbouwing, zodat je het gesprek met de ondernemer goed kunt voorbereiden.</li>\n<li><strong>Minder uitzoekwerk:</strong> meer ruimte voor het advies zelf.</li>\n</ul>\n<h2>Zorgvuldig met gegevens</h2>\n<p>Wie met de software van Intellecta werkt, vertrouwt klantgegevens toe. Intellecta treedt op als verwerker; wat met die gegevens mag gebeuren, wordt vastgelegd in een verwerkersovereenkomst.</p>\n<ul><li>Verwerking binnen de EU</li><li>Toegang alleen voor gebruikers van het eigen kantoor</li><li>Bewaren zolang nodig, daarna verwijderen</li></ul>\n<h2>Veelgestelde vragen</h2>\n<h3>Voor wie is InkomensAnalyse bedoeld?</h3>\n<p>Voor financieel adviseurs die ondernemers adviseren en hun ondernemersinkomen transparant en betrouwbaar willen berekenen.</p>\n<h3>Welke stukken worden uitgelezen?</h3>\n<p>Jaarrekeningen, loonstroken en aangiftes. De uitgelezen cijfers worden aan de adviseur voorgelegd voordat er wordt gerekend.</p>\n<h3>Wat doet Intellecta niet?</h3>\n<p>Intellecta geeft geen hypotheekadvies, neemt geen acceptatiebesluit en beoordeelt geen aanvraag. De software is beslissingsondersteunend: hij leest uit, rekent en onderbouwt. Wat daarmee gebeurt, bepaalt de adviseur.</p>\n<h2>Meer weten?</h2>\n<p>Neem contact op met Intellecta via <a href=\"mailto:info@intellecta.nl\">info@intellecta.nl</a>; je krijgt antwoord van een van de drie oprichters. Of kijk op <a href=\"https://intellecta.nl/\" target=\"_blank\" rel=\"noopener\">intellecta.nl</a>.</p>\n<p class=\"btn-row\"><a class=\"btn-out cta\" href=\"https://intellecta.nl/#contact\" target=\"_blank\" rel=\"noopener\">Maak kennis met Intellecta ↗</a></p>",
+  "afbeelding": "intellecta.webp",
+  "bron": "https://verzekeringhypotheek.blinqx.tech/partners/intellecta",
+  "stand": "11 december 2026",
+  "video": [
+   "bronnen/intellecta/inkomensanalyse-demo.mp4",
+   "bronnen/intellecta/inkomensanalyse-demo.webp",
+   "InkomensAnalyse van Intellecta: ondernemersinkomen helder onderbouwd",
+   "Demo van InkomensAnalyse: één dga, een holding en twee werkmaatschappijen; stukken uploaden en uitlezen, en het toetsinkomen geconsolideerd uitrekenen.",
+   "PT1M26S",
+   "Demo InkomensAnalyse: van geüploade stukken naar een onderbouwd toetsinkomen (1,5 minuut)."
+  ],
+  "contact": [
+   [
+    "Milan Akavia",
+    "milan.akavia@blinqx.tech"
+   ],
+   [
+    "Jeroen Oversteegen",
+    "jeroen.oversteegen@blinqx.tech"
+   ]
+  ]
  }
 ]

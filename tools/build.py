@@ -3258,6 +3258,7 @@ document.querySelectorAll('.ptag').forEach(function(b){{b.addEventListener('clic
     {f'<figure><img src="{pp.rel("bronnen/partners/" + p["afbeelding"])}" alt="{esc(p["titel"])}" loading="lazy"></figure>' if p["afbeelding"] else ""}</div>
   {MHZ_VIDEO(pp) if p["slug"] == "mijnhuiszaken" else ""}
   {video_fig(pp, WOONPRIJS_VIDEO[0], WOONPRIJS_VIDEO[1], WOONPRIJS_VIDEO[2], WOONPRIJS_VIDEO[3], WOONPRIJS_VIDEO[4], WOONPRIJS_VIDEO[5]) if p["slug"] == "woonprijs" else ""}
+  {video_fig(pp, *p["video"]) if p.get("video") else ""}
   <div class="partner-tekst">{inh}</div>
   <h2 class="wth">Contact en samenwerking</h2>
   <p>Door de samenwerking en koppeling met het eBlinqx-platform maken onze partners het proces voor de klant en het intermediair beter en efficiënter.{" Voor meer informatie, neem contact op met:" if p.get("contact") else " Meer weten over deze partner? Mail <a href=\"mailto:relatie-vh@blinqx.tech\">relatie-vh@blinqx.tech</a>."}</p>

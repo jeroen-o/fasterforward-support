@@ -9392,123 +9392,127 @@
 "d": "2026-12-11"
 },
 "partners": {
-"h": "8dfc8a08490e486f",
+"h": "42f3ae2335e61ad4",
 "d": "2026-12-11"
 },
 "partners/betabit-fenetre-maatwerksoftware-en-koppelingen": {
-"h": "eb48ea1e98a54475",
+"h": "51e0d08ce6b1241a",
 "d": "2026-12-11"
 },
 "partners/bnp-paribas-cardif-bankgaranties": {
-"h": "397e45f6dfa87335",
+"h": "6f4ec8238fb9f2b1",
 "d": "2026-12-11"
 },
 "partners/bureau-dfo": {
-"h": "ce16238f8bdc1c2a",
+"h": "10bd30766db0d8fe",
 "d": "2026-12-11"
 },
 "partners/deck-verzekeringen": {
-"h": "52c35460f5916051",
+"h": "63d9aef3b310a781",
 "d": "2026-12-11"
 },
 "partners/denk-internet-solutions": {
-"h": "1a74116d0586875e",
+"h": "12fccdf24918ba6e",
 "d": "2026-12-11"
 },
 "partners/digital-only": {
-"h": "3a320ad718e871db",
+"h": "a321fd895b55e171",
 "d": "2026-12-11"
 },
 "partners/doelbeleggen-nl": {
-"h": "d6e98d92319392fe",
+"h": "9ffff3e5b415fd60",
 "d": "2026-12-11"
 },
 "partners/draagplicht-nl-fiscaal-paspoort": {
-"h": "d8d48eb59f79e10a",
+"h": "8f8217920e3571d4",
 "d": "2026-12-11"
 },
 "partners/duurzaamheidsprofiel-gratis-duurzaamheidsrapport": {
-"h": "6bb67eb676226c4a",
+"h": "c3764959d7d56f6c",
 "d": "2026-12-11"
 },
 "partners/expertbox": {
-"h": "3dc4b6842b97accf",
+"h": "72a99c81f990263c",
 "d": "2026-12-11"
 },
 "partners/fintool-de-kennispartner": {
-"h": "baf306e6da8a270f",
+"h": "57bef5f154857e9e",
 "d": "2026-12-11"
 },
 "partners/gratis-woningwaarde-rapport": {
-"h": "7d32615a24571afb",
+"h": "39bfa6c5f6abf43a",
 "d": "2026-12-11"
 },
 "partners/huizengids-nl": {
-"h": "f88abede9e8f45d0",
+"h": "46324d83c415cf9c",
 "d": "2026-12-11"
 },
 "partners/hypothecair-planner-nvhp": {
-"h": "1188b659408f587c",
+"h": "b492d9d2bc8d696c",
 "d": "2026-12-11"
 },
 "partners/hypotheekadviseur-zoeker": {
-"h": "30f83c73c1764b57",
+"h": "facc8d7269f60f64",
 "d": "2026-12-11"
 },
 "partners/impact-financiele-opleidingen": {
-"h": "b59b5e29d0aad430",
+"h": "482093c8ce4e095c",
+"d": "2026-12-11"
+},
+"partners/intellecta": {
+"h": "df7de4f89ac9b3a2",
 "d": "2026-12-11"
 },
 "partners/jens-onderlinge-hypotheken": {
-"h": "b8aba3bae78d15fd",
+"h": "252b83d6f9ef2424",
 "d": "2026-12-11"
 },
 "partners/m-de-wft-uitbestedingspartner": {
-"h": "f13da7deb5e059ec",
+"h": "34b112a527e4d1e5",
 "d": "2026-12-11"
 },
 "partners/maatwerk-woondiensten-taxaties-bouwkeuringen-en-energielabels": {
-"h": "84d1aac27a72e7ec",
+"h": "ba3f6fb17920498b",
 "d": "2026-12-11"
 },
 "partners/mijnhuiszaken": {
-"h": "cc2c36202f3cbf12",
+"h": "e51de15950945ac8",
 "d": "2026-12-11"
 },
 "partners/nationale-waarborg": {
-"h": "6724ddc76bb63ed8",
+"h": "6dd83e53be4fda91",
 "d": "2026-12-11"
 },
 "partners/nnek-nl": {
-"h": "6d02758a43d4a4b4",
+"h": "59c99d7c80ec4f31",
 "d": "2026-12-11"
 },
 "partners/positief-wonen": {
-"h": "30b9347e60fb176c",
+"h": "8254a780a86f6242",
 "d": "2026-12-11"
 },
 "partners/ratio-letselschade": {
-"h": "fb8e3394018acb59",
+"h": "8dad7df6878916a3",
 "d": "2026-12-11"
 },
 "partners/rekentools-voor-op-de-website": {
-"h": "6510051cc3ec1677",
+"h": "b6f3ae731062c578",
 "d": "2026-12-11"
 },
 "partners/taxatheek-nl": {
-"h": "00a9a362b40756ee",
+"h": "7ddc278df5cb76e1",
 "d": "2026-12-11"
 },
 "partners/wizzer-snelle-en-betrouwbare-online-woningwaardering": {
-"h": "3697d18aa9df2bc9",
+"h": "1775f7eda022d078",
 "d": "2026-12-11"
 },
 "partners/woonprijs": {
-"h": "57d702a249cd0f3e",
+"h": "4727b917e2e7bcdc",
 "d": "2026-12-11"
 },
 "partners/yes-co-eblinqx-makelaars-software": {
-"h": "24a1c1c2d34a2b3e",
+"h": "c9b0daa95473c2f0",
 "d": "2026-12-11"
 },
 "per-15-oktober-mag-software-geen-tussenpersoongegevens-meer-aanpassen": {
