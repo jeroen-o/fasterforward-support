@@ -72,7 +72,7 @@
 "d": "2026-12-11"
 },
 "adviesbox-classic": {
-"h": "870e790c79fb952a",
+"h": "41ba621d4f3bc8cb",
 "d": "2026-12-11"
 },
 "adviesbox-classic/aanvraagproces-voor-een-abn-amro-of-florius-verhuurhypotheek": {
@@ -80,7 +80,7 @@
 "d": "2026-12-11"
 },
 "adviesbox-classic/adviesbox-2026-3-is-beschikbaar": {
-"h": "8791a685c592b81e",
+"h": "64107eaf0b47cc5b",
 "d": "2026-12-11"
 },
 "adviesbox-classic/adviesbox-kan-blijven-hangen": {
@@ -1836,11 +1836,11 @@
 "d": "2026-12-11"
 },
 "adviesbox-classic/nieuw-in-adviesbox-duale-toetsing-nhg-en-trhk-2027-en-draagplichtovereenkomst": {
-"h": "3d8e32057fda9cc6",
+"h": "eef85962bd51a2fe",
 "d": "2026-12-11"
 },
 "adviesbox-classic/nieuwsoverzicht-adviesbox": {
-"h": "72a03aa6eb7bc38c",
+"h": "18ae30f720c286a6",
 "d": "2026-12-11"
 },
 "adviesbox-classic/obvion-woon-verhuur-hypotheek-invoeren-in-adviesbox": {
@@ -2128,7 +2128,7 @@
 "d": "2026-12-11"
 },
 "adviesbox-classic/verduurzamingstoolbox-van-hdn-nu-beschikbaar-in-adviesbox": {
-"h": "e5cf93ac8a188a8b",
+"h": "884cb1cc6944e386",
 "d": "2026-12-11"
 },
 "adviesbox-classic/verschil-in-leencapaciteit-bij-nieuwbouwwoningen-door-energielabel": {
@@ -2156,7 +2156,7 @@
 "d": "2026-12-11"
 },
 "adviesbox-classic/vrijdag-29-mei-2026-geen-update-mogelijk-vanaf-10-00-uur-uitrol-release-2026-3": {
-"h": "e6483dd9aa415237",
+"h": "5f319625cbd0628b",
 "d": "2026-12-11"
 },
 "adviesbox-classic/waar-controleer-ik-of-een-hdn-bericht-is-verzonden": {
@@ -2692,7 +2692,7 @@
 "d": "2026-12-11"
 },
 "adviesbox-classic/wanneer-worden-voorwaarden-en-normen-voor-het-nieuwe-jaar-in-adviesbox-aangepast": {
-"h": "facb63650ccad34c",
+"h": "3525a6ef69902f7c",
 "d": "2026-12-11"
 },
 "adviesbox-classic/wanneer-wordt-bij-krediettoetsing-de-normatieve-last-van-2-toegepast": {
@@ -2925,6 +2925,10 @@
 },
 "adviesbox-classic/wijziging-boeterenteberekening-adviesbox-per-20-juni-2018": {
 "h": "d2732225f95c01b3",
+"d": "2026-12-11"
+},
+"adviesbox-classic/woensdag-16-december-2026-release-adviesbox-2026-4-hdn-26-1-en-nhg-2027": {
+"h": "67ae5b659fed853a",
 "d": "2026-12-11"
 },
 "adviesbox-classic/woningverdeling-bij-echtscheiding-instellen-in-adviesbox": {
@@ -3924,7 +3928,7 @@
 "d": "2026-12-11"
 },
 "eblinqx-helpcenter": {
-"h": "509807ca0790c355",
+"h": "ad66010fcd86b69c",
 "d": "2026-12-11"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
@@ -3945,10 +3949,6 @@
 },
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "379e976f8f1e33aa",
-"d": "2026-12-11"
-},
-"eblinqx-helpcenter/afm-marktmonitor-invullen": {
-"h": "32f4ed77cb6e336c",
 "d": "2026-12-11"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
@@ -4004,7 +4004,7 @@
 "d": "2026-12-11"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "1f4a77ab2f4fdb5b",
+"h": "bdfbebff0f12c7bd",
 "d": "2026-12-11"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
@@ -4676,7 +4676,7 @@
 "d": "2026-12-11"
 },
 "finly": {
-"h": "a974994d0ab38699",
+"h": "610791d4854f633b",
 "d": "2026-12-11"
 },
 "finly-crm": {
@@ -4965,6 +4965,10 @@
 },
 "finly/e-mail-koppelen-aan-een-klant-of-dossier-in-het-crm": {
 "h": "764a126b5647be86",
+"d": "2026-12-11"
+},
+"finly/eblinqx-connect": {
+"h": "c9d824cbddc4971e",
 "d": "2026-12-11"
 },
 "finly/eblinqx-hypotheken-instellen-en-koppeling-inrichten": {
@@ -7512,7 +7516,7 @@
 "d": "2026-12-11"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "d224b19645cb0767",
+"h": "41d9e80909de2ceb",
 "d": "2026-12-11"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
@@ -9088,7 +9092,7 @@
 "d": "2026-12-11"
 },
 "kennisbanken": {
-"h": "58b5995eb3753804",
+"h": "0dc0fd48c5227edc",
 "d": "2026-12-11"
 },
 "kent-digimap-tips-al": {
@@ -9848,7 +9852,7 @@
 "d": "2026-12-11"
 },
 "sites/adviesbox-nl": {
-"h": "c80fbbbbd49094e7",
+"h": "68cc0d320aae6bc6",
 "d": "2026-12-11"
 },
 "sites/aplaza-nl": {
@@ -10120,7 +10124,7 @@
 "d": "2026-12-11"
 },
 "tips": {
-"h": "a67fc4f583d0ac33",
+"h": "95ccca6ed8fb7968",
 "d": "2026-12-11"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
