@@ -7,6 +7,8 @@
 (function () {
   "use strict";
   var IDX = window.ZOEKINDEX || [];
+  var SYN = {};  // woord -> andere woorden uit dezelfde synoniemengroep (tools/synoniemen.json)
+  (window.ZOEKSYN || []).forEach(function (g) { g.forEach(function (w) { SYN[w] = g.filter(function (x) { return x !== w; }); }); });
   var STOP = { de: 1, het: 1, een: 1, en: 1, van: 1, in: 1, op: 1, voor: 1, met: 1, je: 1, is: 1, te: 1, ik: 1, hoe: 1, wat: 1, kan: 1, aan: 1, bij: 1, of: 1, om: 1, mijn: 1 };
   var PAGE = 25;
   var input = document.querySelector(".search input");
@@ -69,6 +71,7 @@
     r._t = " " + norm(r.t) + " ";
     r._c = " " + norm(r.c) + " ";
     r._x = " " + norm(r.x) + " ";
+    r._tj = r._t.replace(/ /g, "");
   });
 
   function count(hay, needle, max) {
@@ -82,6 +85,7 @@
     if (r._t.indexOf(" " + t + " ") !== -1) s += 30;
     else if (r._t.indexOf(" " + t) !== -1) s += 20;
     else if (r._t.indexOf(t) !== -1) s += 10;
+    else if (t.length >= 6 && r._tj.indexOf(t) !== -1) s += 18;  // samenstelling: desktoptaxatie = Desktop taxaties
     if (r._c.indexOf(" " + t) !== -1) s += 6;
     var w = count(r._x, " " + t, 8);
     if (w) s += 4 + w;
@@ -110,6 +114,7 @@
         var total = 0, hit = 0;
         for (var i = 0; i < terms.length; i++) {
           var s = scoreTerm(r, terms[i], tstems[i]);
+          (SYN[terms[i]] || []).forEach(function (a) { var s2 = Math.round(scoreTerm(r, a, stem(a)) * 0.85); if (s2 > s) s = s2; });
           if (s) { hit++; total += s; } else if (all) return;
         }
         if (!hit) return;
@@ -150,6 +155,8 @@
   function treft(w) {
     for (var i = 0; i < terms.length; i++) {
       if (w.indexOf(terms[i]) === 0) return terms[i].length;
+      var al = SYN[terms[i]] || [];
+      for (var k = 0; k < al.length; k++) if (w.indexOf(al[k]) === 0) return al[k].length;
       if (tstems[i] && tstems[i].length >= 3 && stem(w) === tstems[i]) return w.length;
     }
     return 0;

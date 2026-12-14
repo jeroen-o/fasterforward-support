@@ -1,0 +1,313 @@
+[
+ {
+  "q": "verificatiecode",
+  "verwacht": [
+   "inloggen-met-verificatiecode"
+  ]
+ },
+ {
+  "q": "tweestapsverificatie",
+  "verwacht": [
+   "inloggen-met-verificatiecode",
+   "two-factor-authentication"
+  ]
+ },
+ {
+  "q": "two factor",
+  "verwacht": [
+   "two-factor-authentication",
+   "inloggen-met-verificatiecode"
+  ]
+ },
+ {
+  "q": "2fa",
+  "verwacht": [
+   "inloggen-met-verificatiecode",
+   "two-factor-authentication",
+   "2fa"
+  ]
+ },
+ {
+  "q": "licentie opzeggen",
+  "verwacht": [
+   "kennisbank/gebruiker-opzeggen"
+  ]
+ },
+ {
+  "q": "gebruiker verwijderen",
+  "verwacht": [
+   "kennisbank/gebruiker-opzeggen"
+  ]
+ },
+ {
+  "q": "nieuwe gebruiker",
+  "verwacht": [
+   "kennisbank/nieuwe-gebruiker-aanvragen"
+  ]
+ },
+ {
+  "q": "procesversneller",
+  "verwacht": [
+   "procesversneller/index.html"
+  ]
+ },
+ {
+  "q": "stukken vervallen",
+  "verwacht": [
+   "stukken-per-geldverstrekker"
+  ]
+ },
+ {
+  "q": "brondata",
+  "verwacht": [
+   "procesversneller",
+   "brondata"
+  ]
+ },
+ {
+  "q": "desktoptaxatie",
+  "verwacht": [
+   "fitrex"
+  ]
+ },
+ {
+  "q": "desktop taxatie",
+  "verwacht": [
+   "fitrex"
+  ]
+ },
+ {
+  "q": "fitrex",
+  "verwacht": [
+   "sites/fitrex-nl"
+  ]
+ },
+ {
+  "q": "woonprijs",
+  "verwacht": [
+   "partners/woonprijs"
+  ]
+ },
+ {
+  "q": "mijnhuiszaken",
+  "verwacht": [
+   "mijnhuiszaken"
+  ]
+ },
+ {
+  "q": "mijn huiszaken",
+  "verwacht": [
+   "mijnhuiszaken"
+  ]
+ },
+ {
+  "q": "pensioencijfer",
+  "verwacht": [
+   "sites/pensioencijfer-nl"
+  ]
+ },
+ {
+  "q": "levenslangrente",
+  "verwacht": [
+   "sites/levenslangrente-nl"
+  ]
+ },
+ {
+  "q": "acceptatievoorwaarden vergelijken",
+  "verwacht": [
+   "sites/acception-nl"
+  ]
+ },
+ {
+  "q": "propositieplaat",
+  "verwacht": [
+   "brochures/propositieplaat"
+  ]
+ },
+ {
+  "q": "brochures",
+  "verwacht": [
+   "brochures/"
+  ]
+ },
+ {
+  "q": "aov vergelijken",
+  "verwacht": [
+   "aov-vergelijken"
+  ]
+ },
+ {
+  "q": "arbeidsongeschiktheidsverzekering vergelijken",
+  "verwacht": [
+   "aov-vergelijken"
+  ]
+ },
+ {
+  "q": "releasenotes hypotheekadvies",
+  "verwacht": [
+   "releasenotes-hypotheekadvies"
+  ]
+ },
+ {
+  "q": "releasenotes fastlane",
+  "verwacht": [
+   "releasenotes-hypotheekadvies"
+  ]
+ },
+ {
+  "q": "leveringsvoorwaarden",
+  "verwacht": [
+   "leveringsvoorwaarden"
+  ]
+ },
+ {
+  "q": "intellecta",
+  "verwacht": [
+   "partners/intellecta"
+  ]
+ },
+ {
+  "q": "letselschade",
+  "verwacht": [
+   "ratio-letselschade"
+  ]
+ },
+ {
+  "q": "einde looptijd",
+  "verwacht": [
+   "sites/eindelooptijd-nl"
+  ]
+ },
+ {
+  "q": "adviescoach",
+  "verwacht": [
+   "adviescoach"
+  ]
+ },
+ {
+  "q": "quinn mail",
+  "verwacht": [
+   "quinn-mail"
+  ]
+ },
+ {
+  "q": "contact support",
+  "verwacht": [
+   "contact/index.html"
+  ]
+ },
+ {
+  "q": "klantportaal",
+  "verwacht": [
+   "uwkluis",
+   "klantportaal"
+  ]
+ },
+ {
+  "q": "uwkluis",
+  "verwacht": [
+   "uwkluis"
+  ]
+ },
+ {
+  "q": "webinar fitrex",
+  "verwacht": [
+   "fitrex-webinar"
+  ]
+ },
+ {
+  "q": "hypotheekonderzoek",
+  "verwacht": [
+   "sites/hypotheekonderzoek-nl"
+  ]
+ },
+ {
+  "q": "orv-api",
+  "verwacht": [
+   "sites/orv-api-nl"
+  ]
+ },
+ {
+  "q": "overlijdensrisicoverzekering api",
+  "verwacht": [
+   "sites/orv-api-nl"
+  ]
+ },
+ {
+  "q": "ikv ondernemer",
+  "verwacht": [
+   "inkomensverklaring-ondernemer"
+  ]
+ },
+ {
+  "q": "inkomensverklaring ondernemer",
+  "verwacht": [
+   "inkomensverklaring-ondernemer"
+  ]
+ },
+ {
+  "q": "wgv",
+  "verwacht": [
+   "werkgeversverklaring"
+  ]
+ },
+ {
+  "q": "orv vergelijker",
+  "verwacht": [
+   "orv-vergelijker"
+  ]
+ },
+ {
+  "q": "overlijdensrisicoverzekering vergelijken",
+  "verwacht": [
+   "orv-vergelijker",
+   "orv-api"
+  ]
+ },
+ {
+  "q": "aov",
+  "verwacht": [
+   "aov"
+  ]
+ },
+ {
+  "q": "my tp",
+  "verwacht": [
+   "mytp",
+   "my-tp"
+  ]
+ },
+ {
+  "q": "premievergelijk",
+  "verwacht": [
+   "mytp",
+   "premievergelijk"
+  ]
+ },
+ {
+  "q": "nota maken",
+  "verwacht": [
+   "factuur"
+  ]
+ },
+ {
+  "q": "faster forward",
+  "verwacht": [
+   "historie",
+   "fasterforward",
+   "faster-forward"
+  ]
+ },
+ {
+  "q": "elements releasenotes",
+  "verwacht": [
+   "releasenotes"
+  ]
+ },
+ {
+  "q": "bkr",
+  "verwacht": [
+   "bkr"
+  ]
+ }
+]

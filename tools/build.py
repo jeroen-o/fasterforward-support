@@ -1519,7 +1519,7 @@ def render_search(pages, cats):
     if os.path.exists(pvf):
         pv = pv_invullen(open(pvf, encoding="utf8").read())
         pv = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", pv, flags=re.S)
-        idx.append({"t": "Proces-versneller: alles op een rij", "h": "procesversneller/index.html", "c": "Proces-versneller", "k": "kennisbank",
+        idx.append({"t": "Procesversneller: alles op een rij", "h": "procesversneller/index.html", "c": "Procesversneller", "k": "kennisbank",
                     "x": re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", pv)))[:200000] + " procesversneller ockto brondata"})
     pvsf = os.path.join(SRC, "procesversneller-stukken.json")
     if os.path.exists(pvsf):
@@ -1530,7 +1530,7 @@ def render_search(pages, cats):
         for g in pvs["geldverstrekkers"]:
             sl = re.sub(r"[^a-z0-9]+", "-", g["partij"].lower()).strip("-")
             idx.append({"t": f'Procesversneller bij {g["partij"]}: welke stukken vervallen met brondata?', "h": f"procesversneller/stukken-per-geldverstrekker/index.html#{sl}",
-                        "c": "Proces-versneller › Stukken per geldverstrekker", "k": "kennisbank",
+                        "c": "Proces-versneller › Stukken per geldverstrekker", "k": "kennisbank", "p": 1,
                         "x": f'{g["partij"]} brondata stukken vervallen stukkenlijst procesversneller ' + " ".join(PV_DOC[x][0] for x in g["stukken"])})
     wtf = os.path.join(SRC, "websitetools.json")
     if os.path.exists(wtf):
@@ -1694,6 +1694,9 @@ def render_search(pages, cats):
         for r_ in idx:
             r_["pr"] = zoek_product(r_)
         idx_js = "window.ZOEKINDEX=" + json.dumps(idx, ensure_ascii=False, separators=(",", ":")) + ";\n"
+        synf = os.path.join(TOOLS, "synoniemen.json")
+        if os.path.exists(synf):
+            idx_js += "window.ZOEKSYN=" + json.dumps(json.load(open(synf, encoding="utf8"))["groepen"], ensure_ascii=False, separators=(",", ":")) + ";\n"
         fh.write(idx_js)
     import hashlib
     idx_v = hashlib.md5(idx_js.encode("utf8")).hexdigest()[:8]
