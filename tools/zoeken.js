@@ -13,6 +13,25 @@
   var resEl = document.getElementById("sres"), cntEl = document.getElementById("scount"), hEl = document.getElementById("sh");
   var moreBtn = document.getElementById("smore");
   var kind = "", shown = 0, results = [], terms = [], tstems = [], timer = null, stemsKlaar = false;
+  var fProd = document.getElementById("fprod"), fDatum = document.getElementById("fdatum"), fSort = document.getElementById("fsort");
+  var MAAND = { januari: 0, februari: 1, maart: 2, april: 3, mei: 4, juni: 5, juli: 6, augustus: 7, september: 8, oktober: 9, november: 10, december: 11 };
+  /* datum van een resultaat ('4 december 2025') als tijdstip, of 0 als er geen datum is */
+  function tijd(r) {
+    if (r._tijd !== undefined) return r._tijd;
+    var m = /(\d{1,2}) ([a-z]+) (\d{4})/.exec((r.d || "").toLowerCase());
+    r._tijd = m && MAAND[m[2]] !== undefined ? new Date(+m[3], MAAND[m[2]], +m[1]).getTime() : 0;
+    return r._tijd;
+  }
+  function pastFilter(r) {
+    if (fProd && fProd.value && r.pr !== fProd.value) return false;
+    if (fDatum && fDatum.value) {
+      var v = fDatum.value, t0 = tijd(r);
+      if (!t0) return false;
+      if (/^\d{4}$/.test(v)) return new Date(t0).getFullYear() === +v;
+      if (t0 < Date.now() - (+v) * 864e5) return false;
+    }
+    return true;
+  }
 
   /* Eenvoudige Nederlandse stemmer (naar het Snowball-algoritme): facturen = factuur, verzekeringen = verzekering. */
   function stem(w) {
@@ -87,6 +106,7 @@
       var out = [];
       IDX.forEach(function (r) {
         if (kind && r.k !== kind && !(kind === "nieuws" && r.k === "tips")) return;
+        if (!pastFilter(r)) return;
         var total = 0, hit = 0;
         for (var i = 0; i < terms.length; i++) {
           var s = scoreTerm(r, terms[i], tstems[i]);
@@ -104,7 +124,8 @@
         if (r.p) total -= 15;               // contactpersoon van een site: de site zelf gaat voor   // eigen supportinhoud gaat bij gelijke score voor
         out.push([total + hit * 10, r]);
       });
-      out.sort(function (a, b) { return b[0] - a[0]; });
+      if (fSort && fSort.value === "nieuw") out.sort(function (a, b) { return tijd(b[1]) - tijd(a[1]) || b[0] - a[0]; });
+      else out.sort(function (a, b) { return b[0] - a[0]; });
       return out.map(function (x) { return x[1]; });
     }
     var list = run(true), loose = false;
@@ -193,6 +214,27 @@
       run(input.value, false);
     });
   });
+  /* productlijst (op aantal) en jaren uit de index; keuzes onthouden in de adres­balk */
+  if (fProd) {
+    var tel = {};
+    IDX.forEach(function (r) { if (r.pr) tel[r.pr] = (tel[r.pr] || 0) + 1; });
+    Object.keys(tel).sort(function (a, b) { return a === "Overig" ? 1 : b === "Overig" ? -1 : tel[b] - tel[a]; }).forEach(function (p) {
+      var o = document.createElement("option"); o.value = p; o.textContent = p === "Overig" ? "Overig / algemeen" : p; fProd.appendChild(o);
+    });
+    var jaren = {};
+    IDX.forEach(function (r) { var t0 = tijd(r); if (t0) jaren[new Date(t0).getFullYear()] = 1; });
+    Object.keys(jaren).sort().reverse().forEach(function (j) { var o = document.createElement("option"); o.value = j; o.textContent = j; fDatum.appendChild(o); });
+    var sp = new URLSearchParams(location.search);
+    [["product", fProd], ["datum", fDatum], ["sort", fSort]].forEach(function (x) {
+      if (sp.get(x[0])) x[1].value = sp.get(x[0]);
+      x[1].addEventListener("change", function () {
+        var u = new URL(location.href);
+        if (x[1].value) u.searchParams.set(x[0], x[1].value); else u.searchParams.delete(x[0]);
+        history.replaceState(null, "", u);
+        run(input.value, false);
+      });
+    });
+  }
   moreBtn.addEventListener("click", renderMore);
   if (input) {
     input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { run(input.value, true); }, 150); });

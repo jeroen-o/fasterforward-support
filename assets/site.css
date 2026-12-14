@@ -619,3 +619,4 @@ form.cf button{font-family:inherit;font-weight:700}
 .cf-opt{font-weight:400;color:#5B6573}.cf-uitleg{font-size:13.5px;color:#5B6573;margin:0 0 8px}form.cf fieldset+fieldset{border-top:1px solid #E3E8EE;padding-top:12px}
 .content .note>b:first-child{display:block;margin-bottom:4px}
 ol.ratio-journey{counter-reset:none;padding-left:22px}ol.ratio-journey li{margin:0 0 10px;padding-left:4px}ol.ratio-journey li::marker{font-weight:700;color:#000}
+.sfilter2{display:flex;flex-wrap:wrap;gap:8px 16px;margin:-6px 0 18px;font-size:13.5px;color:#333}.sfilter2 label{display:flex;align-items:center;gap:6px}.sfilter2 select{font:inherit;border:1px solid #CFCFCF;border-radius:999px;padding:5px 10px;background:#fff;color:#333;max-width:100%}.sfilter2 select:focus{outline:2px solid var(--yellow)}

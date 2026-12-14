@@ -1691,6 +1691,8 @@ def render_search(pages, cats):
             for k in ("t", "c", "x"):
                 if r.get(k):
                     r[k] = kluis_tekst(r[k])
+        for r_ in idx:
+            r_["pr"] = zoek_product(r_)
         idx_js = "window.ZOEKINDEX=" + json.dumps(idx, ensure_ascii=False, separators=(",", ":")) + ";\n"
         fh.write(idx_js)
     import hashlib
@@ -1705,6 +1707,11 @@ def render_search(pages, cats):
     <button type="button" data-k="nieuws" aria-pressed="false">Nieuws &amp; tips</button>
     <button type="button" data-k="video" aria-pressed="false">Video's &amp; e-learning</button>
     <button type="button" data-k="website" aria-pressed="false">eBlinqx website</button>
+  </div>
+  <div class="sfilter2">
+    <label>Product <select id="fprod"><option value="">Alle producten</option></select></label>
+    <label>Datum <select id="fdatum"><option value="">Alle datums</option><option value="30">Afgelopen maand</option><option value="91">Afgelopen 3 maanden</option><option value="365">Afgelopen jaar</option></select></label>
+    <label>Sorteren <select id="fsort"><option value="">Meest relevant</option><option value="nieuw">Nieuwste eerst</option></select></label>
   </div>
   <p id="scount" class="meta" aria-live="polite"></p>
   <div class="exlist" id="sres"></div>
@@ -2574,6 +2581,33 @@ def pv_invullen(doc):
         rijen.append(f' <tr><td>{esc(g["partij"])}</td><td class="num">{n}{" ⚠" if g["aantal_bron"] != n else ""}</td><td>{st}</td></tr>')
     return (doc.replace("{{PV_VERSIE}}", fmt_date(v)).replace("{{PV_VERSIE_KORT}}", v.strftime("%-d-%-m-%Y"))
             .replace("{{PV_TABEL}}", "\n".join(rijen)))
+
+
+def zoek_product(r):
+    """Product van een zoekresultaat, voor het productfilter in de zoeker."""
+    c = r.get("c", "")
+    c0 = c.split(" › ")[0]
+    h = r.get("h", "")
+    h0 = h.split("/")[2] if r.get("ext") and h.startswith("http") else h.split("/")[0]
+    cl = c.lower()
+    if c0.startswith("Adviesbox") or h0.startswith("adviesbox") or "adviesbox" in h0:
+        return "Adviesbox"
+    if "Hypotheekadvies" in c0 or h0 in ("hypotheekadvies-helpcenter", "releasenotes-hypotheekadvies") or "fastlane" in cl:
+        return "eBlinqx Hypotheekadvies"
+    if c0 == "Finly" or h0 in ("finly", "finly-crm") or "finly" in cl:
+        return "Finly"
+    if "FinConnect" in c0 or h0 in ("finconnect", "releasenotes-finconnect"):
+        return "FinConnect"
+    if "FinRust" in c or h0 == "finrust" or "finrust" in h:
+        return "FinRust"
+    if "DIAS" in c0 or h0 == "releasenotes-dias":
+        return "DIAS"
+    if h0 == "procesversneller" or "versneller" in cl:
+        return "Procesversneller"
+    if (r.get("k") in ("kennisbank", "categorie") and h0 in ("kennisbank", "categorien")) or c0.startswith(("Releasenotes Connect", "eBlinqx Connect", "Elements")) \
+            or h0 == "eblinqx-helpcenter" or "connect" in cl or "elements" in cl:
+        return "eBlinqx Connect"
+    return "Overig"
 
 
 def render_procesversneller():
