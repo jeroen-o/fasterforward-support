@@ -72,7 +72,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic": {
-"h": "6c7afd52e947415c",
+"h": "568805e86d00e417",
 "d": "2026-12-14"
 },
 "adviesbox-classic/aanvraagproces-voor-een-abn-amro-of-florius-verhuurhypotheek": {
@@ -1956,7 +1956,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2022-9-895065": {
-"h": "06bdab70a5718136",
+"h": "953fe41107574c68",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2023-2-888801": {
@@ -2004,7 +2004,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2023-7-895047": {
-"h": "c14b06cf25b82c72",
+"h": "4071188cc8a4a025",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2023-8-888795": {
@@ -2012,7 +2012,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2023-8-895046": {
-"h": "ecf1d7cc09c8b925",
+"h": "6d8f9eead3f14798",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2023-9-888794": {
@@ -2020,7 +2020,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2023-9-895045": {
-"h": "1c14629c6950e910",
+"h": "68b0e32f7c98916b",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2024-3-888793": {
@@ -2028,7 +2028,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2024-3-895044": {
-"h": "03dae84a476f9d77",
+"h": "69d6f8d5e14fcaee",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2024-4-888792": {
@@ -2036,7 +2036,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2024-4-895043": {
-"h": "56e0779d4ed63e98",
+"h": "3f4eba970a30e73b",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2024-5-888791": {
@@ -2044,7 +2044,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2024-5-895042": {
-"h": "a16f09040024ff32",
+"h": "78ac81dcb3b75b2e",
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-versie-2025-1-888789": {
@@ -2068,7 +2068,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-classic/release-notes-voor-adviesbox": {
-"h": "b7b2c7de059223d0",
+"h": "85a19fa98e06eb8b",
 "d": "2026-12-14"
 },
 "adviesbox-classic/restschuld-bij-inbreng-eigen-middelen-verwijderen-in-de-financieringsopzet": {
@@ -2747,6 +2747,10 @@
 "h": "94c6129176e731ee",
 "d": "2026-12-14"
 },
+"adviesbox-classic/wat-is-er-nieuw-in-adviesbox-classic-2026-4": {
+"h": "e9a36fe206b9b131",
+"d": "2026-12-14"
+},
 "adviesbox-classic/wat-kan-ik-doen-als-mijn-hdn-aansluitnummer-niet-geregistreerd-is-in-poortwachter": {
 "h": "3e282157e5849a73",
 "d": "2026-12-14"
@@ -2940,7 +2944,11 @@
 "d": "2026-12-14"
 },
 "adviesbox-online": {
-"h": "1e68a76088003dd2",
+"h": "783c40d0fa17f851",
+"d": "2026-12-14"
+},
+"adviesbox-online/adviesbox-online-niet-bereikbaar": {
+"h": "ba380bd79c5a76eb",
 "d": "2026-12-14"
 },
 "adviesbox-online/belangrijkste-updates-in-release-2025-q2-3": {
@@ -3208,7 +3216,7 @@
 "d": "2026-12-14"
 },
 "adviesbox-online/klantgegevens-in-adviesbox-online-niet-bereikbaar": {
-"h": "95a0b518fa75e083",
+"h": "c294f2fde64425fa",
 "d": "2026-12-14"
 },
 "adviesbox-online/mijn-factuur-is-meer-gestegen-dan-het-gecommuniceerde-indexatiepercentage-waarom": {
@@ -3928,7 +3936,7 @@
 "d": "2026-12-14"
 },
 "eblinqx-helpcenter": {
-"h": "b7147c37f8b3171e",
+"h": "12e2b0d8840c406c",
 "d": "2026-12-14"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
@@ -3949,10 +3957,6 @@
 },
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "85ea10cc58c40800",
-"d": "2026-12-14"
-},
-"eblinqx-helpcenter/afm-marktmonitor-invullen": {
-"h": "56d1e132bd081dd4",
 "d": "2026-12-14"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
@@ -4008,7 +4012,7 @@
 "d": "2026-12-14"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "d157ed51152c9c5a",
+"h": "4e508483dbae4026",
 "d": "2026-12-14"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
@@ -7520,7 +7524,7 @@
 "d": "2026-12-14"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "631a9eb0ea0ab9bb",
+"h": "fdee4579b5084cbf",
 "d": "2026-12-14"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
@@ -9096,7 +9100,7 @@
 "d": "2026-12-14"
 },
 "kennisbanken": {
-"h": "0df883d3d400c214",
+"h": "9ef78f10a0a98db0",
 "d": "2026-12-14"
 },
 "kent-digimap-tips-al": {
@@ -9856,7 +9860,7 @@
 "d": "2026-12-14"
 },
 "sites/adviesbox-nl": {
-"h": "9bcb2841364d183f",
+"h": "300b8cfdd490fb44",
 "d": "2026-12-14"
 },
 "sites/aplaza-nl": {
@@ -10128,7 +10132,7 @@
 "d": "2026-12-14"
 },
 "tips": {
-"h": "33c317db0d09601a",
+"h": "b1deb6f4f7a83cdc",
 "d": "2026-12-14"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
