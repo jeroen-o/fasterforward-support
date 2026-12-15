@@ -1030,10 +1030,25 @@ def nieuw_domein(t):
     return "".join(d if i % 2 else OUD_DOMEIN.sub(vervang, d) for i, d in enumerate(delen))
 
 
+def kalender_bijwerken(t):
+    """Rijen met data-tot="JJJJ-MM-DD" (opleidingen, events) verdwijnen na die datum.
+    Zijn alle rijen van een tabel voorbij, dan komt de tekst uit data-leeg ervoor in de plaats."""
+    if "data-tot=" not in t:
+        return t
+    vandaag = date.today().isoformat()
+    t = re.sub(r'<tr data-tot="(\d{4}-\d{2}-\d{2})"[^>]*>.*?</tr>\s*',
+               lambda m: "" if m.group(1) < vandaag else m.group(0), t, flags=re.S)
+    def leeg(m):
+        if "<tr data-tot=" in m.group(0):
+            return m.group(0)
+        return f'<p class="note">{m.group(1)}</p>'
+    return re.sub(r'<table data-leeg="([^"]*)">.*?</table>', leeg, t, flags=re.S)
+
+
 def write(path, content, kluis=True):
     full = os.path.join(ROOT, path) if path.endswith((".html", ".xml")) else os.path.join(ROOT, path, "index.html")
     if full.endswith(".html"):
-        content = nieuw_domein(content)
+        content = kalender_bijwerken(nieuw_domein(content))
     if full.endswith(".html") and kluis:
         content = kluis_html(content)
     os.makedirs(os.path.dirname(full), exist_ok=True)

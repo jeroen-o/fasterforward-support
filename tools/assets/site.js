@@ -158,3 +158,12 @@
     (cap || img).insertAdjacentElement("afterend", knop);
   });
 })();
+
+/* Opleidings- en eventkalenders: rijen met data-tot verdwijnen ook tussen twee builds door na die datum. */
+(function () {
+  var nu = new Date(), v = nu.getFullYear() + "-" + ("0" + (nu.getMonth() + 1)).slice(-2) + "-" + ("0" + nu.getDate()).slice(-2);
+  document.querySelectorAll("tr[data-tot]").forEach(function (tr) { if (tr.getAttribute("data-tot") < v) tr.remove(); });
+  document.querySelectorAll("table[data-leeg]").forEach(function (tb) {
+    if (!tb.querySelector("tr[data-tot]")) { var p = document.createElement("p"); p.className = "note"; p.textContent = tb.getAttribute("data-leeg"); tb.replaceWith(p); }
+  });
+})();
