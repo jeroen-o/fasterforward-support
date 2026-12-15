@@ -629,3 +629,16 @@ ol.ratio-journey{counter-reset:none;padding-left:22px}ol.ratio-journey li{margin
 .st-noot{font-size:13.5px;color:#5B6573}.st-lijst{list-style:none;padding:0;margin:0 0 12px}.st-m{border-bottom:1px solid #E3E8EE;padding:8px 0}
 .st-dat{display:inline-block;min-width:130px;color:#5B6573;font-size:13.5px}.st-prod{display:inline-block;background:#F2F4F7;border-radius:3px;padding:1px 6px;font-size:12.5px;margin-right:6px}
 .st-m small{color:#5B6573}.st-archief{margin:6px 0}.st-archief summary{cursor:pointer;font-weight:600}
+table.kalender{display:table;width:100%;max-width:620px;border-collapse:separate;border-spacing:0 8px;margin:4px 0 6px;font-size:14px}
+table.kalender td{border:1px solid #E3E3E3;border-width:1px 0;background:#F7F8FA;padding:10px 14px;vertical-align:middle}
+table.kalender td:first-child{border-left-width:1px;border-radius:10px 0 0 10px}
+table.kalender td:last-child{border-right-width:1px;border-radius:0 10px 10px 0}
+table.kalender td.kal-dag{width:58px;text-align:center;background:#FFCD00;border-color:#FFCD00;line-height:1.1}
+.kal-dag b{display:block;font-size:22px}.kal-dag span{font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.kal-info strong{display:block}.kal-info span{color:#555;font-size:13px}
+table.kalender td.kal-tijd{white-space:nowrap;font-weight:600;text-align:right}
+.btn-kal{display:inline-block;background:#000;color:#FFCD00!important;padding:9px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn-kal:hover{background:#FFCD00;color:#000!important}
+@media (max-width:520px){table.kalender td.kal-tijd{white-space:normal;font-size:13px}table.kalender td{padding:9px 10px}}
+.kal-info span.kal-tijd-m{display:none}
+@media (max-width:520px){table.kalender td.kal-tijd{display:none}.kal-info span.kal-tijd-m{display:block;color:#000;font-weight:600}.kal-info span{display:block}}
