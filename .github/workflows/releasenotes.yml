@@ -8,6 +8,8 @@ name: Releasenotes controleren
 on:
   schedule:
     - cron: "17 5 * * *"   # 05:17 UTC = 06:17/07:17 Nederlandse tijd
+    - cron: "17 11 * * *"  # statuspagina: tweede controle van de dag
+    - cron: "17 16 * * *"  # statuspagina: derde controle van de dag
   workflow_dispatch:
 
 permissions:
@@ -46,6 +48,7 @@ jobs:
           python3 tools/demo_sync.py | tee -a uitvoer.txt
           python3 tools/pv_stukken_sync.py | tee -a uitvoer.txt
           python3 tools/llr_sync.py | tee -a uitvoer.txt
+          python3 tools/status_sync.py | tee -a uitvoer.txt
           # ook zonder nieuwe inhoud elke dag bouwen: datumafhankelijke onderdelen (zoals een aanmeldknop die na een
           # evenement verdwijnt) worden zo bijgewerkt; er wordt alleen gecommit als er echt iets verandert
           wat=$(sed -n 's/^Gewijzigd: //p' uitvoer.txt | grep -v '^niets$' | paste -sd ', ')
@@ -69,6 +72,7 @@ jobs:
             python3 tools/nhg_sync.py > /dev/null
             python3 tools/pv_stukken_sync.py > /dev/null
             python3 tools/llr_sync.py > /dev/null
+            python3 tools/status_sync.py > /dev/null
           done
           echo "::error::Pushen mislukt"; exit 1
 

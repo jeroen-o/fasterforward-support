@@ -309,5 +309,17 @@
   "verwacht": [
    "bkr"
   ]
+ },
+ {
+  "q": "storing",
+  "verwacht": [
+   "status/"
+  ]
+ },
+ {
+  "q": "statuspagina",
+  "verwacht": [
+   "status/"
+  ]
  }
 ]

@@ -1,0 +1,125 @@
+{
+ "gecontroleerd": "2026-12-15T12:31:06Z",
+ "finly": "up",
+ "monitors": [
+  {
+   "product": "Finly",
+   "onderdeel": "finly.nl",
+   "url": "https://finly.nl",
+   "status": "up",
+   "bron": "status.finly.nl"
+  },
+  {
+   "product": "Finly",
+   "onderdeel": "schermdelen.nl",
+   "url": "https://schermdelen.nl",
+   "status": "up",
+   "bron": "status.finly.nl"
+  },
+  {
+   "product": "Finly",
+   "onderdeel": "persoonlijkeomgeving.nl/loginpage",
+   "url": "https://persoonlijkeomgeving.nl/loginpage",
+   "status": "up",
+   "bron": "status.finly.nl"
+  },
+  {
+   "product": "UwKluis / Online klantportaal",
+   "onderdeel": "api.uwkluis.nl/up",
+   "url": "https://api.uwkluis.nl/up",
+   "status": "up",
+   "bron": "status.finly.nl"
+  },
+  {
+   "product": "UwKluis / Online klantportaal",
+   "onderdeel": "eigenaar.uwkluis.nl",
+   "url": "https://eigenaar.uwkluis.nl",
+   "status": "up",
+   "bron": "status.finly.nl"
+  },
+  {
+   "product": "Adviesbox",
+   "onderdeel": "Adviesbox Online (portaal)",
+   "url": "https://portaal.adviesbox.nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "FinConnect",
+   "onderdeel": "FinConnect",
+   "url": "https://app.finconnect.nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "FinRust",
+   "onderdeel": "FinRust",
+   "url": "https://finrust.nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Blinqx",
+   "onderdeel": "Website verzekeringhypotheek.blinqx.tech",
+   "url": "https://verzekeringhypotheek.blinqx.tech/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Blinqx",
+   "onderdeel": "E-learning",
+   "url": "https://elearning.vh.eblinqx.tech/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter eBlinqx Hypotheekadvies",
+   "url": "https://support-fastlane.vh.blinqx.tech/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter Adviesbox",
+   "url": "https://support-adviesbox.vh.blinqx.tech/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter Adviesbox Online",
+   "url": "https://support-adviesbox-online.vh.blinqx.tech/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter FinRust",
+   "url": "https://support-finrust.vh.blinqx.tech/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter FinConnect",
+   "url": "https://support-finconnect.vh.blinqx.tech/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter Finly",
+   "url": "https://support-finly.vh.blinqx.tech/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  },
+  {
+   "product": "Helpcenters",
+   "onderdeel": "Helpcenter eBlinqx Connect",
+   "url": "https://intercom-help.eu/eblinqx/nl/",
+   "status": "up",
+   "bron": "eigen controle"
+  }
+ ]
+}

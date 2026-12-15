@@ -1,22 +1,85 @@
 {
  "_uitleg": "Synoniemen voor de zoeker. Per groep zijn de woorden uitwisselbaar: zoekt iemand op het ene woord, dan telt een treffer op een ander woord uit dezelfde groep ook mee (iets lager gewogen). Alleen losse woorden, kleine letters, zonder accenten. Na een wijziging: python3 tools/build.py en python3 tools/zoektest.py.",
  "groepen": [
-  ["ikv", "inkomensverklaring"],
-  ["wgv", "werkgeversverklaring"],
-  ["orv", "overlijdensrisicoverzekering", "overlijdensrisico"],
-  ["aov", "arbeidsongeschiktheidsverzekering", "arbeidsongeschiktheid"],
-  ["2fa", "tweestapsverificatie", "verificatiecode", "authenticator"],
-  ["mytp", "premievergelijk"],
-  ["nota", "factuur"],
-  ["fastlane", "hypotheekadvies"],
-  ["uwkluis", "klantportaal"],
-  ["elements", "connect"],
-  ["bkr", "kredietregistratie"],
-  ["opzeggen", "beeindigen"],
-  ["seat", "licentie"],
-  ["taxatie", "taxatierapport", "waardebepaling"],
-  ["energielabel", "labelklasse"],
-  ["handtekening", "ondertekenen", "signeren"],
-  ["wachtwoord", "inloggegevens"]
+  [
+   "ikv",
+   "inkomensverklaring"
+  ],
+  [
+   "wgv",
+   "werkgeversverklaring"
+  ],
+  [
+   "orv",
+   "overlijdensrisicoverzekering",
+   "overlijdensrisico"
+  ],
+  [
+   "aov",
+   "arbeidsongeschiktheidsverzekering",
+   "arbeidsongeschiktheid"
+  ],
+  [
+   "2fa",
+   "tweestapsverificatie",
+   "verificatiecode",
+   "authenticator"
+  ],
+  [
+   "mytp",
+   "premievergelijk"
+  ],
+  [
+   "nota",
+   "factuur"
+  ],
+  [
+   "fastlane",
+   "hypotheekadvies"
+  ],
+  [
+   "uwkluis",
+   "klantportaal"
+  ],
+  [
+   "elements",
+   "connect"
+  ],
+  [
+   "bkr",
+   "kredietregistratie"
+  ],
+  [
+   "opzeggen",
+   "beeindigen"
+  ],
+  [
+   "seat",
+   "licentie"
+  ],
+  [
+   "taxatie",
+   "taxatierapport",
+   "waardebepaling"
+  ],
+  [
+   "energielabel",
+   "labelklasse"
+  ],
+  [
+   "handtekening",
+   "ondertekenen",
+   "signeren"
+  ],
+  [
+   "wachtwoord",
+   "inloggegevens"
+  ],
+  [
+   "storing",
+   "statuspagina",
+   "incident",
+   "uitval"
+  ]
  ]
 }

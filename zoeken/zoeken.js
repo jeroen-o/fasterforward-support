@@ -126,6 +126,7 @@
         if (r.k === "categorie") total += 3;
         if (r.o) total -= 5;
         if (r.k === "website") total -= 4;
+        if (r.b) total += r.b;              // vaste voorrang (bijv. de statuspagina bij "storing")
         if (r.p) total -= 15;               // contactpersoon van een site: de site zelf gaat voor   // eigen supportinhoud gaat bij gelijke score voor
         out.push([total + hit * 10, r]);
       });

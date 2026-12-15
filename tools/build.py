@@ -864,7 +864,7 @@ def layout(pg, title, body, active=None, description=""):
         </label>
         <button type="submit">Zoeken</button>
       </form>
-      <div class="status">Mogelijke incidenten en de systeemstatus vind je op onze <a href="https://status.fasterforward.nl/" target="_blank" rel="noopener">statuspagina</a>.</div>
+      <div class="status">Mogelijke incidenten en de systeemstatus vind je op onze <a href="{pg.rel('status')}">statuspagina</a>.</div>
     </div>
   </div>
 </header>
@@ -1024,6 +1024,8 @@ def nieuw_domein(t):
         if m.group(0).startswith("http"):
             return SITE_URL + pad
         return "support-eblinqx-connect.nl" + ("/" + pad if pad else "")
+    t = re.sub(r"https?://status\.fasterforward\.nl/?", SITE_URL + "status/", t)
+    t = re.sub(r">\s*(?:https?://)?status\.fasterforward\.nl/?\s*<", ">statuspagina<", t)
     delen = re.split(r'(data-origineel="[^"]*")', t)
     return "".join(d if i % 2 else OUD_DOMEIN.sub(vervang, d) for i, d in enumerate(delen))
 
@@ -1569,6 +1571,10 @@ def render_search(pages, cats):
                          "privacy avg privacy statement contract blinqx verzekering hypotheek adviesbox online findata access ockto hyarchis "
                          "amazon web services microsoft google cloud intercom ockto hippoline qlik snowflake salesforce sfdc twilio flowmailer mailgun brevo sendinblue "
                          "exact payt younium zoho oneflow signrequest stiply hosting facturatie emailverwerking digitaal ondertekenen"})
+        idx.append({"t": "Storingen en status Blinqx software (statuspagina)", "h": "status/index.html",
+                    "c": "Support", "k": "kennisbank", "b": 30,
+                    "x": "storing storingen status statuspagina systeemstatus storingsmelding incident incidenten niet bereikbaar offline down uitval "
+                         "bekende problemen status.fasterforward.nl"})
         idx.append({"t": "Propositieplaat: alle diensten van Blinqx Verzekering & Hypotheek op één plaat", "h": "brochures/propositieplaat/index.html",
                     "c": "Brochures", "k": "kennisbank",
                     "x": "propositieplaat propositie plaat overzicht alle diensten producten oplossingen adviescirkel eblinqx platform hypotheek verzekering crm makelaardij "
@@ -2611,6 +2617,110 @@ def zoek_product(r):
             or h0 == "eblinqx-helpcenter" or "connect" in cl or "elements" in cl:
         return "eBlinqx Connect"
     return "Overig"
+
+
+STORING_RE = re.compile(r"storing|verstoring|offline|niet bereikbaar|onbereikbaar|niet beschikbaar|uitval|vertraagd|incident", re.I)
+
+
+def storingsmeldingen():
+    """Storingsmeldingen, statusoverzichten en bekende problemen uit de helpcenters (rubriek 'Storingen'), plus
+    meldingen als 'Storing alle omgevingen' uit het helpcenter van eBlinqx Connect. Nieuwste eerst."""
+    uit, gezien = [], set()
+    for c in HELPCENTERS:
+        f = os.path.join(SRC, "helpcenters", c["key"], "helpcenter.json")
+        if not os.path.exists(f):
+            continue
+        eigen = {a["url"]: a for a in hc_artikelen(c)}
+        for a in json.load(open(f, encoding="utf8")):
+            r = a.get("rubriek") or []
+            if isinstance(r, str):
+                r = re.findall(r"'([^']*)'", r)
+            if r and r[0] == "Storingen":
+                soort = "bekend" if "Bekende problemen" in r else "status" if any(x in r for x in ("Statusoverzicht", "Statuspagina")) else "melding"
+            elif c["key"] == "eblinqx" and STORING_RE.search(a["titel"]) and re.match(r"storing|onze systemen|software", a["titel"], re.I):
+                soort = "melding"
+            else:
+                continue
+            if soort == "melding" and not STORING_RE.search(a["titel"] + " " + (a.get("tekst") or "")[:400]):
+                soort = "bekend"
+            sleutel = (re.sub(r"\W+", "", a["titel"].lower()), c["naam"])
+            if sleutel in gezien:
+                continue
+            gezien.add(sleutel)
+            e = eigen.get(a["url"])
+            pad = c["pad"] + "/" + e["slug"] if e and os.path.exists(os.path.join(ROOT, c["pad"], e["slug"], "index.html")) else None
+            uit.append({"product": c["naam"], "titel": a["titel"], "datum": (a.get("bijgewerkt") or "")[:10], "soort": soort,
+                        "pad": pad, "url": a["url"], "tekst": kort(a.get("tekst") or "", 240)})
+    for v in vh_nieuws():
+        if re.search(r"storing|verstoring|offline|niet bereikbaar|uitval", v["t"], re.I):
+            uit.append({"product": "Blinqx", "titel": v["t"], "datum": v["posted"].isoformat(), "soort": "melding", "pad": None,
+                        "url": v["url"], "tekst": v.get("excerpt", "")})
+    return sorted(uit, key=lambda x: x["datum"], reverse=True)
+
+
+def render_status():
+    """Storingen en status van de Blinqx-software (vervangt status.fasterforward.nl). Live status uit bronnen/status.json
+    (tools/status_sync.py, drie keer per dag) en de storingsmeldingen uit de helpcenters."""
+    pg = Page("status")
+    st = json.load(open(os.path.join(SRC, "status.json"), encoding="utf8")) if os.path.exists(os.path.join(SRC, "status.json")) else {"monitors": []}
+    mon = st.get("monitors", [])
+    tijd = ""
+    if st.get("gecontroleerd"):
+        from zoneinfo import ZoneInfo
+        from datetime import datetime
+        dt = datetime.strptime(st["gecontroleerd"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=ZoneInfo("UTC")).astimezone(ZoneInfo("Europe/Amsterdam"))
+        tijd = f"{fmt_date(dt.date())} om {dt.strftime('%H:%M')} uur"
+    meld = storingsmeldingen()
+    vandaag = date.today()
+    recent = [m for m in meld if m["soort"] == "melding" and m["datum"] and (vandaag - date.fromisoformat(m["datum"])).days <= 3]
+    neer = [m for m in mon if m["status"] != "up"]
+    if neer:
+        banner = ("st-rood", "Verstoring gedetecteerd", "Niet bereikbaar bij de laatste controle: " + ", ".join(esc(m["onderdeel"]) for m in neer) + ".")
+    elif recent:
+        banner = ("st-oranje", "Recente storingsmelding", "Er is de afgelopen dagen een storing gemeld: " + ", ".join(f'{esc(m["titel"])} ({esc(m["product"])})' for m in recent[:3]) + ". Bekijk de melding voor de actuele stand.")
+    else:
+        banner = ("st-groen", "Alle gecontroleerde systemen zijn bereikbaar", "Er zijn de afgelopen dagen geen storingen gemeld.")
+    li = lambda m: (f'<li class="st-m"><span class="st-dat">{fmt_date(date.fromisoformat(m["datum"])) if m["datum"] else ""}</span> '
+                    f'<span class="st-prod">{esc(m["product"])}</span> '
+                    + (f'<a href="{pg.rel(m["pad"])}">{esc(m["titel"])}</a>' if m["pad"] else f'<a href="{esc(m["url"])}" target="_blank" rel="noopener">{esc(m["titel"])} ↗</a>')
+                    + (f'<br><small>{esc(m["tekst"])}</small>' if m["tekst"] else "") + "</li>")
+    groepen = {}
+    for m in mon:
+        groepen.setdefault(m["product"], []).append(m)
+    rijen = "".join(f'<tr><td>{esc(prod)}</td><td>{esc(m["onderdeel"])}</td><td class="{"st-ok" if m["status"] == "up" else "st-nok"}">{"● Bereikbaar" if m["status"] == "up" else "● Niet bereikbaar"}</td></tr>'
+                    for prod, lijst in groepen.items() for m in lijst)
+    meldingen = [m for m in meld if m["soort"] == "melding"]
+    nieuw = [m for m in meldingen if m["datum"] and (vandaag - date.fromisoformat(m["datum"])).days <= 90]
+    ouder = [m for m in meldingen if m not in nieuw]
+    statusov = [m for m in meld if m["soort"] == "status"]
+    bekend = {}
+    for m in meld:
+        if m["soort"] == "bekend":
+            bekend.setdefault(m["product"], []).append(m)
+    sup = json.load(open(os.path.join(SRC, "support-vh.json"), encoding="utf8")).get("contacten", []) if os.path.exists(os.path.join(SRC, "support-vh.json")) else []
+    body = f"""{crumbs(pg, [("Storingen en status", None)])}
+<main class="subpage statuspag"><div class="wrap">
+  <h1>Storingen en status Blinqx software</h1>
+  <p class="lead">Hier zie je of de software en diensten van Blinqx Verzekering &amp; Hypotheek bereikbaar zijn, en welke storingen er zijn gemeld. De pagina wordt drie keer per dag automatisch bijgewerkt.</p>
+  <div class="st-banner {banner[0]}"><b>{banner[1]}</b><p>{banner[2]}</p><p class="st-tijd">Laatst gecontroleerd: {tijd or "onbekend"}</p></div>
+  <h2 class="wth">Actuele status</h2>
+  <div class="st-scroll"><table class="st-tabel"><thead><tr><th>Product</th><th>Onderdeel</th><th>Status</th></tr></thead><tbody>{rijen}</tbody></table></div>
+  <p class="st-noot">Finly, schermdelen.nl, persoonlijkeomgeving.nl en UwKluis komen live van de <a href="https://status.finly.nl/" target="_blank" rel="noopener">statuspagina van Finly</a>. De andere onderdelen controleren we zelf: ‘bereikbaar’ betekent dat de server antwoordt. Een storing binnen de software zelf zie je bij de meldingen hieronder. Werkt iets niet terwijl hier alles groen is? Neem dan contact op met support.</p>
+  <h2 class="wth">Storingsmeldingen</h2>
+  {"<ul class='st-lijst'>" + "".join(li(m) for m in nieuw) + "</ul>" if nieuw else "<p>Geen storingsmeldingen in de afgelopen drie maanden.</p>"}
+  {f'<details class="st-archief"><summary>Oudere meldingen ({len(ouder)})</summary><ul class="st-lijst">' + "".join(li(m) for m in ouder) + "</ul></details>" if ouder else ""}
+  {("<h2 class='wth'>Statusoverzicht per product</h2><ul class='st-lijst'>" + "".join(li(m) for m in statusov) + "</ul>") if statusov else ""}
+  <h2 class="wth">Bekende problemen</h2>
+  <p>Problemen die bekend zijn, met de oplossing of een tijdelijke werkwijze:</p>
+  {"".join(f'<details class="st-archief"><summary>{esc(prod)} ({len(l)})</summary><ul class="st-lijst">' + "".join(li(m) for m in l) + "</ul></details>" for prod, l in bekend.items())}
+  <h2 class="wth">Storing melden of vraag stellen</h2>
+  <p>Ervaar je een storing die hier nog niet staat? Neem contact op met support:</p>
+  <ul>{"".join(f'<li><strong>{esc(c["product"])}</strong>: {", ".join(f"<a href=mailto:{esc(e)}>{esc(e)}</a>" for e in c["email"])} · {esc(c["telefoon"])}{(" (" + esc(c["keuze"]) + ")") if c.get("keuze") else ""}</li>' for c in sup)}</ul>
+  <p>Zie ook <a href="{pg.rel("waar-kan-ik-terecht")}">Waar kan ik terecht?</a></p>
+</div></main>"""
+    write("status", layout(pg, "Storingen en status Blinqx software", body, None,
+                           "Actuele status en storingsmeldingen van de software van Blinqx Verzekering & Hypotheek: eBlinqx Connect, "
+                           "Hypotheekadvies, Adviesbox, Finly, FinRust, FinConnect en UwKluis. Drie keer per dag bijgewerkt."))
 
 
 def render_procesversneller():
@@ -5006,6 +5116,7 @@ def main():
     render_partners()
     render_finly()
     render_demokantoor()
+    render_status()
     render_pv_stukken()
     render_sites()
     render_historie()
