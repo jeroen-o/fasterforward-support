@@ -72,6 +72,61 @@ jobs:
           done
           echo "::error::Pushen mislukt"; exit 1
 
+  zoektest:
+    # Elke dag de vaste zoekvragen uit tools/zoektest.json op de nieuwste versie van de site controleren
+    # (tools/zoektest.py, in een browser). Wijkt een resultaat af, dan komt er een issue (met e-mailmelding);
+    # zijn alle vragen weer goed, dan wordt dat issue gesloten. De site wordt hier niet door tegengehouden.
+    needs: controleren
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Browser installeren
+        run: |
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw"
+          npm init -y > /dev/null && npm install -q playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Zoektest draaien
+        id: test
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          set +e
+          python3 tools/zoektest.py > zoektest.txt 2>&1
+          code=$?
+          cat zoektest.txt
+          { echo "## Zoektest"; echo '```'; cat zoektest.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Melding bij afwijkende zoekresultaten
+        if: steps.test.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titel="Zoektest: resultaten wijken af"
+          fout=$(grep -E '^FOUT|van [0-9]+ zoekvragen|Error|error' zoektest.txt | head -40)
+          tekst=$(printf 'De dagelijkse zoektest van %s wijkt af:\n\n```\n%s\n```\n\nRun: %s' "$(date -u +%Y-%m-%d)" "$fout" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}")
+          nr=$(gh issue list -R "${{ github.repository }}" --state open --search "$titel in:title" --json number --jq '.[0].number')
+          if [ -n "$nr" ]; then gh issue comment "$nr" -R "${{ github.repository }}" --body "$tekst"
+          else gh issue create -R "${{ github.repository }}" --title "$titel" --body "$tekst"; fi
+      - name: Melding sluiten als alles weer klopt
+        if: steps.test.outputs.code == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for nr in $(gh issue list -R "${{ github.repository }}" --state open --search "Zoektest: resultaten wijken af in:title" --json number --jq '.[].number'); do
+            gh issue close "$nr" -R "${{ github.repository }}" --comment "Alle zoekvragen geven weer het verwachte resultaat."
+          done
+
   bewaken:
     # GitHub zet geplande workflows na 60 dagen zonder activiteit in de repository uit: elke run zet hem weer aan.
     # Mislukt de controle, dan komt er een issue (met e-mailmelding); bij een geslaagde run wordt dat issue gesloten.
