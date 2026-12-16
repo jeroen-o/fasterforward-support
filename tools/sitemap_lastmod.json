@@ -3936,8 +3936,8 @@
 "d": "2026-12-15"
 },
 "eblinqx-helpcenter": {
-"h": "73796b13d4615ae9",
-"d": "2026-12-15"
+"h": "abf22215b6c30bb9",
+"d": "2026-12-16"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
 "h": "e91bafa124d392bf",
@@ -3957,10 +3957,6 @@
 },
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "c6a089e1e342e086",
-"d": "2026-12-15"
-},
-"eblinqx-helpcenter/afm-marktmonitor-invullen": {
-"h": "bf16f6140364226e",
 "d": "2026-12-15"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
@@ -4016,8 +4012,8 @@
 "d": "2026-12-15"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "edc1cdd048e14046",
-"d": "2026-12-15"
+"h": "382d1bdb89b25194",
+"d": "2026-12-16"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
 "h": "32bc5d23e0d34989",
@@ -4688,8 +4684,8 @@
 "d": "2026-12-15"
 },
 "finly": {
-"h": "3750538cae538df5",
-"d": "2026-12-15"
+"h": "94e899aa24463161",
+"d": "2026-12-16"
 },
 "finly-crm": {
 "h": "ab5dcbd6baee0913",
@@ -4708,8 +4704,8 @@
 "d": "2026-12-15"
 },
 "finly/activiteit-aanmaken-vanuit-een-e-mail-in-de-mailbox": {
-"h": "679c378673b4ea7c",
-"d": "2026-12-15"
+"h": "9624ecc256dd1530",
+"d": "2026-12-16"
 },
 "finly/activiteit-wijzigen-geeft-wit-scherm-of-foutmelding": {
 "h": "28c10da92b52001b",
@@ -4720,8 +4716,8 @@
 "d": "2026-12-15"
 },
 "finly/activiteiten-verwijderen-in-anva-effect-op-taken-in-finly": {
-"h": "1b4c649117e77400",
-"d": "2026-12-15"
+"h": "66bab9b9a61043ba",
+"d": "2026-12-16"
 },
 "finly/activiteitenoverzicht-in-het-crm-lezen-en-gebruiken": {
 "h": "9b0a098ca540732d",
@@ -4756,8 +4752,8 @@
 "d": "2026-12-15"
 },
 "finly/anva-klanten-importeren-op-relatienummer": {
-"h": "f73db42cb6b027d0",
-"d": "2026-12-15"
+"h": "110fa9a7197fab2b",
+"d": "2026-12-16"
 },
 "finly/anva-koppeling-instellen": {
 "h": "4276374ce1fe4ba8",
@@ -4812,8 +4808,8 @@
 "d": "2026-12-15"
 },
 "finly/beoordelingsvragen-instellen": {
-"h": "ad12da06e9bcfd39",
-"d": "2026-12-15"
+"h": "515bd1279cbf0bf2",
+"d": "2026-12-16"
 },
 "finly/bepalen-wat-een-medewerker-ziet-bij-het-afronden-van-een-activiteit": {
 "h": "743255e5d7857270",
@@ -4924,8 +4920,8 @@
 "d": "2026-12-15"
 },
 "finly/document-toevoegen-aan-een-klant-in-het-crm": {
-"h": "eaaf7911f5b8d9d3",
-"d": "2026-12-15"
+"h": "f8af1e1971644579",
+"d": "2026-12-16"
 },
 "finly/documenten-bekijken-en-beheren-in-dossiers": {
 "h": "e735343ee00e6757",
@@ -4976,8 +4972,12 @@
 "d": "2026-12-15"
 },
 "finly/e-mail-koppelen-aan-een-klant-of-dossier-in-het-crm": {
-"h": "80c8a702660a4fcf",
-"d": "2026-12-15"
+"h": "e8b1ddf1fb4ec0c6",
+"d": "2026-12-16"
+},
+"finly/e-mail-slepen-vanuit-de-nieuwe-outlook-naar-finly-werkt-niet": {
+"h": "b8653b40164c9de4",
+"d": "2026-12-16"
 },
 "finly/eblinqx-connect": {
 "h": "23823655f3a48d4d",
@@ -5012,8 +5012,8 @@
 "d": "2026-12-15"
 },
 "finly/een-document-via-het-klembord-toevoegen-aan-een-e-mail": {
-"h": "2bd7ef6b141c3f43",
-"d": "2026-12-15"
+"h": "ffc749f4b1ca41ae",
+"d": "2026-12-16"
 },
 "finly/een-dossier-starten-vanuit-een-klantprofiel": {
 "h": "c1c9befe2112d467",
@@ -5035,6 +5035,10 @@
 "h": "22f159c80adcf31a",
 "d": "2026-12-15"
 },
+"finly/een-mailing-versturen-naar-meerdere-klanten": {
+"h": "cfde3f1a6b333fff",
+"d": "2026-12-16"
+},
 "finly/een-notitie-toevoegen-bij-een-klant": {
 "h": "949765ad678548a6",
 "d": "2026-12-15"
@@ -5052,8 +5056,8 @@
 "d": "2026-12-15"
 },
 "finly/extra-velden-toevoegen-aan-medewerkers": {
-"h": "dfc0089a53a38762",
-"d": "2026-12-15"
+"h": "e693bf1616940738",
+"d": "2026-12-16"
 },
 "finly/fin-ai-chat-zo-werkt-het": {
 "h": "47b188d021805d41",
@@ -5112,8 +5116,8 @@
 "d": "2026-12-15"
 },
 "finly/gedeelde-mailbox-instellen-voor-e-mailberichten-in-finly": {
-"h": "93bf14e999436a4d",
-"d": "2026-12-15"
+"h": "8c2b72330dd69c00",
+"d": "2026-12-16"
 },
 "finly/gespreksopnames-aanleveren-via-de-api-voor-automatische-transcriptie": {
 "h": "176e85de0d81b413",
@@ -5124,8 +5128,8 @@
 "d": "2026-12-15"
 },
 "finly/het-klantscherm-indelen-layout-voor-particulier-en-zakelijk": {
-"h": "f77f7f311c68c56d",
-"d": "2026-12-15"
+"h": "ee53a4b19955738e",
+"d": "2026-12-16"
 },
 "finly/het-menu-van-een-klant-wat-vind-je-waar": {
 "h": "0abd9cd4a074433d",
@@ -5146,6 +5150,10 @@
 "finly/het-tabblad-dashboard-van-een-dossiertype-kolommen-filters-en-vrije-velden": {
 "h": "bb841fae2305d917",
 "d": "2026-12-15"
+},
+"finly/het-tabblad-instellingen-bij-klanten-wat-stel-je-daar-in": {
+"h": "a7603fffca8790dc",
+"d": "2026-12-16"
 },
 "finly/het-tabblad-medewerkers-van-een-formulier": {
 "h": "cc629bb67c5a8c93",
@@ -5168,8 +5176,8 @@
 "d": "2026-12-15"
 },
 "finly/hoe-werkt-de-mailbox-synchronisatie-met-outlook-365": {
-"h": "e46b6b2bb545d4df",
-"d": "2026-12-15"
+"h": "43dd106126e985cf",
+"d": "2026-12-16"
 },
 "finly/hoe-werkt-de-outlook-synchronisatie-in-finly": {
 "h": "64d70d7b5c23b0e9",
@@ -5206,6 +5214,10 @@
 "finly/ik-wil-de-tenaamstelling-op-mijn-factuur-aanpassen-hoe-regel-ik-dat": {
 "h": "4e9e85b2608bebdb",
 "d": "2026-12-15"
+},
+"finly/inactieve-medewerkers-bekijken-en-weer-actief-maken": {
+"h": "22739a638c338163",
+"d": "2026-12-16"
 },
 "finly/inloggen-lukt-niet-of-wachtwoord-vergeten": {
 "h": "86da1a1a39f793e6",
@@ -5244,20 +5256,20 @@
 "d": "2026-12-15"
 },
 "finly/klant-zoeken-in-het-crm-vanuit-een-e-mail-in-de-mailbox": {
-"h": "2cddd331c7fa6cf6",
-"d": "2026-12-15"
+"h": "287b313be0001c7e",
+"d": "2026-12-16"
 },
 "finly/klanten-filteren-en-in-bulk-wijzigen-in-het-klantenoverzicht": {
 "h": "571ad97d37264782",
 "d": "2026-12-15"
 },
 "finly/klanten-importeren-via-een-csv-bestand": {
-"h": "88df71b54c056cfc",
-"d": "2026-12-15"
+"h": "ca6df26abf69c467",
+"d": "2026-12-16"
 },
 "finly/klanten-instellingen-configureren": {
-"h": "fc1814010ad0564d",
-"d": "2026-12-15"
+"h": "d50b337943c6625f",
+"d": "2026-12-16"
 },
 "finly/klanten-verwijderen-of-samenvoegen-bij-een-anva-koppeling": {
 "h": "f00f45f8345d65ad",
@@ -5272,16 +5284,16 @@
 "d": "2026-12-15"
 },
 "finly/klantgegevens-wijzigen-en-een-klant-op-vervallen-zetten": {
-"h": "9dfe428b4ef038c1",
-"d": "2026-12-15"
+"h": "a40b78fe1b41f82f",
+"d": "2026-12-16"
 },
 "finly/klantgroepen-aanmaken-wijzigen-en-verwijderen": {
-"h": "f0d8ef6baa7f2a71",
-"d": "2026-12-15"
+"h": "47889312080814d7",
+"d": "2026-12-16"
 },
 "finly/klantrelaties-dashboard-in-het-crm-instellen-en-gebruiken": {
-"h": "cf04f09af1732248",
-"d": "2026-12-15"
+"h": "a5c87cf6f61dd97d",
+"d": "2026-12-16"
 },
 "finly/klantvelden-bij-afspraaktype": {
 "h": "664c6137bec5edc5",
@@ -5320,8 +5332,8 @@
 "d": "2026-12-15"
 },
 "finly/mail-indexeren-naar-anva": {
-"h": "8a9d421db0090dbe",
-"d": "2026-12-15"
+"h": "1e32b4a9ccffbf83",
+"d": "2026-12-16"
 },
 "finly/mailbox-laden-of-zoeken-werkt-niet": {
 "h": "73c000118fc68bcf",
@@ -5332,12 +5344,12 @@
 "d": "2026-12-15"
 },
 "finly/medewerkers-aanmaken-wijzigen-en-beheren": {
-"h": "de6197c0efe8007e",
-"d": "2026-12-15"
+"h": "15fa212e61a8c566",
+"d": "2026-12-16"
 },
 "finly/meerdere-mailboxen-toevoegen-via-outlook-365-instellingen": {
-"h": "a6bdc32ad5795a73",
-"d": "2026-12-15"
+"h": "dc7f3d4e8993604f",
+"d": "2026-12-16"
 },
 "finly/meerdere-omgevingen-en-outlook-synchronisatie": {
 "h": "8d7fb1458f409496",
@@ -5404,8 +5416,8 @@
 "d": "2026-12-15"
 },
 "finly/outlook-365-synchronisatie-instellen-via-azure": {
-"h": "30bf110666734637",
-"d": "2026-12-15"
+"h": "e808cc5330e4c5f9",
+"d": "2026-12-16"
 },
 "finly/outlook-synchronisatie-instellen-via-microsoft-graph-api": {
 "h": "822ab1d77ac659e1",
@@ -5436,8 +5448,8 @@
 "d": "2026-12-15"
 },
 "finly/postcode-buitenland-instellen-als-klantveld-en-koppelen-aan-anva": {
-"h": "acbebdd04b60f8bc",
-"d": "2026-12-15"
+"h": "d2995d304a8f903a",
+"d": "2026-12-16"
 },
 "finly/postcode-gebieden-instellen": {
 "h": "aeaf21bd8474c0a4",
@@ -5468,8 +5480,8 @@
 "d": "2026-12-15"
 },
 "finly/quinn-mail-mail-koppelen-taken-aanmaken-en-conceptmails-opstellen-met-ai": {
-"h": "3aba7eac833885ab",
-"d": "2026-12-15"
+"h": "e8abb941eebe4195",
+"d": "2026-12-16"
 },
 "finly/recent-geopende-klanten-op-het-dashboard-gebruiken": {
 "h": "e18bcb47cf82c907",
@@ -5480,8 +5492,8 @@
 "d": "2026-12-15"
 },
 "finly/relatietypen-voor-klanten-aanmaken-en-beheren": {
-"h": "276150fcf23c5782",
-"d": "2026-12-15"
+"h": "15025a201553b55c",
+"d": "2026-12-16"
 },
 "finly/relatietypes-instellen-voor-de-anva-koppeling": {
 "h": "055d77b5db577615",
@@ -5552,8 +5564,8 @@
 "d": "2026-12-15"
 },
 "finly/teams-aanmaken-en-beheren": {
-"h": "249dcbb9e2420443",
-"d": "2026-12-15"
+"h": "8d5cdf59c280f32d",
+"d": "2026-12-16"
 },
 "finly/telefoniekoppeling-via-bubble-redcactus": {
 "h": "87c30cd297ba425f",
@@ -5590,6 +5602,10 @@
 "finly/veld-staat-in-finly-maar-niet-meer-op-het-scherm-in-anva": {
 "h": "17e40e012a809224",
 "d": "2026-12-15"
+},
+"finly/verzonden-mailings-terugvinden": {
+"h": "2ee3c4f014ada9a7",
+"d": "2026-12-16"
 },
 "finly/vestigingen-aanmaken-en-inrichten": {
 "h": "dd58283453abae6a",
@@ -7528,8 +7544,8 @@
 "d": "2026-12-15"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "9b91b97108515650",
-"d": "2026-12-15"
+"h": "78118a3402727887",
+"d": "2026-12-16"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
 "h": "e46b9efd3e02745d",
@@ -9104,8 +9120,8 @@
 "d": "2026-12-15"
 },
 "kennisbanken": {
-"h": "bb28b7932f566722",
-"d": "2026-12-15"
+"h": "e947bfddfc2c9be4",
+"d": "2026-12-16"
 },
 "kent-digimap-tips-al": {
 "h": "46913524c5e2422d",
@@ -10080,8 +10096,8 @@
 "d": "2026-12-15"
 },
 "status": {
-"h": "f50b4931754220af",
-"d": "2026-12-15"
+"h": "29ebea593284bca5",
+"d": "2026-12-16"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
 "h": "9e3a512d9d3c8e14",
@@ -10140,8 +10156,8 @@
 "d": "2026-12-15"
 },
 "tips": {
-"h": "5bb2035e69caa8d6",
-"d": "2026-12-15"
+"h": "fdef8612c58e33cb",
+"d": "2026-12-16"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
 "h": "0fa06b17d02d38ce",
