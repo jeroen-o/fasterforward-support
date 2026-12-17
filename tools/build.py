@@ -1541,6 +1541,10 @@ def render_search(pages, cats):
     pvsf = os.path.join(SRC, "procesversneller-stukken.json")
     if os.path.exists(pvsf):
         pvs = json.load(open(pvsf, encoding="utf8"))
+        idx.append({"t": "Zo haal je je gegevens op voor je hypotheekadviseur: UWV-verzekeringsbericht en pensioenoverzicht downloaden",
+                    "h": "procesversneller/gegevens-zelf-downloaden/index.html", "c": "Procesversneller", "k": "kennisbank",
+                    "x": "handleiding klant gegevens downloaden aanleveren uwv verzekeringsbericht mijn uwv loongegevens waarmerk "
+                         "pensioenoverzicht mijnpensioenoverzicht xml pdf zonder bsn digid aow hypotheekadviseur bestanden versturen procesversneller ockto"})
         idx.append({"t": "Procesversneller: welke stukken vervallen per geldverstrekker", "h": "procesversneller/stukken-per-geldverstrekker/index.html",
                     "c": "Proces-versneller", "k": "kennisbank",
                     "x": "stukkenlijst stukkenoverzicht stukken vervallen brondata geldverstrekker hypotheekverstrekker procesversneller " + " ".join(g["partij"] for g in pvs["geldverstrekkers"])})
@@ -2912,6 +2916,120 @@ def render_pv_stukken():
           layout(pg, "Procesversneller: welke stukken vervallen per geldverstrekker", body, None,
                  f"Per geldverstrekker welke stukken vervallen als je klant brondata aanlevert via de Procesversneller in eBlinqx. "
                  f"Stand {versie}: {len(gv)} geldverstrekkers."))
+
+
+def render_pv_downloaden():
+    """Handleiding voor de klant: UWV-verzekeringsbericht en pensioenoverzicht (pdf + xml) zelf downloaden
+    (bron: handleiding Dennes Roes, 16 december 2026). Alternatief voor de Procesversneller."""
+    pg = Page("procesversneller/gegevens-zelf-downloaden")
+    img = lambda n: pg.rel(f"bronnen/procesversneller/downloaden-{n}.webp")
+    faq = [("Welke bestanden heeft mijn hypotheekadviseur nodig?",
+            "Drie bestanden: het UWV-verzekeringsbericht (pdf) van Mijn UWV, en je pensioenoverzicht van mijnpensioenoverzicht.nl, één keer als pdf en één keer als xml-bestand."),
+           ("Wat heb ik nodig om mijn gegevens te downloaden?",
+            "Je DigiD (het makkelijkst met de DigiD-app), een computer of laptop en een plek om de bestanden op te slaan, meestal de map Downloads."),
+           ("Mag ik het UWV-verzekeringsbericht printen of scannen?",
+            "Nee. Het bestand heeft een digitaal waarmerk van UWV. Print of scan je het, dan is het waarmerk weg. Verander ook de naam van het bestand niet en stuur het precies zoals je het hebt gedownload."),
+           ("Waarom moet ik het pensioenoverzicht ook als XML downloaden?",
+            "De software van je adviseur leest het xml-bestand automatisch in. Je adviseur hoeft dan niets over te typen en er komen geen typfouten in je advies. Open het xml-bestand niet en verander niets."),
+           ("Kan het ook sneller?",
+            "Ja. Werkt je adviseur met de Procesversneller, dan haal je je gegevens met DigiD in één keer op bij de officiële bronnen en deel je ze direct en beveiligd. Je hoeft dan geen losse bestanden te downloaden.")]
+    from html import escape as _e
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "HowTo", "@id": SITE_URL + "procesversneller/gegevens-zelf-downloaden/#howto",
+         "name": "Je inkomens- en pensioengegevens downloaden voor je hypotheekadviseur",
+         "description": "Stap voor stap het UWV-verzekeringsbericht en je pensioenoverzicht (pdf en xml) downloaden en naar je hypotheekadviseur sturen.",
+         "inLanguage": "nl-NL", "image": SITE_URL + "bronnen/procesversneller/downloaden-overzicht.webp",
+         "supply": [{"@type": "HowToSupply", "name": "DigiD"}, {"@type": "HowToSupply", "name": "Computer of laptop"}],
+         "step": [{"@type": "HowToStep", "name": n, "text": t} for n, t in [
+             ("UWV-verzekeringsbericht downloaden", "Log in bij Mijn UWV met DigiD, open bij Persoonlijke gegevens je loongegevens, zet het vinkje bij Burgerservicenummer uit en bij Loongegevens aan, en klik op Download printversie (pdf)."),
+             ("Pensioenoverzicht als pdf downloaden", "Log in op mijnpensioenoverzicht.nl met DigiD, beantwoord de vraag over je situatie, klik rechtsboven op de downloadknop en kies PDF (zonder BSN)."),
+             ("Pensioenoverzicht als xml downloaden", "Klik nog een keer op de downloadknop en kies XML. Open het bestand niet."),
+             ("Bestanden naar je adviseur sturen", "Stuur alle drie de bestanden in één keer via de veilige manier die je adviseur geeft, zoals een klantportaal. Niet printen, niet scannen, niet hernoemen.")]],
+         "author": {"@type": "Person", "name": "Dennes Roes"}, "datePublished": "2026-12-16"},
+        {"@type": "FAQPage", "@id": SITE_URL + "procesversneller/gegevens-zelf-downloaden/#faq",
+         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
+    faq_html = "".join(f"<details class=\"pvs-faq\"><summary>{_e(q)}</summary><p>{_e(a)}</p></details>" for q, a in faq)
+    body = f"""{crumbs(pg, [("Procesversneller", "procesversneller"), ("Gegevens zelf downloaden", None)])}
+<main class="subpage pvs pvd"><div class="wrap">
+  <h1>Zo haal je je gegevens op voor je hypotheekadviseur</h1>
+  <p class="pvs-bijgewerkt">16 december 2026 · Dennes Roes</p>
+  <p class="lead">Je wilt een hypotheek. Je adviseur moet dan weten wat je verdient en hoeveel pensioen je later krijgt. Die gegevens haal je zelf op internet. Je hebt 3 bestanden nodig. Hier lees je stap voor stap hoe je dat doet.</p>
+  <div class="pvs-kort"><h2>Sneller met de Procesversneller</h2>
+    <p>Werkt je adviseur met de <a href="{pg.rel("procesversneller")}">Procesversneller</a>? Dan haal je je gegevens met DigiD in één keer op bij de officiële bronnen en deel je ze direct en beveiligd. Losse bestanden downloaden is dan niet nodig. Gebruik deze handleiding als je de bestanden zelf aanlevert.</p></div>
+  <p class="btn-row"><a class="btn-out" href="{pg.rel("procesversneller")}">← Alles over de Procesversneller</a> <button type="button" class="btn-out" onclick="window.print()">Afdrukken</button></p>
+  <figure class="pvs-fig wp-fig"><img src="{img("overzicht")}" alt="Drie bestanden van twee websites naar je adviseur: UWV-verzekeringsbericht (pdf) van Mijn UWV, pensioenoverzicht (pdf) en pensioenoverzicht (xml) van mijnpensioenoverzicht.nl" width="1344" height="466" loading="lazy">
+    <figcaption>Overzicht: 3 bestanden van 2 websites.</figcaption></figure>
+
+  <h2 class="wth">Wat heb je nodig?</h2>
+  <ul>
+    <li><strong>Je DigiD.</strong> Het makkelijkst is de DigiD-app op je telefoon. Heb je nog geen DigiD? Vraag die aan op <a href="https://www.digid.nl/" target="_blank" rel="noopener">digid.nl</a>. Dat duurt een paar dagen, want je krijgt een brief met een code.</li>
+    <li><strong>Een computer of laptop.</strong> Het kan ook op je telefoon, maar op een computer gaat het makkelijker.</li>
+    <li><strong>Een plek om de bestanden op te slaan.</strong> Meestal is dat de map Downloads.</li>
+  </ul>
+  <p class="pvs-let">Vraag je de hypotheek alleen aan? Dan heeft je adviseur 3 bestanden van jou nodig, en is alleen jouw DigiD genoeg. Vraag je de hypotheek samen aan, dan heeft je adviseur deze bestanden van jullie allebei nodig.</p>
+
+  <h2 class="wth" id="uwv">Deel 1: Het UWV-verzekeringsbericht (pdf)</h2>
+  <p><strong>Wat is het?</strong> Een overzicht van UWV. Hierop staat bij welke werkgevers je hebt gewerkt en hoeveel loon je kreeg. Je adviseur kan zo je inkomen controleren.</p>
+  <figure class="pvs-fig wp-fig"><img src="{img("uwv-stappen")}" alt="Je UWV-verzekeringsbericht in 4 stappen: inloggen bij Mijn UWV, loongegevens openen, vinkjes goed zetten, pdf downloaden" width="1344" height="714" loading="lazy">
+    <figcaption>Mijn UWV in 4 stappen.</figcaption></figure>
+  <ol class="pvd-stap">
+    <li><strong>Log in bij Mijn UWV.</strong> Ga naar <a href="https://www.uwv.nl/" target="_blank" rel="noopener">uwv.nl</a>, klik op <em>Inloggen</em>, kies <em>Mijn UWV</em> en log in met je DigiD.</li>
+    <li><strong>Open je loongegevens.</strong> Kies in het menu voor <em>Persoonlijke gegevens</em>. Zoek het blok <em>Loongegevens</em> en klik op <em>Bekijken</em>.</li>
+    <li><strong>Zet de vinkjes goed.</strong> Zoek het blok <em>Verzekeringsbericht</em>. Haal het vinkje bij <em>Burgerservicenummer</em> weg en zet het vinkje bij <em>Loongegevens</em> aan. Vraagt je adviseur om andere vinkjes? Volg dan wat je adviseur zegt.</li>
+    <li><strong>Download de pdf.</strong> Klik op <em>Download printversie (pdf)</em>. Het bestand staat nu in je map Downloads. Open het en kijk of je werkgevers en je loon kloppen.</li>
+  </ol>
+  <p class="pvs-let"><strong>Let op: niet printen, niet scannen, naam niet veranderen.</strong> Het bestand heeft een digitaal stempel van UWV, een waarmerk. Zo weet je adviseur dat het bestand echt van UWV komt. Print of scan je het, dan is het waarmerk weg. Verander je de naam van het bestand, dan kan de software van je adviseur het soms niet lezen. Stuur het bestand dus precies zoals je het hebt gedownload.</p>
+  <p><strong>Klopt er iets niet?</strong> Geef de juiste gegevens door aan UWV met het formulier <em>Correctieverzoek</em> op Mijn UWV. Vertel het ook aan je adviseur.</p>
+
+  <h2 class="wth" id="pensioen">Deel 2: Je pensioenoverzicht (pdf)</h2>
+  <p><strong>Wat is het?</strong> Een overzicht van al je pensioenen. Ook je AOW staat erop. Je adviseur ziet zo hoeveel inkomen je hebt als je met pensioen gaat. Dat is belangrijk, want je betaalt je hypotheek vaak ook nog als je met pensioen bent.</p>
+  <figure class="pvs-fig wp-fig"><img src="{img("pensioen-stappen")}" alt="Eén route op mijnpensioenoverzicht.nl voor twee bestanden: inloggen, vraag beantwoorden, op Download klikken en dan PDF of XML kiezen" width="1344" height="734" loading="lazy">
+    <figcaption>Mijnpensioenoverzicht: dezelfde route voor de pdf (deel 2) en het xml-bestand (deel 3).</figcaption></figure>
+  <ol class="pvd-stap">
+    <li><strong>Log in.</strong> Ga naar <a href="https://www.mijnpensioenoverzicht.nl/" target="_blank" rel="noopener">mijnpensioenoverzicht.nl</a>, klik op de knop om je pensioen te bekijken en log in met je DigiD.</li>
+    <li><strong>Beantwoord de vraag.</strong> De website stelt een vraag over je situatie, bijvoorbeeld of je alleen woont of samenwoont. Vul de vraag in en klik door naar je pensioenoverzicht.</li>
+    <li><strong>Klik op Download.</strong> Rechtsboven in het scherm staat een knop om je overzicht te downloaden, bijvoorbeeld <em>Download pensioenoverzicht</em>. Zit je op je telefoon of tablet? Klik dan eerst op het menu rechtsboven.</li>
+    <li><strong>Kies PDF.</strong> Zie je de keuze <em>PDF zonder BSN</em>? Kies die dan. Sla het bestand op.</li>
+  </ol>
+  <p class="pvs-let"><strong>Let op:</strong> gebruik niet de knop <em>Print</em>. Dan krijg je niet het hele overzicht dat je adviseur nodig heeft.</p>
+
+  <h2 class="wth" id="xml">Deel 3: Je pensioenoverzicht als xml-bestand</h2>
+  <p><strong>Wat is het?</strong> Hetzelfde pensioenoverzicht, maar dan als computerbestand. Jij kunt het bijna niet lezen, de software van je adviseur wel. Je adviseur hoeft dan niets over te typen, zo komen er geen typfouten in je advies.</p>
+  <ol class="pvd-stap">
+    <li><strong>Stap 1 tot en met 3: hetzelfde als bij deel 2.</strong> Log in op mijnpensioenoverzicht.nl, beantwoord de vraag en klik rechtsboven op de knop om te downloaden. Tip: doe deel 2 en 3 in één keer. Download eerst de pdf, klik daarna nog een keer op de knop en kies XML.</li>
+    <li><strong>Kies XML.</strong> Het bestand staat nu in je map Downloads. De naam eindigt op <em>.xml</em>.</li>
+  </ol>
+  <p class="pvs-let"><strong>Let op:</strong> open het xml-bestand niet en verander niets. Opent het toch, bijvoorbeeld in je browser? Sluit het dan zonder op te slaan. Sla je het op of verander je de naam, dan kan je adviseur het soms niet meer inlezen.</p>
+
+  <h2 class="wth" id="versturen">Deel 4: Stuur de bestanden naar je adviseur</h2>
+  <p>Controleer of je alle bestanden hebt:</p>
+  <table class="hc"><thead><tr><th>Bestand</th><th>Waar haal je het?</th><th>Soort bestand</th></tr></thead><tbody>
+    <tr><td>UWV-verzekeringsbericht</td><td>Mijn UWV</td><td>PDF</td></tr>
+    <tr><td>Pensioenoverzicht</td><td>mijnpensioenoverzicht.nl</td><td>PDF</td></tr>
+    <tr><td>Pensioenoverzicht</td><td>mijnpensioenoverzicht.nl</td><td>XML</td></tr></tbody></table>
+  <ul>
+    <li>Stuur de bestanden digitaal naar je adviseur.</li>
+    <li>Gebruik de veilige manier die je adviseur je geeft, bijvoorbeeld een beveiligde uploadomgeving of een <a href="{pg.rel("sites/uwkluis-nl")}">klantportaal</a>.</li>
+    <li>Stuur de bestanden zoals ze zijn: niet printen, niet scannen, niet hernoemen.</li>
+    <li>Stuur alle 3 de bestanden in één keer. Dan kan je adviseur meteen verder.</li>
+  </ul>
+
+  <h2 class="wth" id="lukt-niet">Lukt het niet?</h2>
+  <table class="hc"><thead><tr><th>Probleem</th><th>Wat kun je doen?</th></tr></thead><tbody>
+    <tr><td>Ik heb geen DigiD</td><td>Vraag een DigiD aan op digid.nl. Je krijgt binnen een paar dagen een brief met een code.</td></tr>
+    <tr><td>Ik kan het bestand niet vinden</td><td>Kijk in de map Downloads. Op een Apple-computer vind je die via Finder.</td></tr>
+    <tr><td>De knop heet anders</td><td>Websites veranderen soms. Zoek naar het woord <em>Download</em>.</td></tr>
+    <tr><td>De pdf opent in mijn browser</td><td>Klik op het pijltje of het download-icoontje om het bestand op te slaan.</td></tr>
+    <tr><td>Het lukt echt niet</td><td>Neem contact op met je adviseur. Die helpt je verder.</td></tr></tbody></table>
+
+  <h2 class="wth">Veelgestelde vragen</h2>
+  {faq_html}
+  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+  <p>Lees ook <a href="{pg.rel("procesversneller")}">Procesversneller: alles op een rij</a> en <a href="{pg.rel("procesversneller/stukken-per-geldverstrekker")}">welke stukken per geldverstrekker vervallen</a> met brondata.</p>
+</div></main>"""
+    write("procesversneller/gegevens-zelf-downloaden",
+          layout(pg, "Zo haal je je gegevens op voor je hypotheekadviseur (UWV en pensioenoverzicht)", body, None,
+                 "Stap voor stap je UWV-verzekeringsbericht en je pensioenoverzicht (pdf en xml) downloaden met DigiD en veilig naar je hypotheekadviseur sturen."))
 
 
 MHZ_URL = "https://aansluiten.mijnhuiszaken.nl/"
@@ -5133,6 +5251,7 @@ def main():
     render_demokantoor()
     render_status()
     render_pv_stukken()
+    render_pv_downloaden()
     render_sites()
     render_historie()
     render_banking()

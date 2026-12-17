@@ -642,3 +642,4 @@ table.kalender td.kal-tijd{white-space:nowrap;font-weight:600;text-align:right}
 @media (max-width:520px){table.kalender td.kal-tijd{white-space:normal;font-size:13px}table.kalender td{padding:9px 10px}}
 .kal-info span.kal-tijd-m{display:none}
 @media (max-width:520px){table.kalender td.kal-tijd{display:none}.kal-info span.kal-tijd-m{display:block;color:#000;font-weight:600}.kal-info span{display:block}}
+.pvd table.hc{display:table;width:100%;font-size:14px}.pvd table.hc td,.pvd table.hc th{overflow-wrap:anywhere;border:1px solid #d5dbe1;padding:6px 8px}.pvd .pvd-stap li{margin:0 0 8px}
