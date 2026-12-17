@@ -643,3 +643,11 @@ table.kalender td.kal-tijd{white-space:nowrap;font-weight:600;text-align:right}
 .kal-info span.kal-tijd-m{display:none}
 @media (max-width:520px){table.kalender td.kal-tijd{display:none}.kal-info span.kal-tijd-m{display:block;color:#000;font-weight:600}.kal-info span{display:block}}
 .pvd table.hc{display:table;width:100%;font-size:14px}.pvd table.hc td,.pvd table.hc th{overflow-wrap:anywhere;border:1px solid #d5dbe1;padding:6px 8px}.pvd .pvd-stap li{margin:0 0 8px}
+table.tarief{display:table;width:100%;max-width:560px;border-collapse:collapse;font-size:14px;margin:6px 0 18px}
+table.tarief th,table.tarief td{border:1px solid #E3E3E3;padding:7px 10px;text-align:left}
+table.tarief th{background:#000;color:#fff}table.tarief .num{text-align:right;white-space:nowrap}
+table.tarief tr.tr-hoofd td{background:#FFF6D1;font-weight:700}
+table.tarief tr:not(.tr-hoofd) td:first-child{padding-left:22px}
+.tu-lijst li{margin:0 0 10px}.tu-waarom{display:block;color:#555;font-size:14px;margin-top:2px}
+.tu-inhoud{font-size:14px}
+.tu-lijst li>strong{display:block}
