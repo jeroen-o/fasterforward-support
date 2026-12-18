@@ -9504,7 +9504,7 @@
 "d": "2026-12-18"
 },
 "partners": {
-"h": "2ba02bc59d889f06",
+"h": "80738451536c4ef1",
 "d": "2026-12-18"
 },
 "partners/betabit-fenetre-maatwerksoftware-en-koppelingen": {
@@ -9613,6 +9613,10 @@
 },
 "partners/rekentools-voor-op-de-website": {
 "h": "7cb293316cffcea3",
+"d": "2026-12-18"
+},
+"partners/relatieflow": {
+"h": "176ab7e682e5516c",
 "d": "2026-12-18"
 },
 "partners/taxatheek-nl": {
