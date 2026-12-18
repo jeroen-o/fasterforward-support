@@ -651,3 +651,4 @@ table.tarief tr:not(.tr-hoofd) td:first-child{padding-left:22px}
 .tu-lijst li{margin:0 0 10px}.tu-waarom{display:block;color:#555;font-size:14px;margin-top:2px}
 .tu-inhoud{font-size:14px}
 .tu-lijst li>strong{display:block}
+@media (max-width:520px){table.tarief{font-size:13px}table.tarief .num{white-space:normal}table.tarief th,table.tarief td{padding:6px 8px}table.tarief td:first-child{overflow-wrap:anywhere}}
