@@ -3936,7 +3936,7 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter": {
-"h": "64619b7d4747a1ce",
+"h": "f83c517d59371a41",
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
@@ -3957,10 +3957,6 @@
 },
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "54f7967d1c5c5d3b",
-"d": "2026-12-18"
-},
-"eblinqx-helpcenter/afm-marktmonitor-invullen": {
-"h": "5b8177693796a6b3",
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
@@ -4020,7 +4016,7 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "bb85d201bfa3e739",
+"h": "115c6801905a6f0a",
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
@@ -4284,11 +4280,11 @@
 "d": "2026-12-18"
 },
 "finconnect": {
-"h": "7da7c718676177f7",
+"h": "127866c32bf5491e",
 "d": "2026-12-18"
 },
 "finconnect/2fa-inloggen-finconnect": {
-"h": "d1e4aae0d49489f3",
+"h": "75d5f000f3a8b2fb",
 "d": "2026-12-18"
 },
 "finconnect/afsluiten-in-laatste-categorie-instellen-bij-een-slim-formulier": {
@@ -4300,7 +4296,7 @@
 "d": "2026-12-18"
 },
 "finconnect/agent-toevoegen-in-finconnect": {
-"h": "caa47b3b331d96ae",
+"h": "46e3275ef5722d2e",
 "d": "2026-12-18"
 },
 "finconnect/anva-agenda-aanpassen-bij-naverrekenen-via-het-importbestand": {
@@ -4348,7 +4344,7 @@
 "d": "2026-12-18"
 },
 "finconnect/cname-en-domeinconfiguratie-instellen-in-finconnect": {
-"h": "63452a5ea06f8a6b",
+"h": "bd08ff8ba26dc97f",
 "d": "2026-12-18"
 },
 "finconnect/communicatie-met-de-klant-bij-naverrekenen-in-finconnect": {
@@ -4364,7 +4360,7 @@
 "d": "2026-12-18"
 },
 "finconnect/demo-aanvragen-of-kantoorgegevens-wijzigen": {
-"h": "e5498d4e99117e15",
+"h": "242c4c84d8a5ae3a",
 "d": "2026-12-18"
 },
 "finconnect/digitaal-handtekening-zetten-inschakelen-bij-een-slim-formulier": {
@@ -4376,7 +4372,7 @@
 "d": "2026-12-18"
 },
 "finconnect/e-mailadressen-instellen-voor-kantoor-agent-en-slimme-formulieren": {
-"h": "403f184c6536e50c",
+"h": "90fe10ee5deca781",
 "d": "2026-12-18"
 },
 "finconnect/e-mails-niet-afgeleverd-via-slimme-formulieren": {
@@ -4385,6 +4381,14 @@
 },
 "finconnect/een-extra-gebruiker-is-duurder-dan-verwacht-hoe-zit-dat": {
 "h": "4edc5ad4ff1e94c4",
+"d": "2026-12-18"
+},
+"finconnect/een-geblokkeerde-gebruiker-deblokkeren-in-finconnect": {
+"h": "6d3dabf14bdbd0e4",
+"d": "2026-12-18"
+},
+"finconnect/een-gebruiker-bekijken-en-bewerken-in-finconnect": {
+"h": "910b19de8f40658b",
 "d": "2026-12-18"
 },
 "finconnect/een-linkvraag-toevoegen-in-een-slim-formulier": {
@@ -4456,11 +4460,15 @@
 "d": "2026-12-18"
 },
 "finconnect/foutmelding-bij-module-emaildomein-in-finconnect": {
-"h": "8d5ff76ad3445b91",
+"h": "febfb8afd2de666f",
 "d": "2026-12-18"
 },
 "finconnect/gebruiker-toevoegen-of-wijzigen-in-finconnect": {
-"h": "5d6e37283aa79ada",
+"h": "1ee2d3f9e4ac400c",
+"d": "2026-12-18"
+},
+"finconnect/gebruikers-beheren-in-finconnect-instructie-beheerder-kantoor": {
+"h": "b984e81ce29aa888",
 "d": "2026-12-18"
 },
 "finconnect/gegevens-importeren-voor-werkprogramma-volmachten-in-finconnect": {
@@ -4504,7 +4512,7 @@
 "d": "2026-12-18"
 },
 "finconnect/kantoorinstellingen-aanpassen-in-finconnect": {
-"h": "f3e018582e3b53ec",
+"h": "c5cf04542075fef7",
 "d": "2026-12-18"
 },
 "finconnect/klantenbestand-voor-naverrekenen-verwijderen": {
@@ -4512,7 +4520,7 @@
 "d": "2026-12-18"
 },
 "finconnect/klantgegevens-koppelen-of-importeren-voor-formulieren-en-naverrekenen": {
-"h": "0feae60e9f99eb76",
+"h": "4988a54b6b6c2532",
 "d": "2026-12-18"
 },
 "finconnect/koppelen-van-een-slim-formulier-aan-een-ander-formulier-met-vraagtype-formulier-vraag": {
@@ -4552,7 +4560,7 @@
 "d": "2026-12-18"
 },
 "finconnect/nieuwe-agent-aanmaken-en-agent-id-instellen": {
-"h": "fa2421b1713f3b1f",
+"h": "750be34a59478fc2",
 "d": "2026-12-18"
 },
 "finconnect/niveaus-en-gebruik": {
@@ -4644,7 +4652,7 @@
 "d": "2026-12-18"
 },
 "finconnect/vanuit-welke-e-mailadressen-worden-slimme-formulieren-verzonden-in-finconnect": {
-"h": "44b54ed74aabe463",
+"h": "099ac743316a49b4",
 "d": "2026-12-18"
 },
 "finconnect/vaste-bijlagen-toevoegen-en-beheren-in-een-slim-formulier": {
@@ -7616,7 +7624,7 @@
 "d": "2026-12-18"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "be2be499fb72936e",
+"h": "debeaf54b0254542",
 "d": "2026-12-18"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
@@ -9192,7 +9200,7 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "a10b58a0c0a5236d",
+"h": "2f40817dbf406805",
 "d": "2026-12-18"
 },
 "kent-digimap-tips-al": {
@@ -10176,7 +10184,7 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "4df95f4be23a8124",
+"h": "af281063c96c816f",
 "d": "2026-12-18"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
@@ -10236,7 +10244,7 @@
 "d": "2026-12-18"
 },
 "tips": {
-"h": "3ba874697e25010e",
+"h": "38f8f674d379f7c4",
 "d": "2026-12-18"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
