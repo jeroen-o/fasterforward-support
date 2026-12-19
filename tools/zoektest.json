@@ -333,5 +333,11 @@
   "verwacht": [
    "partners/relatieflow/"
   ]
+ },
+ {
+  "q": "familiehypotheek",
+  "verwacht": [
+   "sites/familiehypotheekmanager-nl/"
+  ]
  }
 ]

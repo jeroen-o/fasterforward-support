@@ -2971,5 +2971,82 @@
   ],
   "afbeelding": "bronnen/sites/actiefbeheer-nl.webp",
   "titel": "Actiefbeheer.nl: alles over actief klantbeheer en nazorg"
+ },
+ {
+  "slug": "familiehypotheekmanager-nl",
+  "naam": "Familiehypotheekmanager.nl",
+  "url": "https://familiehypotheekmanager.nl/",
+  "ondertitel": "Familiehypotheek berekenen en vastleggen: bank- en familielening naast elkaar, modelovereenkomsten en de kosten voor de uitlener",
+  "titel": "Familiehypotheekmanager.nl: familiehypotheek berekenen en vastleggen",
+  "tekst": [
+   "Familiehypotheekmanager.nl rekent een familiehypotheek door: een banklening gecombineerd met een lening van familie (bijvoorbeeld de ouders). Je ziet indicatief de bruto en netto maandlast per leningdeel en in totaal, inclusief hypotheekrenteaftrek en terugschenking. Daarna stel je de bijbehorende modelovereenkomsten op, met de fiscale regels van 2026.",
+   "Alles draait in de browser: er worden geen gegevens verstuurd of opgeslagen. Handig als eerste indruk voor je klant en zijn familie, als voorbereiding op het gesprek met de adviseur of notaris."
+  ],
+  "secties": [
+   [
+    "Drie tools, één dossier",
+    [
+     "Berekenen (Familie Hypotheek Calculator): bank- en familielening naast elkaar, per leningdeel. Meerdere leningdelen (annuïtair, lineair of aflossingsvrij), box 1 of box 3 en resterende jaren renteaftrek, terugschenking en extra aflossing, met grafieken en een afdrukbaar rapport.",
+     "Overeenkomsten maken (Familiefinanciën Manager): modelovereenkomsten tussen ouder en kind: leningsovereenkomst familielening, eenmalige en periodieke schenking, clausules zoals koude uitsluiting, inbreng en kwijtschelding, met een informatiebijlage over de fiscale regels van 2026.",
+     "Kosten voor de uitlener: wat de familielening betekent voor het familielid dat het geld uitleent: renteopbrengsten over de looptijd, box 3 (heffingsvrij vermogen en fictief rendement), vergelijking met een alternatief en het effect van terugschenking."
+    ]
+   ],
+   [
+    "Zo werkt het",
+    [
+     "Reken door: vul de banklening en de familielening in en bekijk de maandlast per leningdeel en in totaal.",
+     "Leg vast: zet de afspraken om in een modelovereenkomst voor de lening en eventuele schenkingen, klaar om af te drukken.",
+     "Laat controleren: leg de uitkomsten en concepten voor aan een erkend financieel adviseur, fiscalist of notaris voordat er iets besloten wordt."
+    ]
+   ],
+   [
+    "Aandachtspunten bij een familielening",
+    [
+     "Een familielening moet zakelijk zijn: een marktconforme rente, een schriftelijke overeenkomst en daadwerkelijke naleving (rente en aflossing echt betalen). Anders kan de Belastingdienst de renteaftrek weigeren.",
+     "Voor de renteaftrek in box 1 gelden dezelfde voorwaarden als bij een banklening: de lening is voor de eigen woning en wordt minimaal annuïtair in maximaal 30 jaar afgelost, en de lening moet worden gemeld bij de Belastingdienst."
+    ]
+   ],
+   [
+    "Indicatief, geen advies",
+    [
+     "Volgens de site zelf zijn alle uitkomsten indicatief en geen aanbod, financieel advies of juridisch bindend document. De berekeningen worden met behulp van AI gemaakt en kunnen onjuistheden bevatten; er kunnen geen rechten aan worden ontleend.",
+     "Een familiehypotheek heeft grote fiscale gevolgen voor zowel de lener als de uitlener. Laat de uitkomsten en overeenkomsten altijd controleren door een erkend financieel adviseur, fiscalist of notaris."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Familiehypotheek berekenen",
+    "https://familiehypotheekmanager.nl/berekenen.html"
+   ],
+   [
+    "Overeenkomst maken",
+    "https://familiehypotheekmanager.nl/overeenkomsten.html"
+   ],
+   [
+    "Kosten voor de uitlener",
+    "https://familiehypotheekmanager.nl/kosten-uitlener.html"
+   ]
+  ],
+  "zoekwoorden": "familiehypotheek familie hypotheek familielening lenen van ouders ouderlening schenking terugschenking jubelton schenkingsvrijstelling leningsovereenkomst onderhandse lening koude uitsluiting inbreng kwijtschelding box 3 uitlener renteaftrek familiehypotheekmanager",
+  "gerelateerd": [
+   [
+    "partners/jens-onderlinge-hypotheken",
+    "Jens onderlinge hypotheken"
+   ],
+   [
+    "partners/draagplicht-nl-fiscaal-paspoort",
+    "Draagplicht.nl: fiscaal paspoort"
+   ],
+   [
+    "sites/levenslangrente-nl",
+    "Levenslangrente.nl"
+   ],
+   [
+    "sites/acception-nl",
+    "Acception.nl"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/familiehypotheekmanager-nl.webp"
  }
 ]
