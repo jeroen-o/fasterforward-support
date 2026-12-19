@@ -4288,8 +4288,8 @@
 "d": "2026-12-18"
 },
 "finconnect/2fa-inloggen-finconnect": {
-"h": "75d5f000f3a8b2fb",
-"d": "2026-12-18"
+"h": "16ea8fe414e2ebe9",
+"d": "2026-12-19"
 },
 "finconnect/afsluiten-in-laatste-categorie-instellen-bij-een-slim-formulier": {
 "h": "f08add50ffee5c2a",
@@ -4704,8 +4704,8 @@
 "d": "2026-12-18"
 },
 "finly": {
-"h": "17dad26c97963b39",
-"d": "2026-12-18"
+"h": "9999a7019321e72e",
+"d": "2026-12-19"
 },
 "finly-crm": {
 "h": "8e114b1d50598858",
@@ -5348,8 +5348,8 @@
 "d": "2026-12-18"
 },
 "finly/klantvelden-bij-afspraaktype": {
-"h": "7046e54fd84f6235",
-"d": "2026-12-18"
+"h": "bf4173180c290b2e",
+"d": "2026-12-19"
 },
 "finly/klantvelden-muteren-naar-anva": {
 "h": "df9504af4f126662",
@@ -10196,7 +10196,7 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "4b190059abbcfef0",
+"h": "c5d711203727acc7",
 "d": "2026-12-19"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
