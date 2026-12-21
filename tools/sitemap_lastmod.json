@@ -3936,8 +3936,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter": {
-"h": "f83c517d59371a41",
-"d": "2026-12-19"
+"h": "fefc9d56af39006d",
+"d": "2026-12-21"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
 "h": "96c95ea3b0541962",
@@ -3960,8 +3960,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
-"h": "10485be610727662",
-"d": "2026-12-18"
+"h": "625701c33558c3cb",
+"d": "2026-12-21"
 },
 "eblinqx-helpcenter/basisinstellingen-boekhouding": {
 "h": "73a91eef8a5e7ea8",
@@ -3979,9 +3979,17 @@
 "h": "4100fc9eb6bbb7a1",
 "d": "2026-12-18"
 },
+"eblinqx-helpcenter/boekdatum-kiezen-bij-verwijderen-van-een-excassobatch": {
+"h": "689552cb35f30b48",
+"d": "2026-12-21"
+},
 "eblinqx-helpcenter/boekjaar-afsluiten-en-of-heropenen": {
 "h": "d8d327701eab4113",
 "d": "2026-12-18"
+},
+"eblinqx-helpcenter/data-opschonen-als-beheerder": {
+"h": "c34d1ed3e21ce2e9",
+"d": "2026-12-21"
 },
 "eblinqx-helpcenter/data-opschonen-verbeteringen-klantportaal-en-documenten-verzenden-via-postex": {
 "h": "a38e8e6c04dcfa02",
@@ -4056,8 +4064,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/klanten-automatisch-indelen-in-relatiesoorten": {
-"h": "56dc8a41a85fefd5",
-"d": "2026-12-18"
+"h": "611cf27eb7c8916d",
+"d": "2026-12-21"
 },
 "eblinqx-helpcenter/kolom-of-lijstweergave-email": {
 "h": "5b63a7773440ddbf",
@@ -4086,6 +4094,10 @@
 "eblinqx-helpcenter/personen-toevoegen": {
 "h": "dae1a68f243ac682",
 "d": "2026-12-18"
+},
+"eblinqx-helpcenter/postex-koppeling": {
+"h": "09c0f4140f6766cb",
+"d": "2026-12-21"
 },
 "eblinqx-helpcenter/rapportagemanager": {
 "h": "453053c2e4d8b3af",
@@ -9200,8 +9212,8 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "2f40817dbf406805",
-"d": "2026-12-19"
+"h": "e45539a78080f574",
+"d": "2026-12-21"
 },
 "kent-digimap-tips-al": {
 "h": "4a6bc4926a72b7d7",
@@ -10192,7 +10204,7 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "7d4bcf05767b1abd",
+"h": "cbd9dd5751d42191",
 "d": "2026-12-21"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
