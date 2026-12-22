@@ -1,7 +1,7 @@
 {
 "": {
-"h": "4bfb0e71208f20fc",
-"d": "2026-12-18"
+"h": "4ddf37afe9a348dc",
+"d": "2026-12-22"
 },
 "14-nieuwe-features-en-verbeteringen": {
 "h": "9dc780efd088f91f",
@@ -3496,8 +3496,8 @@
 "d": "2026-12-18"
 },
 "asn-bank-verkoopt-fitrex-aan-blinqx": {
-"h": "4625ecd94d04c835",
-"d": "2026-12-18"
+"h": "26727fdce0e3baca",
+"d": "2026-12-22"
 },
 "augustus-2023": {
 "h": "397bc72d1bea2682",
@@ -3992,8 +3992,8 @@
 "d": "2026-12-21"
 },
 "eblinqx-helpcenter/data-opschonen-verbeteringen-klantportaal-en-documenten-verzenden-via-postex": {
-"h": "a38e8e6c04dcfa02",
-"d": "2026-12-21"
+"h": "a872f1580510661c",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/deelbetalingen-aan-rc-maatschappijen-en-deelnemers-en-omschrijving-aanpassen": {
 "h": "0e45c54b684e2ef6",
@@ -4296,8 +4296,8 @@
 "d": "2026-12-18"
 },
 "finconnect/2fa-inloggen-finconnect": {
-"h": "16ea8fe414e2ebe9",
-"d": "2026-12-19"
+"h": "8587ed4fcf2ef892",
+"d": "2026-12-22"
 },
 "finconnect/afsluiten-in-laatste-categorie-instellen-bij-een-slim-formulier": {
 "h": "f08add50ffee5c2a",
@@ -4400,8 +4400,8 @@
 "d": "2026-12-18"
 },
 "finconnect/een-gebruiker-bekijken-en-bewerken-in-finconnect": {
-"h": "910b19de8f40658b",
-"d": "2026-12-18"
+"h": "b9e51b7442d0d87e",
+"d": "2026-12-22"
 },
 "finconnect/een-linkvraag-toevoegen-in-een-slim-formulier": {
 "h": "821c6e75f4c765ea",
@@ -4480,8 +4480,8 @@
 "d": "2026-12-18"
 },
 "finconnect/gebruikers-beheren-in-finconnect-instructie-beheerder-kantoor": {
-"h": "b984e81ce29aa888",
-"d": "2026-12-18"
+"h": "0a956a9439abe583",
+"d": "2026-12-22"
 },
 "finconnect/gegevens-importeren-voor-werkprogramma-volmachten-in-finconnect": {
 "h": "0b8f740e1bb2f32f",
@@ -4712,8 +4712,8 @@
 "d": "2026-12-18"
 },
 "finly": {
-"h": "9999a7019321e72e",
-"d": "2026-12-19"
+"h": "021dd01a407defbb",
+"d": "2026-12-22"
 },
 "finly-crm": {
 "h": "8e114b1d50598858",
@@ -4788,8 +4788,8 @@
 "d": "2026-12-18"
 },
 "finly/anva-productvelden-instellen-en-koppelen": {
-"h": "ef69033387698682",
-"d": "2026-12-21"
+"h": "3d1b3e4f51f645ba",
+"d": "2026-12-22"
 },
 "finly/api-documentatie-finly-integreren-met-de-finly-api": {
 "h": "ed090c04275bd645",
@@ -4936,8 +4936,8 @@
 "d": "2026-12-18"
 },
 "finly/de-activiteitenlijst-gebruiken": {
-"h": "e3b882a10d4c67da",
-"d": "2026-12-18"
+"h": "adc845abb9fee1fc",
+"d": "2026-12-22"
 },
 "finly/de-agenda-bekijken-en-afspraken-terugvinden": {
 "h": "54fa6650efe82a1a",
@@ -5095,6 +5095,10 @@
 "h": "80432daabafc252a",
 "d": "2026-12-18"
 },
+"finly/een-polisoverzicht-maken-of-de-polissen-van-een-klant-bekijken": {
+"h": "4f42b3c5745a0ad6",
+"d": "2026-12-22"
+},
 "finly/een-relatie-toevoegen-bij-een-klant": {
 "h": "af5630367186e7a6",
 "d": "2026-12-18"
@@ -5248,8 +5252,8 @@
 "d": "2026-12-18"
 },
 "finly/hoofdbranches-van-producten-beheren": {
-"h": "52d968f00b5e9eb2",
-"d": "2026-12-18"
+"h": "72f49388d6809948",
+"d": "2026-12-22"
 },
 "finly/hypotheekbemiddeling-via-eblinqx-connect": {
 "h": "7cf2868506c0e0e4",
@@ -5380,8 +5384,8 @@
 "d": "2026-12-18"
 },
 "finly/leveranciers-beheren": {
-"h": "2e3d718b253beb8b",
-"d": "2026-12-18"
+"h": "048e4a798b8ddac6",
+"d": "2026-12-22"
 },
 "finly/logo-kleuren-en-handtekening-van-je-account-instellen": {
 "h": "148f814760d16a00",
@@ -5436,8 +5440,8 @@
 "d": "2026-12-21"
 },
 "finly/nieuwe-activiteit-aanmaken-in-het-crm": {
-"h": "91a7424a27fc4778",
-"d": "2026-12-18"
+"h": "007c505d2976eac7",
+"d": "2026-12-22"
 },
 "finly/nieuwe-anva-klant-komt-niet-door-naar-finly": {
 "h": "9be2b97395f3cbdc",
@@ -5479,6 +5483,10 @@
 "h": "1b36a16566383ee5",
 "d": "2026-12-18"
 },
+"finly/opmerkingen-plaatsen-bij-een-activiteit": {
+"h": "b7c4b01314eb1e73",
+"d": "2026-12-22"
+},
 "finly/outlook-365-synchronisatie-instellen-via-azure": {
 "h": "2fba4af3b2c266fe",
 "d": "2026-12-18"
@@ -5492,8 +5500,8 @@
 "d": "2026-12-18"
 },
 "finly/pakketten-beheren-onder-instellingen": {
-"h": "4613a2aebf3c231f",
-"d": "2026-12-18"
+"h": "3600ac00f2b502a8",
+"d": "2026-12-22"
 },
 "finly/pdf-layout-instellen-voor-een-formulier": {
 "h": "cdff35ea222802f8",
@@ -5516,8 +5524,8 @@
 "d": "2026-12-18"
 },
 "finly/polisstatus-in-finly-lopend-geroyeerd-en-vervallen": {
-"h": "066ef2dbf6030091",
-"d": "2026-12-18"
+"h": "edf1a1d267f2f232",
+"d": "2026-12-22"
 },
 "finly/postcode-buitenland-instellen-als-klantveld-en-koppelen-aan-anva": {
 "h": "5871472260728951",
@@ -5536,16 +5544,20 @@
 "d": "2026-12-18"
 },
 "finly/producten-beheren-onder-instellingen": {
-"h": "d341f6c6ca4ebd27",
-"d": "2026-12-18"
+"h": "957f60ec5148ea35",
+"d": "2026-12-22"
 },
 "finly/producten-bekijken-en-beheren-bij-een-klant": {
 "h": "45e34626c6875d9f",
 "d": "2026-12-18"
 },
 "finly/producten-of-pakketten-toevoegen-aan-een-klant-in-het-crm": {
-"h": "7f77291702ee70ec",
-"d": "2026-12-21"
+"h": "799e54951085c482",
+"d": "2026-12-22"
+},
+"finly/producten-van-je-organisatie-beheren-onder-instellingen": {
+"h": "a06386b21534e597",
+"d": "2026-12-22"
 },
 "finly/publieke-link-van-een-formulier-toevoegen-aan-een-mailsjabloon-in-de-workflow": {
 "h": "554b9576e86f7199",
@@ -5620,8 +5632,8 @@
 "d": "2026-12-21"
 },
 "finly/standaardvelden-van-producten-bekijken": {
-"h": "51df5c6d71073f14",
-"d": "2026-12-18"
+"h": "096177f01f19e21a",
+"d": "2026-12-22"
 },
 "finly/storingen-en-beschikbaarheid-van-finly-controleren-via-de-statuspagina": {
 "h": "36545df225afc789",
@@ -6072,8 +6084,8 @@
 "d": "2026-12-18"
 },
 "fitrex-webinar-eblinqx-hypotheek-2027": {
-"h": "49ecf0f73998f89f",
-"d": "2026-12-18"
+"h": "2599c6d897f77d89",
+"d": "2026-12-22"
 },
 "ga-veilig-om-met-je-klantgegevens": {
 "h": "e11096f121717ac6",
@@ -6192,8 +6204,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter": {
-"h": "be9a034ef442e0c1",
-"d": "2026-12-18"
+"h": "2d2e67e98adc6256",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/aandeel-in-de-woning-invullen-bij-een-alleenstaande-klant": {
 "h": "e91e107176f314e4",
@@ -6279,13 +6291,17 @@
 "h": "ee8adf8d255e0730",
 "d": "2026-12-18"
 },
+"hypotheekadvies-helpcenter/hoe-bereken-ik-de-premie-van-een-overlijdensrisicoverzekering-orv-in-eblinqx-hypotheekadvi": {
+"h": "134b550363d68c3d",
+"d": "2026-12-22"
+},
 "hypotheekadvies-helpcenter/hoe-bereken-ik-mijn-maximale-hypotheek-met-de-rekentool": {
 "h": "80ddcbba22c41e1e",
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-berekent-eblinqx-hypotheekadvies-de-anw-uitkering": {
-"h": "00ae529799bdba68",
-"d": "2026-12-18"
+"h": "7f01e63de8a8133d",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-combineer-ik-een-familiehypotheek-met-een-reguliere-hypotheek-in-eblinqx-hypotheekadvi": {
 "h": "37d4c6c7cb6459e3",
@@ -6340,8 +6356,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-geef-ik-aan-dat-een-orv-uitkering-gebruikt-wordt-voor-hypotheekaflossing": {
-"h": "b96f1cc27fd97405",
-"d": "2026-12-18"
+"h": "3f52734b2c41536c",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-geef-ik-de-juiste-eigenaar-per-leningdeel-weer-bij-ontslag-hoofdelijke-aansprakelijkhe": {
 "h": "3742c84e440886aa",
@@ -6388,8 +6404,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-kies-ik-tussen-verzekerd-kapitaal-en-maandbedrag-bij-orv-in-fastlane-bij-cbi": {
-"h": "6c52de0db027359f",
-"d": "2026-12-18"
+"h": "5c4499b55c7aa6ed",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-komen-financieringskosten-van-een-consumptief-leningdeel-in-box-3-terecht-bij-een-hypo": {
 "h": "5d20ce317b41d18b",
@@ -6612,16 +6628,16 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-start-ik-met-een-verzekerd-bedrag-bij-invoer-orv": {
-"h": "66de9475f04bd3df",
-"d": "2026-12-18"
+"h": "8d1b741eeed80e7a",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-de-koppeling-met-faster-forward-in-eblinqx-hypotheekadvies-in": {
 "h": "fe3e432d2f3b0caf",
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-de-opnameperiode-in-bij-een-bestaande-orv": {
-"h": "690306120505d791",
-"d": "2026-12-18"
+"h": "60a0cf20f0957571",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-de-rekendatum-correct-in-voor-hypotheekberekeningen": {
 "h": "24a87749d84d766d",
@@ -6632,8 +6648,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-zelf-de-opnameperiode-in-bij-een-bestaande-orv": {
-"h": "cd64907854d84633",
-"d": "2026-12-18"
+"h": "35111342d0ef44d8",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-stel-ik-zelf-de-toetsrente-in-voor-eblinqx-hypotheekadvies": {
 "h": "cf9a63d40ea0f163",
@@ -6652,8 +6668,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/hoe-vergelijk-en-aanvraag-je-een-orv-van-a-s-r-in-eblinqx-hypotheekadvies": {
-"h": "3b51f7e1c30f9da3",
-"d": "2026-12-18"
+"h": "01efb455f34bf7c6",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/hoe-vergelijk-ik-bestaande-leningdelen-met-nieuwe-rentevoorwaarden": {
 "h": "d9feb40f7fe24ec9",
@@ -7088,8 +7104,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/restant-eindkapitaal-vastleggen-bij-een-annuitair-dalende-orv": {
-"h": "59de6fffc35c61ae",
-"d": "2026-12-18"
+"h": "3b867f2349fdd017",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/storing-bij-hdn": {
 "h": "3efd045cb5dc84dd",
@@ -7320,8 +7336,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/waarom-worden-meerdere-orv-dekkingen-niet-automatisch-meegenomen-in-de-overlijdensanalyse": {
-"h": "5bc005fd0a5d4318",
-"d": "2026-12-18"
+"h": "eb975cbd5238ba16",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/waarom-worden-vinkjes-voor-meerekenen-in-maandlasten-niet-opgeslagen": {
 "h": "f5abacb29345d5b8",
@@ -7332,8 +7348,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-allianz-orv-voor-alleenstaande-premie-niet-getoond-in-fastlane": {
-"h": "921744f97800d7b9",
-"d": "2026-12-18"
+"h": "44ea52aaf894b4f5",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-borgtochtprovisie-automatisch-toegevoegd-aan-inbreng-eigen-geld-bij-nhg": {
 "h": "b27ef58acfa4ac70",
@@ -7352,8 +7368,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-het-rentepercentage-bij-orv-aanvragen-afgerond": {
-"h": "c13ca4270f5d7cb5",
-"d": "2026-12-18"
+"h": "9450543b2d263e06",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-het-veld-bruto-jaarinkomen-bij-pensioenregeling-automatisch-ingevuld": {
 "h": "20940ec1c2d1511f",
@@ -7364,8 +7380,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-mijn-bestaande-orv-niet-meegenomen-in-de-overlijdensberekening": {
-"h": "580bb83e4f1e8103",
-"d": "2026-12-18"
+"h": "de748bb6a17ef2ff",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/waarom-wordt-wga-uitgebreid-niet-meegenomen-bij-verantwoord-blijven-lenen": {
 "h": "77be85de65bd6e27",
@@ -7412,8 +7428,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/wat-betekent-de-melding-geen-autorisatie-orv-bij-scildon-in-orv-vergelijking": {
-"h": "d1f2b3e42d44c29e",
-"d": "2026-12-18"
+"h": "de590885d8313092",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/wat-betekent-de-melding-over-box-1-en-box-3-bij-het-oversluiten-van-een-persoonlijke-lenin": {
 "h": "e0f0f2dfc6b8e3fb",
@@ -7444,8 +7460,8 @@
 "d": "2026-12-18"
 },
 "hypotheekadvies-helpcenter/welke-looptijd-kan-ik-kiezen-bij-een-orv-vergelijking-in-eblinqx-hypotheekadvies": {
-"h": "87f86c33a75ec13e",
-"d": "2026-12-18"
+"h": "b4844373de29077f",
+"d": "2026-12-22"
 },
 "hypotheekadvies-helpcenter/welke-maximale-looptijden-en-ingangsdatums-gelden-voor-woonlastenbeschermers-van-taf-en-cr": {
 "h": "0d6e7439ba6e36ca",
@@ -7488,8 +7504,8 @@
 "d": "2026-12-18"
 },
 "informatieronde-acceptatievoorwaarden-hypotheken-2026": {
-"h": "8f5a113b25812c39",
-"d": "2026-12-18"
+"h": "5926198868eca7ea",
+"d": "2026-12-22"
 },
 "informeer-jouw-klanten-over-kosten-en-veranderingen-in-2022": {
 "h": "9506772649404c6b",
@@ -9212,8 +9228,8 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "e45539a78080f574",
-"d": "2026-12-21"
+"h": "7594b57a8b3bbb81",
+"d": "2026-12-22"
 },
 "kent-digimap-tips-al": {
 "h": "4a6bc4926a72b7d7",
@@ -9388,8 +9404,8 @@
 "d": "2026-12-18"
 },
 "nieuws": {
-"h": "51d066d6f1019e9e",
-"d": "2026-12-18"
+"h": "75e303c945b7157f",
+"d": "2026-12-22"
 },
 "nieuwsbrief": {
 "h": "38c8477bf70409b4",
@@ -10204,8 +10220,8 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "f4112ac9900cd523",
-"d": "2026-12-21"
+"h": "3f062fc7932756f6",
+"d": "2026-12-22"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
 "h": "d088893d6010d9cf",
@@ -10820,8 +10836,8 @@
 "d": "2026-12-18"
 },
 "woonprijs-live-in-mijnhuiszaken": {
-"h": "8f852dc598314800",
-"d": "2026-12-18"
+"h": "e150dc4eb9ab34c5",
+"d": "2026-12-22"
 },
 "yes-co": {
 "h": "9cac6dfcc54759b6",

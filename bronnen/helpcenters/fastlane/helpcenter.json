@@ -3115,6 +3115,22 @@
 "tekst": "Bij een annuïtair dalende overlijdensrisicoverzekering (ORV) leg je per verzekerde een restant eindkapitaal vast. Het verzekerd bedrag daalt dan naar dat restant op de einddatum en niet naar € 0. Waar leg je het restant eindkapitaal vast? Bij een nieuwe ORV in het advies. Bij een lopende verzekering in het klantdossier. Wat verandert er in de berekening? Bij een nieuwe ORV rekent de premievergelijking het restant mee bij aanbieders die deze dekking ondersteunen. Bij een lopende verzekering komt het juiste verzekerd bedrag terug in de adviesberekening en in het adviesrapport. Een tijdelijke oplossing met een aangepast rentepercentage is niet meer nodig. Laat je het veld leeg, dan blijft alles zoals voorheen."
 },
 {
+"url": "https://support-fastlane.vh.blinqx.tech/nl/articles/962826-hoe-bereken-ik-de-premie-van-een-overlijdensrisicoverzekering-orv-in-eblinqx-hypotheekadvies",
+"id": "1510494",
+"slug": "hoe-bereken-ik-de-premie-van-een-overlijdensrisicoverzekering-orv-in-eblinqx-hypotheekadvi",
+"titel": "Hoe bereken ik de premie van een overlijdensrisicoverzekering (ORV) in eBlinqx Hypotheekadvies?",
+"rubriek": [
+"Modules en functionaliteiten",
+"Voorstel",
+"Vermogen"
+],
+"volg": 205,
+"omschrijving": "Bereken en vergelijk de ORV-premie in een berekening via Verzekeringen samenstellen. Een apart menu 'ORV > Premies vergelijken' bestaat niet.",
+"bijgewerkt": "2026-12-22T11:44:55Z",
+"html": "<p>Je berekent de premie van een overlijdensrisicoverzekering (ORV) in eBlinqx Hypotheekadvies binnen een berekening, via het onderdeel <b>Verzekeringen samenstellen</b>. Een apart menu \"ORV &gt; Premies vergelijken\" bestaat niet.</p><h2>Stappen</h2><ol><li><p>Ga in het klantdossier naar <b>Adviseren</b> en open een bestaande berekening of start een nieuwe berekening.</p></li><li><p>Klap in de linkerkolom <b>Verzekeringen samenstellen</b> open.</p></li><li><p>Vink bij <b>Ontbrekende dekkingen &gt; Overlijden</b> de gewenste ORV aan: per aanvrager of gezamenlijk.</p></li><li><p>Klik onderaan op <b>Toevoegen aan advies</b>. De ORV staat nu bij <b>Geadviseerde verzekeringen</b>.</p></li><li><p>Vul het <b>verzekerd bedrag</b> in en kies de <b>soort dekking</b> (bijvoorbeeld annuïtair dalend of gelijkblijvend) en de <b>gewenste looptijd</b>. Geef zo nodig aan of de verzekerde rookt.</p></li><li><p>De premie, de premieduur en de premie over de totale looptijd verschijnen direct onder het veld <b>Aanbieder</b>.</p></li><li><p>Klik op <b>Vergelijk overlijdensrisicoverzekeringen</b> om de premies van de verschillende aanbieders naast elkaar te zetten en een aanbieder te kiezen.</p></li><li><p>Sla de berekening op als je de ORV wilt bewaren of in het adviesrapport wilt opnemen.<br></p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/217283579.webp\" alt=\"\"></p></li></ol><h2>Goed om te weten</h2><ul><li><p>Je hebt geen hypotheek in de berekening nodig om alleen een ORV-premie te berekenen.</p></li><li><p>Zonder verzekerd bedrag toont eBlinqx de melding \"Er is geen tekort berekend. Vul een verzekerd bedrag in.\" Vul dan zelf een bedrag in.</p></li><li><p>Vink <b>Meerekenen in maandlasten?</b> aan als de premie moet meetellen in de maandlasten van het advies.</p></li><li><p>De getoonde premie is een indicatie op basis van de ingevulde gegevens. De definitieve premie bepaalt de verzekeraar na acceptatie.</p></li><li><p>Een verzekering die je niet in het advies wilt houden, verwijder je met het prullenbakje naast de verzekering bij Geadviseerde verzekeringen.</p></li></ul><h2>Veelgestelde vragen</h2><h3>Ik zie geen onderdeel \"ORV\" in mijn berekening.</h3><p>Dat klopt. De ORV vind je onder <b>Verzekeringen samenstellen &gt; Ontbrekende dekkingen &gt; Overlijden</b>.</p><h3>Kan ik de ORV-premie berekenen zonder hypotheekadvies?</h3><p>Ja. Start een berekening, voeg de ORV toe via Verzekeringen samenstellen en vul het verzekerd bedrag zelf in.</p><p>Zoekwoorden: ORV, overlijdensrisicoverzekering, premie berekenen, ORV vergelijken, verzekeringen samenstellen, premies vergelijken, eBlinqx Hypotheekadvies, Fastlane</p>",
+"tekst": "Je berekent de premie van een overlijdensrisicoverzekering (ORV) in eBlinqx Hypotheekadvies binnen een berekening, via het onderdeel Verzekeringen samenstellen . Een apart menu \"ORV > Premies vergelijken\" bestaat niet. Stappen Ga in het klantdossier naar Adviseren en open een bestaande berekening of start een nieuwe berekening. Klap in de linkerkolom Verzekeringen samenstellen open. Vink bij Ontbrekende dekkingen > Overlijden de gewenste ORV aan: per aanvrager of gezamenlijk. Klik onderaan op Toevoegen aan advies . De ORV staat nu bij Geadviseerde verzekeringen . Vul het verzekerd bedrag in en kies de soort dekking (bijvoorbeeld annuïtair dalend of gelijkblijvend) en de gewenste looptijd . Geef zo nodig aan of de verzekerde rookt. De premie, de premieduur en de premie over de totale looptijd verschijnen direct onder het veld Aanbieder . Klik op Vergelijk overlijdensrisicoverzekeringen om de premies van de verschillende aanbieders naast elkaar te zetten en een aanbieder te kiezen. Sla de berekening op als je de ORV wilt bewaren of in het adviesrapport wilt opnemen. Goed om te weten Je hebt geen hypotheek in de berekening nodig om alleen een ORV-premie te berekenen. Zonder verzekerd bedrag toont eBlinqx de melding \"Er is geen tekort berekend. Vul een verzekerd bedrag in.\" Vul dan zelf een bedrag in. Vink Meerekenen in maandlasten? aan als de premie moet meetellen in de maandlasten van het advies. De getoonde premie is een indicatie op basis van de ingevulde gegevens. De definitieve premie bepaalt de verzekeraar na acceptatie. Een verzekering die je niet in het advies wilt houden, verwijder je met het prullenbakje naast de verzekering bij Geadviseerde verzekeringen. Veelgestelde vragen Ik zie geen onderdeel \"ORV\" in mijn berekening. Dat klopt. De ORV vind je onder Verzekeringen samenstellen > Ontbrekende dekkingen > Overlijden . Kan ik de ORV-premie berekenen zonder hypotheekadvies? Ja. Start een berekening, voeg de ORV toe via Verzekeringen samenstellen en vul het verzekerd bedrag zelf in. Zoekwoorden: ORV, overlijdensrisicoverzekering, premie berekenen, ORV vergelijken, verzekeringen samenstellen, premies vergelijken, eBlinqx Hypotheekadvies, Fastlane"
+},
+{
 "url": "https://support-fastlane.vh.blinqx.tech/nl/articles/600778-waarom-verschijnt-er-een-keuzeverklaring-bij-advies-geen-arbeidsongeschiktheidsverzekering",
 "id": "901617",
 "slug": "waarom-verschijnt-er-een-keuzeverklaring-bij-advies-geen-arbeidsongeschiktheidsverzekering",
@@ -3124,7 +3140,7 @@
 "Voorstel",
 "Krediet"
 ],
-"volg": 205,
+"volg": 206,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:42:19Z",
 "html": "<p>Uitleg over het automatisch tonen van de keuzeverklaring bij advies om geen arbeidsongeschiktheidsverzekering af te sluiten.</p><h2>Reden van de keuzeverklaring</h2><ul><li><p>Wet- en regelgeving vereist volledige advisering bij inkomensrisico's.</p></li><li><p>Bij arbeidsongeschiktheid moet het risico en mogelijke oplossingen altijd besproken worden.</p></li><li><p>De keuzeverklaring toont aan dat de klant goed geïnformeerd is over de risico's en zijn keuze.</p></li></ul><h2>Stappen in het adviestraject</h2><ol><li><p>Voer een gesprek over het risico van arbeidsongeschiktheid.</p></li><li><p>Geef inzicht in de financiële gevolgen bij arbeidsongeschiktheid.</p></li><li><p>Leg uit dat het risico verzekerbaar is.</p></li><li><p>Bespreek de kosten (premie) van de verzekering.</p></li><li><p>Geef een onderbouwd advies over wel of geen afsluiten.</p></li><li><p>Laat de klant zelf kiezen of hij het advies volgt of afwijkt.</p></li></ol><h2>Hoe de keuzeverklaring werkt</h2><ul><li><p>Verschijnt automatisch als de klant afwijkt van het advies.</p></li><li><p>Wordt aangepast op basis van de context en het besluit van de klant.</p></li><li><p>Wordt als document ter ondertekening aangeboden.</p></li></ul><h3>Voorbeeldtekst</h3><p>\"Tijdens ons gesprek heb ik je geadviseerd om een arbeidsongeschiktheidsverzekering af te sluiten ter bescherming van je inkomen en financiële zekerheid. Dit advies is gebaseerd op jouw persoonlijke situatie, doelstellingen, financiële positie en mijn inschatting van mogelijke gevolgen bij arbeidsongeschiktheid. Mijn advies is om deze verzekering af te sluiten, zodat je niet met financiële zorgen komt te zitten bij arbeidsongeschiktheid.\"</p><p><b>Belangrijk:</b> Ook als het advies is om géén AO-verzekering af te sluiten moet het onderwerp arbeidsongeschiktheid besproken worden, zodat je voldoet aan je zorgplicht.</p><h2>FAQ</h2><h3>Waarom verschijnt een keuzeverklaring als ik adviseer géén AO-verzekering af te sluiten?</h3><p>Een keuzeverklaring verschijnt omdat de wet- en regelgeving vereist dat het onderwerp arbeidsongeschiktheid altijd besproken wordt, en de klant zelf moet kunnen kiezen of hij het advies volgt of afwijkt.</p>",
@@ -3140,7 +3156,7 @@
 "Voorstel",
 "Overig"
 ],
-"volg": 206,
+"volg": 207,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:59:37Z",
 "html": "<p>Uitleg over het tijdelijk vastleggen van uitkerende lijfrenterekeningen, ondanks beperkingen in eBlinqx Hypotheekadvies.</p><h2>Huidige situatie</h2><ul><li><p>Onder Vermogen kan de lijfrenterekening niet laten uitkeren.</p></li><li><p>Onder Verzekering kan uitkering wel, maar dit is technisch onjuist.</p></li><li><p>Onder Inkomen is het niet mogelijk om uitkerende lijfrenterekeningen te registreren.</p></li></ul><h2>Tijdelijke werkwijze</h2><ol><li><p>Voer de uitkerende lijfrenterekening op onder Verzekering.</p></li><li><p>Controleer dat de uitkering zichtbaar wordt in de aanvraag.</p></li></ol><h2>Status en toekomstige ontwikkeling</h2><ul><li><p>Correcte registratie van uitkerende lijfrenterekeningen is nog niet mogelijk in eBlinqx Hypotheekadvies.</p></li><li><p>Deze functionaliteit staat op de wensenlijst voor toekomstige releases.</p></li></ul><p><b>Opmerking:</b> Een lijfrenterekening is geen verzekering, maar deze tijdelijke werkwijze zorgt ervoor dat de uitkering wordt meegenomen.</p>",
@@ -3156,7 +3172,7 @@
 "Voorstel",
 "Overig"
 ],
-"volg": 207,
+"volg": 208,
 "omschrijving": "Stap-voor-stap uitleg hoe je een betaalrekening toevoegt bij Vermogen in eBlinqx Hypotheekadvies.",
 "bijgewerkt": "2026-07-30T12:05:16Z",
 "html": "<p>Uitleg over het toevoegen van een betaalrekening bij Vermogen in eBlinqx Hypotheekadvies.</p><h2>Stappen om een betaalrekening toe te voegen</h2><ol><li><p>Ga naar het dossier en open het onderdeel <b>Vermogen</b>.</p></li><li><p>Klik op <b>Vermogen toevoegen</b>.</p></li><li><p>Kies bij <b>Type</b> de optie <b>Betaalrekening</b>.</p></li><li><p>Vul bij <b>Maatschappij</b> de bank of aanbieder van de rekening in.</p></li><li><p>Vul bij <b>Status</b> de gewenste status van de rekening in.</p></li><li><p>Vul het <b>Rekeningnummer</b> in.</p></li><li><p>Vul de <b>Ingangsdatum</b> van de rekening in (formaat dd-mm-jjjj).</p></li><li><p>Selecteer bij <b>Eigenaar</b> de aanvrager of medeaanvrager aan wie de rekening toebehoort.</p></li><li><p>Sla de gegevens op.</p></li></ol><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/165580014.webp\" alt=\"\"></p><p><b>Opmerking:</b> Na opslaan wordt de betaalrekening toegevoegd aan het overzicht onder Vermogen. Vul indien mogelijk ook direct het rekeningnummer in, dit voorkomt HDN-retourmeldingen bij een hypotheekaanvraag.</p>",
@@ -3172,7 +3188,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 208,
+"volg": 209,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:29:58Z",
 "html": "<p>eBlinqx Hypotheekadvies toont AO/WW tekstblokken bij cliënten zonder regulier inkomen of bij bijzondere uitkeringen.</p><h2>Waarom verschijnen deze tekstblokken?</h2><ul><li><p>eBlinqx Hypotheekadvies toont standaard scenario's voor arbeidsongeschiktheid (AO) en werkloosheid (WW).</p></li><li><p>De scenario's worden niet automatisch aangepast op het exacte inkomens- of uitkeringstype.</p></li><li><p>Ook bij partners met uitkeringen zoals WAO of IVA kunnen niet-passende teksten verschijnen.</p></li></ul><h2>Wat kun je als adviseur doen?</h2><ol><li><p>Controleer de AO/WW tekstblokken in het voorstel.</p></li><li><p>Bepaal welke scenario's niet relevant zijn voor de cliënt.</p></li><li><p>Verwijder ongebruikelijke of niet-passende tekstblokken met de prullenbakfunctie.</p></li></ol><h2>Opmerking</h2><p>Dit helpt om de inhoud beter af te stemmen op de inkomenssituatie van de cliënt.</p>",
@@ -3188,7 +3204,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 209,
+"volg": 210,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:58:31Z",
 "html": "<p>Adviseurs zien geen opties bij Abonnement en Tarief als er nog geen abonnementen zijn aangemaakt in de instellingen.</p><h2>Probleemherkenning</h2><ol><li><p>Open een klantdossier.</p></li><li><p>Ga naar Verplichtingen en kies Abonnement toevoegen.</p></li><li><p>Klik op het veld \"Abonnement\"; er verschijnen geen selectiemogelijkheden.</p></li><li><p>Klik op het veld \"Tarief\"; ook hier ontbreken opties.</p></li></ol><h2>Oorzaak</h2><ul><li><p>Drop-downvelden blijven leeg wanneer er geen abonnementen zijn ingesteld.</p></li><li><p>Alleen vooraf ingestelde abonnementen en tarieven worden getoond.</p></li></ul><h2>Oplossing: Abonnementen aanmaken</h2><ol><li><p>Ga naar Instellingen via de antracietkleurige navigatiebalk.</p></li><li><p>Klik op Abonnementen in de witte navigatiebalk.</p></li><li><p>Klik rechtsboven op \"Nieuw abonnement\".</p></li><li><p>Voer de gewenste abonnementsgegevens in, inclusief tarief.</p></li><li><p>Sla het nieuwe abonnement op.</p></li><li><p>Navigeer opnieuw naar Verplichtingen en kies Abonnement toevoegen in het klantdossier.</p></li><li><p>De drop-downvelden \"Abonnement\" en \"Tarief\" zijn nu gevuld met opties.</p></li></ol><p><b>Belangrijk:</b> Abonnementen en tarieven moeten altijd via Instellingen worden toegevoegd om zichtbaar te zijn in klantdossiers.</p><h2>FAQ</h2><h3>Waarom zie ik geen opties bij Abonnement of Tarief?</h3><p>Er zijn geen opties bij Abonnement of Tarief omdat er geen abonnementen in de instellingen zijn aangemaakt.</p><h3>Moet ik elk abonnement apart toevoegen?</h3><p>Elk abonnement en tarief moet afzonderlijk worden toegevoegd via Instellingen om selecteerbaar te zijn.</p>",
@@ -3204,7 +3220,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 210,
+"volg": 211,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:13:48Z",
 "html": "<p>Bij het toevoegen van verzekeringen in Fastlane worden instellingen voor 'Meerekenen in maandlasten' soms niet behouden na herberekening of dossierwijziging.</p><h2>Mogelijke oorzaken</h2><ul><li><p>Instellingen worden bij elke berekening opnieuw ingeladen.</p></li><li><p>Wijzigingen in inkomen of leningdeel zorgen voor herberekening met standaardwaarden.</p></li><li><p>Verzekering is niet gekoppeld aan een leningdeel of aanvrager.</p></li><li><p>Bekend softwareprobleem: instellingen verdwijnen bij tussentijds opslaan of sluiten.</p></li></ul><h2>Oplossing</h2><ol><li><p>Zet de gewenste vinkjes voor verzekeringen.</p></li><li><p>Sla het dossier op zonder direct een herberekening te doen.</p></li><li><p>Sluit het dossier en open het opnieuw om te controleren of instellingen behouden zijn.</p></li><li><p>Voer daarna pas een berekening uit.</p></li></ol><h3>Extra stappen indien probleem blijft</h3><ul><li><p>Controleer of verzekeringen gekoppeld zijn aan een leningdeel of aanvrager.</p></li><li><p>Voeg een notitie toe in het dossier met uw voorkeuren.</p></li></ul><h2>Status en ontwikkeling</h2><p>Het probleem is bekend bij Blinqx/Fastlane. Er wordt gewerkt aan een update om deze instellingen blijvend op te slaan.</p><h2>Belangrijk</h2><p><b>Belangrijk:</b> Controleer na het opslaan altijd kort of de maandlasten overeenkomen met de ingestelde verzekeringen voordat je de berekening definitief afrondt.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Dit probleem kan optreden als de verzekering niet gekoppeld is aan een leningdeel; maak de koppeling voor permanente opslag.</p>",
@@ -3220,7 +3236,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 211,
+"volg": 212,
 "omschrijving": "",
 "bijgewerkt": "2026-12-10T09:55:39Z",
 "html": "<p>Overzicht van de maximale looptijden en ingangsdatums voor woonlastenbeschermers bij TAF en Credit Life.</p><h2>Maximale looptijd bij TAF</h2><ul><li><p>De looptijd mag maximaal duren tot de laatste dag van de maand vóór de maand waarin de verzekerde 67 jaar wordt.</p></li><li><p>Bij Eigen risico AO kies je een wachttijd van 6, 12 of 24 maanden. De premieduur wordt automatisch evenveel maanden korter als de gekozen wachttijd. De premie komt terug in de berekening, op het scherm en in de rapportage.</p></li><li><p>Bij andere aanbieders blijven de keuzes 12 en 24 maanden.</p></li><li><p>Wissel je van TAF naar een andere aanbieder terwijl 6 maanden is gekozen, dan krijg je een melding.</p></li></ul><h2>Ingangsdatum bij TAF</h2><ol><li><p>De ingangsdatum moet altijd liggen op de eerste dag van de maand ná de rekendatum.</p></li><li><p>Deze wordt automatisch voorgevuld in Fastlane.</p></li><li><p>Bij overschrijding van de maximale looptijd verschijnt een specifieke foutmelding: \"Ingevoerde einddatum is niet mogelijk. Verander de einddatum tot uiterlijk de laatste dag van de maand vóór de maand waarin de verzekerde 67 wordt.\"</p></li></ol><h2>Maximale looptijd bij Credit Life</h2><ul><li><p>De looptijd mag maximaal duren tot de datum waarop de verzekerde 70 jaar wordt.</p></li></ul><h2>Belangrijk</h2><ul><li><p>Het correct instellen van looptijd en ingangsdatum voorkomt afwijzingen in de aanvraag.</p></li><li><p>Let op dat de leeftijdsgrens verschilt: TAF (67 jaar) en Credit Life (70 jaar).</p></li></ul>",
@@ -3236,7 +3252,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 212,
+"volg": 213,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:50:49Z",
 "html": "<p>Dit artikel legt uit hoe de AOW-uitkering wordt berekend bij een OHA-berekening in Fastlane en welke invloed dit heeft.</p><h2>Standaard werkwijze bij OHA-berekening</h2><ol><li><p>Start de OHA-berekening altijd met twee personen.</p></li><li><p>De software gaat uit van een gehuwde situatie.</p></li><li><p>AOW wordt automatisch berekend op basis van het gehuwdenbedrag.</p></li></ol><h2>Gevolgen voor AOW-uitkering</h2><ul><li><p>Na ontslag van hoofdelijke aansprakelijkheid (bijvoorbeeld overlijden) geldt een alleenstaande AOW-uitkering.</p></li><li><p>De hogere alleenstaande AOW (ca. €20.000 per jaar in 2025) wordt in eerste instantie niet meegenomen.</p></li></ul><p><b>Belangrijk:</b> Dit kan een vertekend beeld geven van het toekomstige inkomen. De standaardberekening houdt geen rekening met de hogere alleenstaande AOW na OHA.</p><h2>Impact op financiële toetsing</h2><ul><li><p>Het inkomen lijkt lager dan het daadwerkelijk zal zijn.</p></li><li><p>De uitkomst van de OHA-berekening kan onterecht negatief beïnvloed worden.</p></li></ul><h2>Oplossing en planning</h2><ol><li><p>De huidige werkwijze is tijdelijk.</p></li><li><p>Je moet het gewijzigde AOW-bedrag handmatig aanpassen in Fastlane.</p></li><li><p>Een software-update staat gepland; gebruikers worden hierover geïnformeerd zodra de opleverdatum bekend is.</p></li></ol><p><b>Opmerking:</b> Houd rekening met de gewijzigde AOW bij OHA en pas het bedrag handmatig aan tot de update beschikbaar is.</p>",
@@ -3252,7 +3268,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 213,
+"volg": 214,
 "omschrijving": "",
 "bijgewerkt": "2026-09-14T09:45:11Z",
 "html": "<p>Met deze functie kun je een Engelse samenvatting toevoegen aan het adviesrapport, handig voor internationale klanten of expats.</p><h2>Stappen om de Engelse samenvatting toe te voegen</h2><ol><li><p>Open het dossier waarvoor je een adviesrapport wilt genereren.</p></li><li><p>Klik rechtsboven op het <b>Berekening downloaden </b>icoon (pijl-omlaag).</p></li><li><p>Kies bij <b>Rapport type</b> voor <b>Oriëntatierapport</b>.</p></li><li><p>Kies bij <b>Soort rapport</b> voor <b>Samenvatting (Engels)</b>.</p></li><li><p>Klik op <b>Genereer rapport</b> om het rapport te genereren met de Engelse samenvatting.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> De instelling geldt per dossier. Je moet dit handmatig instellen voor elk rapport dat je in het Engels wilt tonen.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Met deze instelling kun je internationale klanten beter informeren over hun hypotheekadvies.</p></li></ul>",
@@ -3268,7 +3284,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 214,
+"volg": 215,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:00:05Z",
 "html": "<p>Samenvatting van de automatische en handmatige toevoeging van een woonlastenbeschermer inclusief maximale verzekerde bedragen.</p><h2>Automatisch voorstel in Fastlane</h2><ul><li><p>Fastlane genereert automatisch een voorstel als de inkomensachteruitgang bij arbeidsongeschiktheid of werkloosheid binnen het maximum van € 2.500 per maand valt.</p></li><li><p><b>Opmerking:</b> Bij een terugval boven dit maximum wordt geen automatisch voorstel gedaan.</p></li></ul><h2>Maximaal verzekerbare bedragen</h2><ul><li><p>Het maximaal te verzekeren maandbedrag is € 2.500.</p></li><li><p>Voor werkloosheid mag het verzekerd bedrag maximaal 125% zijn van het bedrag bij arbeidsongeschiktheid.</p></li></ul><h3>Voorbeeld</h3><ul><li><p>Is het verzekerd bedrag bij arbeidsongeschiktheid € 2.000, dan mag bij werkloosheid maximaal € 2.500 worden verzekerd (125%).</p></li></ul><h2>Handmatig toevoegen van een woonlastenbeschermer</h2><ol><li><p>Controleer of het gewenste verzekerd bedrag maximaal € 2.500 per maand is.</p></li><li><p>Bij werkloosheid mag het verzekerd bedrag maximaal 125% zijn van het bedrag bij arbeidsongeschiktheid.</p></li><li><p>Voeg de woonlastenbeschermer toe aan het advies.</p></li></ol><p><b>Belangrijk:</b> Aanvragen buiten deze grenzen kunnen door de aanbieder worden afgewezen.</p><h2>Veelgestelde vragen</h2><h3>Wanneer wordt een woonlastenbeschermer automatisch voorgesteld?</h3><p>Fastlane doet automatisch een voorstel als de verwachte inkomensachteruitgang bij arbeidsongeschiktheid of werkloosheid maximaal € 2.500 per maand bedraagt.</p><h3>Kan ik een woonlastenbeschermer handmatig toevoegen?</h3><p>Een woonlastenbeschermer kan handmatig worden toegevoegd, zolang deze binnen de verzekerbare grenzen blijft.</p>",
@@ -3284,7 +3300,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 215,
+"volg": 216,
 "omschrijving": "De Maandlastenbeschermer Zelfstandigen van TAF wordt alleen aangeboden voor een verzekerde met inkomen uit zelfstandig ondernemerschap.",
 "bijgewerkt": "2026-11-17T11:35:22Z",
 "html": "<h2>Voor wie is de Maandlastenbeschermer Zelfstandigen?</h2><p>De Maandlastenbeschermer Zelfstandigen van TAF is opgenomen in eBlinqx Hypotheekadvies. Het product wordt alleen aangeboden voor een verzekerde met <b>inkomen uit zelfstandig ondernemerschap</b>.</p><p>Heeft de klant inkomen uit <b>loondienst</b>, dan wordt dit product niet getoond.</p><h2>Wat kun je controleren?</h2><p>Controleer welk inkomen bij deze relatie in de <b>inventarisatie</b> is vastgelegd:</p><ol><li><p>Open de inventarisatie van het dossier.</p></li><li><p>Ga naar het inkomen van de relatie die je wilt verzekeren.</p></li><li><p>Controleer of het inkomen is vastgelegd als inkomen uit zelfstandig ondernemerschap.</p></li></ol><h2>Wordt het product nog steeds niet getoond?</h2><p>Staat het inkomen in de inventarisatie als zelfstandig ondernemer en wordt het product toch niet getoond of krijg je een melding? Neem dan contact met ons op en stuur het <b>dossiernummer</b> mee. Dan kijken we met je mee.</p>",
@@ -3300,7 +3316,7 @@
 "Voorstel",
 "Acceptatie"
 ],
-"volg": 216,
+"volg": 217,
 "omschrijving": "",
 "bijgewerkt": "2026-12-10T09:56:17Z",
 "html": "<p>In Verzekeringen samenstellen toont Ontbrekende dekkingen alle dekkingen, gegroepeerd per life event. Dit geldt voor de klassieke weergave, in Oriënteren en in Adviseren.</p><h2>Dekkingen kiezen en toevoegen aan het advies</h2><ul><li><p>Er zijn drie acties: Selecteer alles, Wis selectie en Toevoegen aan advies. Bij Toevoegen aan advies staat het aantal gekozen dekkingen.</p></li><li><p>Een dekking die je toevoegt aan het advies krijgt onder Geadviseerde verzekeringen de aanduiding Voorgesteld.</p></li><li><p>Met Terugzetten haal je de dekking weer weg.</p></li></ul><h2>Regels bij het kiezen</h2><ul><li><p>Een WW-dekking kies je pas nadat de AO-dekking voor woonlasten van dezelfde persoon is gekozen. WW is alleen samen met AO af te sluiten.</p></li><li><p>De ANW-hiaatverzekering staat per persoon bij Ontbrekende dekkingen, in de groep Overlijden.</p></li></ul><h2>Overlijdensrisicoverzekering (ORV)</h2><ul><li><p>De keuzelijst Doel verzekering heeft een derde optie: Maandelijkse uitkering. Deze vervangt het vinkje Nabestaandenverzekering. De werking blijft gelijk.</p></li></ul><h2>Productvergelijker</h2><p>Heeft een verzekering geen premieuitkomst, dan springt de vergelijker niet meer naar een andere verzekering. Je krijgt een melding dat er voor deze verzekering geen vergelijking is.</p>",
@@ -3315,7 +3331,7 @@
 "Modules en functionaliteiten",
 "Motivering en advies"
 ],
-"volg": 217,
+"volg": 218,
 "omschrijving": "Het klantprofiel legt de situatie, kennis en wensen van je klant vast. AdviesCoach vult een deel van de antwoorden vooraf in vanuit de inventarisatie en de berekening.",
 "bijgewerkt": "2026-11-05T15:36:10Z",
 "html": "<p>Het klantprofiel legt de situatie, de kennis en de wensen van je klant vast. AdviesCoach vult een deel van de antwoorden vooraf in vanuit de inventarisatie en de berekening, zodat je samen met je klant vooral nog controleert en aanvult.<br></p><h2>Waar je het vindt</h2><p>Je opent het klantprofiel in het dossier bij Inventariseren. Het profiel bestaat uit twaalf stappen. Links staat de navigatie tussen de stappen, bovenin zie je het percentage dat is ingevuld.<br></p><h2>Zo werkt het</h2><ol><li><p>Open het klantprofiel en kies hoe je begint: blanco of vooringevuld. Kies je vooringevuld, dan staan de antwoorden die uit de inventarisatie en de berekening te halen zijn er al in.</p></li><li><p>Loop de stappen langs en vul aan. Gezamenlijke vragen stel je één keer, persoonlijke vragen staan per aanvrager.</p></li><li><p>Vragen die niet van toepassing zijn, vervallen automatisch. Een aanvrager die de AOW-leeftijd heeft bereikt, krijgt bijvoorbeeld geen pensioenvragen meer.</p></li><li><p>Klik op Afronden als het profiel compleet is. Het percentage laat zien wat er nog open staat.</p></li><li><p>Download het profiel als pdf of Word-document om het met je klant door te nemen, of neem het op in het rapport.</p></li></ol><h2>Goed om te weten</h2><ul><li><p><b>Vooringevuld is een startpunt.</b> De antwoorden komen uit het dossier, maar jij bepaalt of ze kloppen. Loop ze dus altijd na met je klant.</p></li><li><p><b>De pdf volgt het dossier.</b> In de download staan alleen de rubrieken die voor dit dossier zichtbaar zijn.</p></li><li><p><b>Je bepaalt de plek in het rapport.</b> Bij Rapportage samenstellen staat het hoofdstuk Klantprofiel in de sectie Inventarisatierapport. Versleep het naar de plek die je wilt. Het gegenereerde rapport volgt die volgorde.</p></li><li><p><b>Het profiel voedt de ComplianceScan.</b> Die vergelijkt de antwoorden uit het profiel met je berekening en je advies.</p></li></ul>",
@@ -3330,7 +3346,7 @@
 "Modules en functionaliteiten",
 "Motivering en advies"
 ],
-"volg": 218,
+"volg": 219,
 "omschrijving": "De AI Adviessamenvatting zet je uitgewerkte advies om in een samenvatting in begrijpelijke taal van twee tot drie pagina's, met een vaste opbouw van dertien onderdelen.",
 "bijgewerkt": "2026-11-05T15:43:30Z",
 "html": "<p>De AI Adviessamenvatting zet je uitgewerkte advies om in een samenvatting in begrijpelijke taal van twee tot drie pagina's, met een vaste opbouw van dertien onderdelen: van de aanleiding en de financieringsopzet tot de lasten, de risicoscenario's, de fiscale aspecten en de nazorg. Daarna pas je de tekst aan zoals je hem wilt hebben.</p><h2>Waar je het vindt</h2><p>Ga in het dossier naar Adviesmotivatie, scroll helemaal naar beneden en open Adviessamenvatting. Daar staat de knop Genereer (bèta).</p><h2>Zo werkt het</h2><ol><li><p>Werk eerst je advies uit: financieringsopzet, leningdelen, risicoscenario's en motivering. De samenvatting wordt opgebouwd uit wat er op dat moment in het dossier staat.</p></li><li><p>Wil je iets meegeven aan de tekst, bijvoorbeeld de taal of een accent dat je erin wilt hebben, gebruik dan de extra instructies bij het genereren.</p></li><li><p>Klik op Genereer (bèta) en wacht tot de tekst klaar is.</p></li><li><p>Lees de samenvatting na. Klopt een passage niet of wil je een andere toon, selecteer dan dat stuk tekst en kies Pas aan. Alleen dat deel wordt opnieuw geschreven.</p></li><li><p>Geef feedback met de duimpjes. Bij een duim omlaag kun je toelichten wat er misging. Die feedback komt bij het team terecht en bepaalt mede wat we verbeteren.</p></li><li><p>Neem de samenvatting op in het adviesrapport via Rapportage samenstellen.</p></li></ol><h2>Goed om te weten</h2><ul><li><p><b>De bedragen komen uit de rekenkern.</b> Getallen worden niet door de AI bedacht maar uit de berekening gehaald. De toelichting eromheen is wel gegenereerde tekst.</p></li><li><p><b>Controleer altijd de tekst.</b> Jij blijft verantwoordelijk voor het advies en voor wat je klant leest. Lees de samenvatting dus na voordat je het rapport verstuurt.</p></li><li><p><b>Opnieuw genereren mag.</b> Je kunt zo vaak genereren als je wilt. Handig als je het advies nog hebt gewijzigd.</p></li><li><p><b>Zie je alleen \"Mislukt, probeer opnieuw\"?</b> Controleer dan de toelichting bij Toetsmomenten in de adviesmotivering. Verwijst die naar een toetsmoment dat na een wijziging van de rekendatum niet meer in de berekening staat, herstel dan de standaardtekst of haal de datum uit de toelichting. Daarna lukt het genereren weer.</p></li></ul>",
@@ -3345,7 +3361,7 @@
 "Modules en functionaliteiten",
 "HDN aanvraag"
 ],
-"volg": 219,
+"volg": 220,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:07:58Z",
 "html": "<p>Uitleg over het oplossen van HDN Poortwachter foutcodes die verwijzen naar TP nummers in Blinqx Verzekering &amp; Hypotheek.</p><h2>Waar komen HDN Poortwachter foutcodes meestal vandaan?</h2><ul><li><p>In 90% van de gevallen verwijst de foutcode naar het TP nummer.</p></li></ul><h2>TP nummers controleren</h2><ol><li><p>Ga naar Instellingen.</p></li><li><p>Kies Koppelingen.</p></li><li><p>Selecteer HDN TP Nummers om de TP nummers te bekijken.</p></li></ol><h2>Mogelijke oorzaken</h2><ul><li><p>TP velden zijn niet zichtbaar: er is een koppeling met Elements.</p></li><li><p>Bij koppeling via Elements zijn TP nummers niet beschikbaar.</p></li><li><p>Terugkoppelingen komen in dit geval niet in Fastlane terecht.</p></li></ul><p><b>Opmerking:</b> Controleer altijd eerst de TP nummers bij een HDN Poortwachter foutcode.</p>",
@@ -3360,7 +3376,7 @@
 "Modules en functionaliteiten",
 "HDN aanvraag"
 ],
-"volg": 220,
+"volg": 221,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:55:30Z",
 "html": "<p>Deze uitleg beschrijft het aanmaken van een nieuw dossier bij doorstroming van bestaande klanten in Fastlane.</p><h2>Waarom een nieuw dossier aanmaken bij doorstroming?</h2><ul><li><p>Voorkomt verwarring tussen adviestrajecten</p></li><li><p>Oorspronkelijk dossier van starterswoning blijft intact</p></li><li><p>Doorstroomsituatie wordt volledig en correct verwerkt</p></li><li><p>Voldoet aan dossiervormingseisen (bijv. AFM-controle)</p></li><li><p>Geeft duidelijke scheiding tussen starter en doorstromer</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Overschrijf niet het oorspronkelijke dossier; daarbij kun je cruciale informatie verliezen.</p><h2>Stappen om een nieuw dossier aan te maken</h2><ol><li><p>Log in op Fastlane en ga naar het dashboard</p></li><li><p>Kies voor \"Nieuw dossier aanmaken\"</p></li><li><p>Vul klantgegevens opnieuw in of neem deze handmatig over uit het eerdere dossier</p></li><li><p>Voer berekeningen en scenario’s uit voor de nieuwe situatie</p></li></ol><h3>Opmerking</h3><p><b>Opmerking:</b> Het is nog niet mogelijk om een dossier te dupliceren; overdracht van gegevens gebeurt handmatig.</p><h2>Beheer en archivering</h2><ul><li><p>Door dossiers gescheiden te houden, wordt het beheer eenvoudiger</p></li><li><p>Historie van adviestrajecten per klant blijft traceerbaar</p></li><li><p>Belangrijk bij terugkerende klanten en controle op dossieropbouw</p></li></ul>",
@@ -3375,7 +3391,7 @@
 "Modules en functionaliteiten",
 "HDN aanvraag"
 ],
-"volg": 221,
+"volg": 222,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:58:02Z",
 "html": "<p>Tussentijds opslaan van aanvragen in eBlinqx Hypotheekadvies is op dit moment niet mogelijk.</p><h2>Huidige werkwijze</h2><ul><li><p>Een aanvraag kan alleen worden opgeslagen als deze volledig is ingevuld.</p></li><li><p>Onvolledige aanvragen kunnen niet tussentijds worden bewaard.</p></li></ul><h2>Toekomstige functionaliteit</h2><ul><li><p>Er wordt gewerkt aan de mogelijkheid om aanvragen tussentijds op te slaan.</p></li><li><p>Met deze nieuwe functie kun je het invullen onderbreken en later hervatten.</p></li></ul><h2>Beschikbaarheid en communicatie</h2><ul><li><p>Je krijgt een update via reguliere communicatiekanalen zodra de functie beschikbaar is.</p></li></ul><p><b>Opmerking:</b> Gegevens kunnen verloren gaan als je het invullen van een aanvraag onderbreekt voordat deze volledig is opgeslagen.</p>",
@@ -3390,7 +3406,7 @@
 "Modules en functionaliteiten",
 "HDN aanvraag"
 ],
-"volg": 222,
+"volg": 223,
 "omschrijving": "",
 "bijgewerkt": "2026-12-10T09:56:21Z",
 "html": "<p>Bij een alleenstaande klant staat bij Inventariseren &gt; Woningen het veld Aandeel in de woning. Het staat standaard op 100%.</p><h2>Zo vul je het aandeel in</h2><ol><li><p>Ga naar Inventariseren &gt; Woningen.</p></li><li><p>Heeft de klant de woning nog samen met een ex-partner, vul dan bij Aandeel in de woning het aandeel van de klant in, bijvoorbeeld 50%.</p></li><li><p>Voer woningwaarde en hypotheek altijd in voor het geheel.</p></li></ol><h2>Wat rekent de applicatie met?</h2><p>De applicatie rekent met het aandeel van de klant in de verkoopopbrengst, de overbrugging en de eigenwoningreserve. Half invoeren van waarde en hypotheek is niet meer nodig.</p>",
@@ -3405,7 +3421,7 @@
 "Modules en functionaliteiten",
 "HDN aanvraag"
 ],
-"volg": 223,
+"volg": 224,
 "omschrijving": "De eigenwoningreserve is een berekend veld. Het bedrag verandert alleen als de woningwaarde, de verkoopkosten of het hypotheekbedrag wijzigen.",
 "bijgewerkt": "2026-11-17T10:51:09Z",
 "html": "<h2>Waarom kan ik de eigenwoningreserve niet aanpassen?</h2><p>De eigenwoningreserve in het tabblad <b>Woning</b> is een berekend veld. Je kunt het bedrag niet zelf invullen, aanpassen of verwijderen. Het verandert alleen als de gegevens veranderen waarop de berekening is gebaseerd.</p><h2>Hoe krijg ik de eigenwoningreserve op € 0,00?</h2><p>De eigenwoningreserve wordt € 0,00 als de onderliggende gegevens zo veranderen dat er geen reserve meer overblijft. Dat gebeurt bij een of meer van deze wijzigingen:</p><ol><li><p><b>De woningwaarde gaat omlaag.</b></p></li><li><p><b>De verkoopkosten gaan omhoog.</b></p></li><li><p><b>Het hypotheekbedrag gaat omhoog.</b></p></li></ol><p>Controleer daarom eerst of deze gegevens kloppen met de situatie van je klant. Pas ze zo nodig aan. De eigenwoningreserve wordt daarna automatisch opnieuw berekend.</p><h2>Klopt het bedrag nog steeds niet?</h2><p>Kloppen de gegevens, maar past de berekende eigenwoningreserve niet bij de situatie van je klant? Neem dan contact met ons op en stuur het <b>dossiernummer</b> mee. Dan kijken we met je mee.</p>",
@@ -3421,7 +3437,7 @@
 "HDN aanvraag",
 "Hypotheek"
 ],
-"volg": 224,
+"volg": 225,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:59:21Z",
 "html": "<p>Uitleg over het opslaan of printen van acceptatienormen uit eBlinqx Hypotheekadvies voor advies- of klantdossiers.</p><h2>Beschikbare opties</h2><ul><li><p>Directe export of print van acceptatienormen is momenteel niet mogelijk.</p></li><li><p>Normen zijn wel deels via de exportfunctie van de berekening beschikbaar.</p></li><li><p>Een schermafdruk van de normenpagina is een tijdelijke workaround.</p></li></ul><h2>Acceptatienormen opnemen in een PDF via berekening</h2><ol><li><p>Ga naar 'Berekening downloaden' in eBlinqx Hypotheekadvies.</p></li><li><p>Vink de onderdelen aan: Toetsmomenten, Verantwoord blijven wonen, Toetslasten en andere relevante secties.</p></li><li><p>Download de PDF.</p></li><li><p>Controleer of alle benodigde normen zichtbaar zijn in het PDF-bestand.</p></li></ol><h2>Schermafdruk maken als tijdelijke oplossing</h2><ol><li><p>Open de acceptatienormenpagina in eBlinqx Hypotheekadvies.</p></li><li><p>Maak een schermafdruk van de pagina.</p></li><li><p>Voeg de afbeelding toe aan het klant- of adviesdossier.</p></li></ol><h2>Belangrijke aandachtspunten</h2><ul><li><p><b>Belangrijk:</b> Export van de volledige acceptatienormen als aparte PDF is nog niet beschikbaar, maar staat op de roadmap.</p></li><li><p><b>Opmerking:</b> Acceptatienormen zijn afhankelijk van berekende gegevens, zoals toetsinkomen, toetsrente en maandlasten.</p></li></ul><h2>Tips voor een compleet dossier</h2><ul><li><p>Selecteer altijd alle relevante secties bij het downloaden van de berekening.</p></li><li><p>Voeg de acceptatieanalyse toe aan uw adviesrapport.</p></li><li><p>Werk met schermafdrukken als aanvulling voor interne dossiervorming.</p></li></ul>",
@@ -3437,7 +3453,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 225,
+"volg": 226,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:05:20Z",
 "html": "<p>Deze foutmelding ontstaat wanneer er meer dan 9 inkomstenregels per aanvrager in een HDN-aanvraag staan.</p><h2>Oorzaak van de foutmelding</h2><ul><li><p>HDN accepteert maximaal 9 inkomstenbronnen per aanvrager.</p></li><li><p>De melding ontstaat vaak bij dossiers met meerdere pensioenuitkeringen of andere losse inkomstenregels.</p></li><li><p>Fastlane kan het maximum niet wijzigen door de HDN-standaard.</p></li></ul><h2>Stappen om de fout op te lossen</h2><ol><li><p>Zoek alle inkomstenregels per aanvrager op.</p></li><li><p>Voeg gelijksoortige inkomsten samen tot één gecombineerde regel.</p><ul><li><p>Voorbeeld: ABP €800 + PFZW €600 wordt samen \"Pensioenuitkeringen €1.400\".</p></li></ul></li><li><p>Beperk het totaal aantal inkomstenregels per aanvrager tot maximaal 9.</p></li><li><p>Leg de samenvoeging vast in het interne adviesdossier voor transparantie.</p></li><li><p>Dien de HDN-aanvraag opnieuw in.</p></li></ol><h2>Belangrijk</h2><p><b>Belangrijk:</b> De foutmelding verdwijnt alleen wanneer het aantal inkomstenregels technisch binnen de HDN-norm valt.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Een structurele oplossing kan alleen door HDN worden aangepast. Intern is een verbeterverzoek ingediend, maar er is momenteel geen aanpassing beschikbaar.</p>",
@@ -3453,7 +3469,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 226,
+"volg": 227,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:46:11Z",
 "html": "<p>Informatie over het oplossen van een foutmelding bij gecombineerde box 1/box 3 leningdelen in HDN hypotheekaanvragen.</p><h2>Achtergrond van de melding</h2><ul><li><p>HDN-standaard vereist sinds mei 2025 dat ieder leningdeel volledig binnen één fiscale box valt (box 1 of box 3).</p></li><li><p>Het combineren van box 1 en box 3 binnen één leningdeel is niet toegestaan.</p></li></ul><h2>Stappen om het probleem op te lossen</h2><ol><li><p>Controleer of het betreffende leningdeel componenten van zowel box 1 als box 3 bevat.</p></li><li><p>Splits het gecombineerde leningdeel op in twee afzonderlijke leningdelen.</p></li><li><p>Wijs elk nieuw leningdeel toe aan óf box 1 óf box 3.</p></li><li><p>Verstuur de aanvraag opnieuw.</p></li></ol><h2>Meldingen en notificaties</h2><ul><li><p>Bij niet voldoen aan de standaard verschijnt automatisch: \"Alleen volledig box 1 of volledig box 3 lening is mogelijk.\"</p></li><li><p>Na correctie van de leningstructuur verdwijnt deze melding.</p></li></ul><p><b>Belangrijk:</b> De HDN-standaard vereist dat iedere aanvraag vanaf mei 2025 alleen leningdelen van één box bevat.</p><p><b>Opmerking:</b> De werkgroep van de Belastingdienst heeft dit advies uitgebracht voor duidelijkheid omtrent fiscale aftrekbaarheid.</p>",
@@ -3469,7 +3485,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 227,
+"volg": 228,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:47:37Z",
 "html": "<p>Overzicht van toegestane serviceproviders voor het indienen van Hypotrust-aanvragen sinds mei 2025.</p><h2>Toegestane serviceproviders</h2><ul><li><p>Romeo Financiële Diensten</p></li><li><p>Blue Line Hypotheekdesk</p></li><li><p>Basic Service Providing</p></li><li><p>Huiswerk</p></li><li><p>DAK</p></li></ul><h2>Belangrijke informatie</h2><p><b>Belangrijk:</b> Hypotrust heeft zelf gekozen om aanvragen alleen via bovenstaande partijen toe te staan. Fastlane heeft geen invloed op deze keuze.</p><p><b>Opmerking:</b> Zie je geen andere serviceproviders meer in Fastlane, dan klopt dit en is dit door Hypotrust bepaald.</p>",
@@ -3485,7 +3501,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 228,
+"volg": 229,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:13:09Z",
 "html": "<p>Uitleg over de herkomst van automatisch ingevuld inkomen in eBlinqx Hypotheekadvies via synchronisatie met HDN-aanvragen.</p><h2>Hoe ontstaat automatisch inkomen in eBlinqx Hypotheekadvies?</h2><ul><li><p>eBlinqx Hypotheekadvies kan inkomen tonen dat niet handmatig door de adviseur is ingevoerd.</p></li><li><p>Dit gebeurt meestal doordat een eerdere HDN-aanvraag uit Elements of eBlinqx werd gesynchroniseerd.</p></li><li><p>In die HDN-aanvraag was wél inkomen opgenomen.</p></li><li><p>eBlinqx Hypotheekadvies neemt dit bij synchronisatie automatisch over in het klantdossier.</p></li></ul><h2>Stappen om het inkomen te controleren</h2><ol><li><p>Open het klantdossier in Elements of eBlinqx.</p></li><li><p>Ga naar het onderdeel HDN-berichten of historie van verzonden aanvragen.</p></li><li><p>Zoek de HDN-aanvraag waarin mogelijk een inkomen is ingevuld.</p></li><li><p>Bekijk het inhoudelijke bericht (xml/gegevensoverzicht) en controleer of het inkomen daar vermeld stond.</p></li></ol><h2>Waarom is het inkomen niet zichtbaar in Elements?</h2><ul><li><p>Elements en eBlinqx tonen niet altijd alle eerder ingevulde gegevens, vooral niet uit afgesloten aanvragen.</p></li><li><p>eBlinqx Hypotheekadvies synchroniseert wél alle gegevens, waardoor het inkomen ineens zichtbaar kan zijn.</p></li></ul><p><b>Belangrijk:</b> Het automatisch ingevulde inkomen kan verwarrend lijken, maar is afkomstig uit een eerdere aanvraag. Pas het inkomen zelf aan indien nodig.</p><h2>FAQ</h2><h3>Waarom lijkt het inkomen in eBlinqx Hypotheekadvies niet herleidbaar?</h3><p>Het inkomen lijkt niet herleidbaar omdat Elements/eBlinqx het niet tonen, maar eBlinqx Hypotheekadvies synchroniseert gegevens uit eerdere HDN-aanvragen.</p><h3>Wat moet ik doen als het inkomen niet klopt?</h3><p>Pas het inkomen in eBlinqx Hypotheekadvies handmatig aan indien het niet overeenkomt met de actuele situatie.</p>",
@@ -3501,7 +3517,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 229,
+"volg": 230,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:49:05Z",
 "html": "<p>Dit artikel legt uit hoe je een HDN-hypotheekaanvraag herstelt wanneer de foutmelding over zakelijke inkomensbronnen verschijnt.</p><h2>Oorzaak van de foutmelding</h2><ul><li><p>Meerdere inkomensbronnen voor een ondernemer zijn tegelijk opgevoerd.</p></li><li><p>Specifiek: naast de 'Inkomensverklaring Ondernemer' is er een extra handmatige 'Inkomen uit onderneming' toegevoegd.</p></li><li><p>Het systeem verwacht uitsluitend de officiële Inkomensverklaring Ondernemer (IVO) bij zakelijke aanvragen.</p></li></ul><h2>Stappen om het probleem op te lossen</h2><ol><li><p>Open het HDN-scherm van de betreffende aanvraag.</p></li><li><p>Zoek onder het kopje 'Inkomensverklaring Ondernemer' naar de sectie 'Inkomen uit onderneming'.</p></li><li><p>Klik op het prullenbak-icoontje naast deze sectie.</p></li><li><p>Verwijder alle handmatige inkomensregels die niet via de officiële IVO zijn toegevoegd.</p></li><li><p>Laat de sectie 'Inkomensverklaring Ondernemer' staan.</p></li><li><p>Probeer de aanvraag opnieuw te verzenden.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Verwijder alleen extra, handmatig toegevoegde inkomensbronnen. De officiële Inkomensverklaring Ondernemer moet blijven staan.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Bij zakelijke aanvragen via IVO gelden strikte HDN-structuren. Meerdere inkomensbronnen veroorzaken een technisch conflict.</p></li></ul><h2>FAQ</h2><h3>Waarom mag er maar één zakelijke inkomensbron bij een HDN-aanvraag?</h3><p>Bij HDN-aanvragen voor ondernemers zorgt het invoeren van meerdere zakelijke inkomens voor technische conflicten. Het systeem accepteert alleen de officiële Inkomensverklaring Ondernemer.</p><h3>Kan ik de aanvraag alsnog verzenden na het verwijderen van handmatige inkomens?</h3><p>Je kunt de aanvraag opnieuw verzenden zodra alleen de officiële Inkomensverklaring Ondernemer is ingevuld. Extra handmatige bronnen moeten verwijderd zijn.</p>",
@@ -3517,7 +3533,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 230,
+"volg": 231,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:50:06Z",
 "html": "<p>Uitleg over het controleren van de verzendwijze van een hypotheekaanvraag in Fastlane via het HDN-statusoverzicht.</p><h2>Stappen om de verzendwijze te controleren</h2><ol><li><p>Ga in Fastlane naar het menu HDN Status.</p></li><li><p>Zoek de betreffende hypotheekaanvraag op.</p></li><li><p>Klik op het envelop-icoon aan de linkerkant van de regel.</p></li><li><p>Bekijk onderaan het overzicht het veld <b>Tussenpersoon</b>.</p></li></ol><h2>Interpretatie van het veld Tussenpersoon</h2><ul><li><p>Als het veld leeg is, is de aanvraag direct naar de geldverstrekker verzonden.</p></li><li><p>Als hier de naam van de serviceprovider staat, is de aanvraag via de serviceprovider verstuurd.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Controleer het veld Tussenpersoon zorgvuldig om fouten bij de verzendwijze te voorkomen.</p>",
@@ -3533,7 +3549,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 231,
+"volg": 232,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:54:27Z",
 "html": "<p>Uitleg over het indienen van een Ontslag Hoofdelijke Aansprakelijkheid verzoek via HDN in Blinqx Verzekering &amp; Hypotheek.</p><h2>Stappen voor digitaal indienen via HDN</h2><ol><li><p>Open Fastlane en kies als doelstelling Ontslag Hoofdelijke Aansprakelijkheid.</p></li><li><p>Gebruik de beheernormen voor toetsing en verwerking, deze zijn alleen beschikbaar bij deze doelstelling.</p></li><li><p>Dien het verzoek via HDN bij de geldverstrekker in.</p></li></ol><h2>Indiening van alleen uitkoop via HDN</h2><ol><li><p>Controleer of de geldverstrekker alleen een verhoging per HDN wil ontvangen (bijvoorbeeld bij uitkoop ex-partner).</p></li><li><p>Kies als doelstelling Verhoging in Fastlane.</p></li><li><p>Bepaal of dit om een onderhandse verhoging gaat of een aanvraag op meerdere rangen (2e, 3e, 4e rang).</p></li><li><p>Dien het verzoek tot verhoging via HDN in; wijzig de bestaande situatie via formulier of extranet.</p></li></ol><h2>Rapportage en dossiervorming</h2><ol><li><p>Maak altijd een adviesdossier aan onder de doelstelling OHA, ook als alleen een verhoging via HDN wordt verstuurd.</p></li><li><p>Verwerk alle leningdelen in het dossier.</p></li><li><p>Controleer dat het dossier volledig en compliant is.</p></li></ol><ul><li><p>De juiste beheernormen worden toegepast.</p></li><li><p>Alle leningdelen zijn correct zichtbaar.</p></li><li><p>Het dossier voldoet aan compliance-eisen.</p></li></ul><h2>Opmerking</h2><ul><li><p>Raadpleeg altijd de aanleverspecificaties van de geldverstrekker voor de juiste procedure.</p></li></ul>",
@@ -3549,7 +3565,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 232,
+"volg": 233,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:56:53Z",
 "html": "<p>Digitale hypotheekaanvragen voor WestlandUtrecht Bank zijn niet mogelijk via HDN door het ontbreken van een hypotheekschema.</p><h2>Gevolgen voor de aanvraag</h2><ul><li><p>Geen HDN-verzendmogelijkheid zichtbaar bij WestlandUtrecht in het dossier.</p></li><li><p>Dossier kan wel getoetst, maar niet verzonden worden via Fastlane of andere HDN-software.</p></li><li><p>HDN-verzending blijft geblokkeerd, zelfs bij volledig ingevuld dossier.</p></li></ul><h2>Alternatieve werkwijze</h2><ol><li><p>Raadpleeg de website of acceptatiekaders van WestlandUtrecht Bank.</p></li><li><p>Neem contact op met de accountmanager of via het intermediairportaal.</p></li><li><p>Verzend de stukken handmatig volgens bankinstructies.</p></li></ol><h2>Foutmeldingen en meldingen</h2><ul><li><p>Er verschijnt geen foutcode; de verzendoptie wordt simpelweg niet aangeboden.</p></li><li><p>Dit is geen technische fout maar het gevolg van het ontbreken van een hypotheekschema voor WestlandUtrecht Bank.</p></li></ul><p><b>Belangrijk:</b> De blokkering is beleid van de geldverstrekker, niet van Fastlane of HDN.</p><p><b>Opmerking:</b> Toetsen van het dossier is wel mogelijk in Fastlane, het verzenden niet.</p>",
@@ -3565,7 +3581,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 233,
+"volg": 234,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:57:37Z",
 "html": "<p>Behandeling van foutcode 19391 door het invullen van het veld Geslacht bij een HDN-aanvraag voor een natuurlijk persoon.</p><h2>Oorzaak van de foutmelding</h2><ul><li><p>De foutmelding ontstaat wanneer verplichte identificatievelden niet zijn ingevuld.</p></li><li><p>Vaak ontbreekt het veld Geslacht in de sectie Identificatie.</p></li><li><p>Andere klantgegevens worden niet automatisch overgenomen en Geslacht moet apart worden ingevuld.</p></li></ul><h2>Stappen om de fout op te lossen</h2><ol><li><p>Ga naar het onderdeel Identificatie bij de betreffende aanvrager.</p></li><li><p>Selecteer een waarde in het veld Geslacht.</p></li><li><p>Sla de gegevens op.</p></li><li><p>Verzend de aanvraag opnieuw.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Geslacht is het enige vereiste veld voor verzending; andere ingevoerde gegevens zijn niet voldoende.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Het is tijdelijk niet visueel duidelijk dat het veld Geslacht ontbreekt. Dit zal in de toekomst zichtbaar rood worden gemarkeerd.</p></li></ul>",
@@ -3581,7 +3597,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 234,
+"volg": 235,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:57:59Z",
 "html": "<p>Stap-voor-stap uitleg voor het verhelpen van de foutmelding over het extra afgelost bedrag bij studielening.</p><h2>Oorzaak van de foutmelding</h2><ul><li><p>Bij het opvoeren van een studielening wordt verwacht dat het veld 'Extra afgelost bedrag' is ingevuld.</p></li><li><p>Blijft het veld leeg, dan blokkeert het systeem de aanvraag.</p></li></ul><h2>Oplossing: Vul het bedrag alsnog in</h2><ol><li><p>Open de aanvraag waar je de foutmelding krijgt.</p></li><li><p>Ga naar het onderdeel Studielening.</p></li><li><p>Zoek het veld 'Extra afgelost bedrag'.</p></li><li><p>Vul hier een bedrag in. Gebruik “0” als er niets is afgelost.</p></li><li><p>Sla je wijzigingen op.</p></li><li><p>Verzend de aanvraag opnieuw via HDN.</p></li></ol><h2>Belangrijke informatie</h2><ul><li><p><b>Belangrijk:</b> Ook als er geen extra is afgelost, moet je expliciet het bedrag \"0\" invullen.</p></li><li><p><b>Opmerking:</b> Door deze controle wordt voorkomen dat aanvragen met incomplete studieleninggegevens worden verzonden.</p></li></ul><h2>FAQ</h2><h3>Wat moet ik invullen als er geen extra is afgelost op de studielening?</h3><p>Als er geen extra is afgelost op de studielening vul je \"0\" in bij het veld voor extra afgelost bedrag.</p><h3>Waarom blokkeert het systeem zonder ingevuld extra afgelost bedrag?</h3><p>Het systeem blokkeert de aanvraag om te voorkomen dat incomplete gegevens over de studielening worden verzonden naar de geldverstrekker.</p>",
@@ -3597,7 +3613,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 235,
+"volg": 236,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:58:43Z",
 "html": "<p>Algemene foutmelding na HDN aanvraag wordt meestal veroorzaakt door onvolledige studieleninggegevens.</p><h2>Mogelijke oorzaak</h2><ul><li><p>Studieleninggegevens bij één van de aanvragers zijn niet volledig ingevuld.</p></li></ul><h2>Te controleren studieleningvelden</h2><ul><li><p>Einddatum studielening</p></li><li><p>Extra afgelost bedrag (vul \"0\" in als er niets is afgelost)</p></li><li><p>Af te lossen bedrag</p></li><li><p>Rentepercentage</p></li></ul><h2>Stappen om de foutmelding op te lossen</h2><ol><li><p>Open het dossier van de betreffende hypotheekaanvraag.</p></li><li><p>Controleer bij elke aanvrager of een studielening is opgevoerd.</p></li><li><p>Vul alle hierboven genoemde velden in voor elke studielening.</p></li><li><p>Zorg dat het veld \"extra afgelost bedrag\" niet leeg is, ook als er niets is afgelost.</p></li><li><p>Dien de aanvraag opnieuw in via HDN.</p></li></ol><h2>Belangrijk</h2><p><b>Belangrijk:</b> HDN geeft bij deze fout geen specifieke terugkoppeling; zorg daarom altijd dat alle studieleningvelden zijn ingevuld om vertraging te voorkomen.</p><h2>FAQ</h2><h3>Hoe weet ik welke velden ontbreken?</h3><p>Controleer of alle verplichte studieleningvelden zijn ingevuld volgens de lijst hierboven; een leeg veld kan de aanvraag blokkeren.</p><h3>Kan ik het veld \"extra afgelost bedrag\" leeg laten?</h3><p>Het veld \"extra afgelost bedrag\" mag niet leeg zijn; vul \"0\" in als er niets is afgelost.</p>",
@@ -3613,7 +3629,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 236,
+"volg": 237,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:00:36Z",
 "html": "<p>Vandaag Hypotheken is momenteel niet beschikbaar via eBlinqx Hypotheekadvies voor aanvraag van producten.</p><h2>Reden voor niet-beschikbaarheid</h2><ul><li><p>Vandaag Hypotheken richt zich op klanten van 58 jaar en ouder.</p></li><li><p>De aanbieder verwerkt aanvragen uitsluitend via Adviesbox in deze eerste fase.</p></li></ul><h2>Alternatief voor aanvragen</h2><ol><li><p>Open Adviesbox.</p></li><li><p>Dien de aanvraag voor Vandaag Hypotheken via Adviesbox in.</p></li></ol><p><b>Belangrijk:</b> Je kunt producten van Vandaag Hypotheken alleen aanvragen via Adviesbox, niet via eBlinqx Hypotheekadvies.</p><h2>Opmerking</h2><p>Mogelijk is dit een tijdelijke situatie. Updates over beschikbaarheid volgen via de bekende kanalen.</p>",
@@ -3629,7 +3645,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 237,
+"volg": 238,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:45:28Z",
 "html": "<p>Uitleg over het indienen van een aanvraag voor Ontslag hoofdelijke aansprakelijkheid (OHA) bij ING via Fastlane.</p><h2>Stappen voor correcte verwerking van OHA bij ING</h2><ol><li><p>Stel de doelstelling in op \"Mijn overwaarde opnemen\".</p></li><li><p>Kies bij het bestedingsdoel de optie \"Anders...\".</p></li><li><p>Vul bij toelichting in: \"Uitkoop partner\".</p></li><li><p>Geef optioneel extra uitleg bij omschrijving, zoals \"Ontslag hoofdelijk en uitkoop v.e.\".</p></li><li><p>Voeg in de financieringsopzet een extra regel toe met de omschrijving: \"OHA\".</p></li><li><p>Vul hierbij het benodigde bedrag in voor het ontslag van hoofdelijke aansprakelijkheid (bijvoorbeeld €100.000).</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Deze werkwijze geldt alleen als ING de geldverstrekker is. Andere geldverstrekkers hanteren mogelijk afwijkende voorwaarden.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Fastlane verwerkt de aanvraag als reguliere opname van overwaarde, maar de toevoeging \"OHA\" zorgt voor correcte interne verwerking en berekening.</p></li></ul>",
@@ -3645,7 +3661,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 238,
+"volg": 239,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:05:39Z",
 "html": "<p>Fastlane ondersteunt momenteel slechts één lopende hypotheek per dossier, ook voor onderhandse opnames.</p><h2>Huidige werkwijze voor extra hypotheken</h2><ol><li><p>Voer gecombineerde hypotheken als één eerste hypotheek in Fastlane.</p></li><li><p>Voer de derde of hogere hypotheek op als nieuwe hypotheek.</p></li><li><p>Geef duidelijk aan richting de geldverstrekker dat deze situatie van toepassing is.</p></li></ol><p><b>Belangrijk:</b> Houd bij samenvoegen rekening met de juiste rentepercentages, aflossingsvormen en resterende looptijden.</p><h2>Toekomstige verbetering</h2><ul><li><p>Een structurele oplossing voor het apart opvoeren van meerdere hypotheken staat op de ontwikkelplanning.</p></li><li><p>Je ontvangt een update zodra deze functionaliteit beschikbaar is.</p></li></ul><h2>FAQ</h2><h3>Is het mogelijk om een tweede of derde onderhandse opname apart in te voeren?</h3><p>Fastlane ondersteunt momenteel slechts één lopende hypotheek per dossier, dus niet apart voor onderhandse opnames.</p>",
@@ -3661,7 +3677,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 239,
+"volg": 240,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:59:59Z",
 "html": "<p>Uitleg over het verwijderen van een woning (onderpand) in eBlinqx Hypotheekadvies en wat te doen als verwijderen niet mogelijk is.</p><h2>Voorwaarden voor het verwijderen</h2><ul><li><p>Het onderpand mag niet gekoppeld zijn aan een actief leningdeel.</p></li><li><p>Het prullenbakicoon verschijnt pas als het onderpand losgekoppeld is.</p></li></ul><h2>Stappen om een onderpand te verwijderen</h2><ol><li><p>Ga naar het tabblad Woningen in het hypotheekdossier.</p></li><li><p>Controleer aan welke leningdelen het adres is gekoppeld.</p></li><li><p>Ontkoppel de leningdelen of wijzig de koppeling naar een ander onderpand.</p></li><li><p>Wacht tot het prullenbakicoon zichtbaar wordt.</p></li><li><p>Klik op het prullenbakicoon om het onderpand te verwijderen.</p></li></ol><h2>Voorbeeld: Dubbel ingevoerd adres</h2><ul><li><p>Pas tijdelijk het huisnummer van het tweede onderpand aan.</p></li><li><p>Koppel de lopende hypotheek aan het juiste adres.</p></li><li><p>Verwijder het foutieve, losgekoppelde adres.</p></li></ul><h2>Opmerking</h2><p>Werk systematisch bij dubbele adressen en pas altijd eerst de koppeling van leningdelen aan.</p><h2>Belangrijk</h2><p>Als er nog een actieve koppeling bestaat met een hypotheekdeel, blijft het verwijdericoon verborgen en kun je het onderpand niet verwijderen.</p><h2>FAQ</h2><h3>Waarom kan ik het onderpand niet verwijderen?</h3><p>Je kunt het onderpand niet verwijderen als er nog een actieve koppeling met een leningdeel bestaat.</p><h3>Wat gebeurt er als het onderpand niet meer gekoppeld is?</h3><p>Het verwijdericoon wordt zichtbaar, zodat je het onderpand veilig kunt verwijderen.</p>",
@@ -3677,7 +3693,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 240,
+"volg": 241,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:11:19Z",
 "html": "<p>Instructies voor het correct invullen van de achternaam bij een hypotheekaanvraag om afwijzing te voorkomen.</p><h2>Waarom is de geboortenaam verplicht?</h2><ul><li><p>Geldverstrekkers zoals Nationale Nederlanden en Obvion accepteren alleen de geboortenaam (meisjesnaam of oorspronkelijke achternaam).</p></li><li><p>Indienen met getrouwde naam kan leiden tot automatische afwijzing of vertraging.</p></li></ul><h2>Stappen om de juiste achternaam in te vullen</h2><ol><li><p>Ga naar het veld ‘Achternaam’ in de klantgegevens.</p></li><li><p>Vul de geboortenaam van de klant in (meisjesnaam/originele achternaam).</p></li><li><p>Gebruik niet de getrouwde naam, ook niet als die op officiële documenten staat.</p></li></ol><h2>Belangrijke aandachtspunten</h2><ul><li><p><b>Belangrijk:</b> Versturen met de getrouwde naam kan automatische afwijzing of vertraging veroorzaken.</p></li><li><p><b>Opmerking:</b> De geboortenaam voorkomt administratieve fouten bij de aanvraag.</p></li></ul>",
@@ -3693,7 +3709,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 241,
+"volg": 242,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:12:25Z",
 "html": "<p>Uitleg over het voorkomen en oplossen van HDN foutcode 10000 bij zakelijke hypotheekaanvragen voor ondernemers.</p><h2>Wat betekent foutcode 10000?</h2><ul><li><p>Deze foutcode verschijnt wanneer je dubbele inkomensinformatie meestuurt in een HDN-aanvraag.</p></li><li><p>HDN accepteert slechts één vorm van inkomensopgave bij zakelijke aanvragen: of 'Inkomen uit onderneming' of 'Inkomensverklaring Onderneming'.</p></li><li><p>Een conflict ontstaat wanneer beide velden ingevuld zijn, waardoor de aanvraag wordt geblokkeerd.</p></li></ul><h2>Stappen om de foutcode op te lossen</h2><ol><li><p>Controleer bij inkomensvelden of zowel 'Inkomen uit onderneming' als 'Inkomensverklaring Onderneming' zijn ingevuld.</p></li><li><p>Verwijder één van de twee inkomensvelden.</p></li><li><p>Gebruik meestal de 'Inkomensverklaring Onderneming'; verwijder dan het veld 'Inkomen uit onderneming'.</p></li><li><p>Dien de aanvraag opnieuw in.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> HDN accepteert absoluut geen dubbele inkomensopgave bij zakelijke aanvragen. Dit veroorzaakt foutcode 10000.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Zodra het dubbele inkomen is verwijderd, verloopt de aanvraag zonder foutmelding via HDN.</p></li></ul>",
@@ -3709,7 +3725,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 242,
+"volg": 243,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:56:14Z",
 "html": "<p>Uitleg over het zichtbaar maken van een geldverstrekker voor hypotheekaanvragen in eBlinqx Hypotheekadvies.</p><h2>Stappen om een geldverstrekker te activeren</h2><ol><li><p>Ga in het hoofdmenu naar <b>Instellingen</b>.</p></li><li><p>Kies onder het kopje <b>Algemeen</b> voor <b>Verstrekkers</b>.</p></li><li><p>Zoek de gewenste geldverstrekker in de lijst.</p></li><li><p>Vink de verstrekker aan om deze te activeren.</p></li></ol><h2>Gebruik na activatie</h2><ul><li><p>De geactiveerde geldverstrekker is direct beschikbaar voor berekeningen, productselecties en hypotheekaanvragen.</p></li></ul><h2>Veelvoorkomende situaties</h2><ul><li><p>De verstrekker is onlangs toegevoegd aan eBlinqx Hypotheekadvies, maar nog niet aangezet in jouw omgeving.</p></li><li><p>De verstrekker is per ongeluk gedeactiveerd bij eerdere instellingen.</p></li><li><p>Je werkt met een nieuw kantoorprofiel waarin nog geen geldverstrekkers zijn geactiveerd.</p></li></ul><h2>Opmerking</h2><p>Als de verstrekker nog steeds niet zichtbaar is na activatie, controleer of je de juiste rechten hebt of herstart het dossier.</p>",
@@ -3725,7 +3741,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 243,
+"volg": 244,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:14:12Z",
 "html": "<p>Deze foutcode betekent dat er te veel inkomensregels zijn opgevoerd in het dossier, waardoor de aanvraag bij een geldverstrekker wordt afgewezen.</p><h2>Wanneer treedt deze fout op?</h2><ul><li><p>Er zijn meer dan 10 inkomensregels opgevoerd.</p></li><li><p>Alle soorten inkomen tellen mee: loondienst, AOW, pensioen, andere uitkeringen.</p></li></ul><h2>Stappen om het probleem op te lossen</h2><ol><li><p>Bepaal welke inkomensregels kunnen worden samengevoegd (bijvoorbeeld meerdere pensioenuitkeringen).</p></li><li><p>Tel de betreffende inkomensbedragen op tot één totaalbedrag.</p></li><li><p>Voer het totaalbedrag als één regel in, in plaats van de losse regels.</p></li><li><p>Geef in de toelichting bij de aanvraag aan welke inkomens zijn gecombineerd voor transparantie.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> De fout ontstaat vooral bij het invoeren van meerdere losse pensioeninkomsten.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Benoem duidelijk in de toelichting welke inkomenscomponenten zijn samengevoegd. Dit voorkomt vragen van de geldverstrekker.</p></li></ul>",
@@ -3741,7 +3757,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 244,
+"volg": 245,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:55:50Z",
 "html": "<p>Uitleg over het effect van de rekendatum op hypotheekberekeningen en hoe deze ingesteld wordt in eBlinqx Hypotheekadvies.</p><h2>Standaard werkwijze</h2><ul><li><p>Berekeningen in eBlinqx Hypotheekadvies worden standaard uitgevoerd vanaf de aanvraagdatum.</p></li><li><p>De passeerdatum wordt alleen gebruikt voor het HDN-aanvraagformulier; deze heeft geen invloed op de financiële berekeningen.</p></li></ul><h2>Wat doet de rekendatum?</h2><ul><li><p>Laat eBlinqx Hypotheekadvies rekenen alsof het al de toekomstige passeerdatum is.</p></li><li><p>Maakt de situatie bij het passeren van de hypotheek realistischer voor de klant.</p></li></ul><h3>Wat wordt automatisch herberekend?</h3><ul><li><p>Pro resto hoofdsom</p></li><li><p>Resterende looptijd van het leningdeel</p></li><li><p>Renteaftrekberekening</p></li><li><p>Looptijd van de rentevaste periode</p></li><li><p>Aflosschema afgestemd op de passeerdatum</p></li></ul><h2>Stappen: rekendatum instellen</h2><ol><li><p>Ga in eBlinqx Hypotheekadvies naar het leningdeel of het klantprofiel waarin je wilt rekenen.</p></li><li><p>Zoek het veld 'Rekendatum' bij de financiële instellingen van het leningdeel.</p></li><li><p>Vul de gewenste datum in (bijvoorbeeld de verwachte passeerdatum).</p></li><li><p>Klik op 'Opslaan'.</p></li><li><p>eBlinqx Hypotheekadvies voert nu automatisch een herberekening uit.</p></li></ol><h2>Wanneer gebruik je de rekendatum?</h2><ul><li><p>Voor een nauwkeurige berekening van resterende looptijd, restschuld en renteaftrek.</p></li><li><p>Om een realistisch aflosschema te tonen dat past bij de werkelijke passeerdatum.</p></li></ul><p><b>Opmerking:</b> De rekendatum zorgt ervoor dat de hypotheekberekening beter aansluit bij de situatie van jouw klant.<b>Belangrijk:</b> De passeerdatum heeft geen invloed op financiële berekeningen; stel altijd een rekendatum in voor een correcte berekening.</p>",
@@ -3757,7 +3773,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 245,
+"volg": 246,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:18:40Z",
 "html": "<p>In dit artikel lees je hoe je een hypotheekaanvraag via een Service Provider in Fastlane verstuurt.</p><h2>Instellingen controleren in Fastlane</h2><ol><li><p>Open Fastlane en ga naar <b>Instellingen</b> via het linker menu.</p></li><li><p>Klik op <b>Koppelingen</b> en daarna op <b>HDN Tp-nummers</b>.</p></li><li><p>Controleer per geldverstrekker of de juiste Service Provider is gekoppeld. Bijvoorbeeld: bij Nationale Nederlanden moet Van Kampen Groep als Service Provider geselecteerd zijn.</p></li></ol><p><b>Belangrijk:</b> Staat er geen of een verkeerde Service Provider ingevuld, dan wordt de aanvraag mogelijk afgewezen of niet verwerkt.</p><h2>Verzendgegevens invoeren</h2><ol><li><p>Voer het <b>HDN Aansluitnummer geadresseerde</b> in, zoals geregistreerd bij de Service Provider.</p></li><li><p>Kies de juiste Service Provider uit de lijst bij <b>HDN aanvraag versturen naar</b>.</p></li></ol><ul><li><p>Vraag het HDN-nummer eventueel op bij je Service Provider als je het niet weet.</p></li><li><p>Door beide velden correct in te vullen, verloopt de routing van de aanvraag juist.</p></li></ul><h2>Meldingen en notificaties</h2><ul><li><p>Bij een onjuiste koppeling of ontbrekende gegevens kan de aanvraag vastlopen of worden afgewezen.</p></li><li><p>Fastlane controleert deze instellingen niet automatisch, dus handmatige controle is noodzakelijk.</p></li></ul>",
@@ -3773,7 +3789,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 246,
+"volg": 247,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:03:23Z",
 "html": "<p>Handleiding voor het apart opgeven van advies- en bemiddelingskosten in eBlinqx Hypotheekadvies voor een HDN-aanvraag.</p><h2>Oorzaak van afwijkende weergave bij geldverstrekkers</h2><ul><li><p>Advieskosten en bemiddelingskosten moeten als aparte posten worden aangeleverd volgens HDN-standaarden.</p></li><li><p>Het combineren van deze kosten leidt tot onvolledige of foutieve verwerking bij de geldverstrekker.</p></li></ul><h2>Stappen om kosten correct te registreren</h2><ol><li><p>Ga in eBlinqx Hypotheekadvies naar het onderdeel waar kosten worden opgevoerd.</p></li><li><p>Vul de advieskosten in bij het veld <b>Advieskosten</b>.</p></li><li><p>Vul de bemiddelingskosten in bij het veld <b>Bemiddelingskosten</b>.</p></li><li><p>Controleer of beide velden juist én gescheiden zijn ingevuld.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Het combineren van advies- en bemiddelingskosten in één veld is niet toegestaan volgens HDN.</b></p></li><li><p>Afwijkende invoer kan leiden tot vertraging of vragen vanuit de geldverstrekker.</p></li></ul><h2>Opmerking</h2><ul><li><p>Door conform HDN-richtlijnen te werken voorkom je problemen bij verwerking van de aanvraag.</p></li></ul><h2>Kort samengevat</h2><ul><li><p>Vul advies- en bemiddelingskosten gescheiden in.</p></li><li><p>Gebruik altijd de daarvoor bestemde velden in eBlinqx Hypotheekadvies.</p></li><li><p>Voorkom onnodige vertraging door HDN-richtlijnen te volgen.</p></li></ul>",
@@ -3789,7 +3805,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 247,
+"volg": 248,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:20:27Z",
 "html": "<p>Stapsgewijze uitleg voor het controleren van het HDN-certificaat in NHB voor het verzenden van hypotheekaanvragen.</p><h2>Voorbereiding</h2><ul><li><p>Account met beheerrechten</p></li><li><p>Toegang tot <a href=\"http://www.hypotheekbond.nl\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">www.hypotheekbond.nl</a></p></li></ul><h2>Stappen om het HDN-certificaat te controleren</h2><ol><li><p>Log in op <a href=\"http://www.hypotheekbond.nl\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">www.hypotheekbond.nl</a> met een beheerdersaccount.</p></li><li><p>Navigeer naar het gebruikersprofiel met beheerdersrechten.</p></li><li><p>Klik in het hoofdmenu op Instellingen.</p></li><li><p>Open het instellingenmenu en kies Koppelingen.</p></li><li><p>Selecteer HDN-certificaat.</p></li><li><p>Controleer of het juiste HDN-nummer zichtbaar is en het certificaat correct is gekoppeld.</p></li></ol><h2>Veelvoorkomende problemen en oplossingen</h2><ul><li><p>HDN-nummer ontbreekt of is niet gekoppeld: Controleer of het HDN-certificaat correct is geïnstalleerd. Neem contact op met HDN support als nodig.</p></li><li><p>HDN-aanvragen worden niet verzonden: Controleer de status van de koppeling en eventuele recente wijzigingen in certificaatinstellingen.</p></li></ul><p><b>Belangrijk:</b> Een correcte HDN-koppeling is essentieel. Zonder geldig certificaat kunnen aanvragen niet worden verwerkt.</p><h2>FAQ</h2><h3>Wat als het HDN-nummer niet zichtbaar is?</h3><p>Als het HDN-nummer niet zichtbaar is, controleer je of het HDN-certificaat correct is geïnstalleerd. Neem contact op met HDN support als nodig.</p><h3>Waarom worden mijn HDN-aanvragen niet verzonden?</h3><p>HDN-aanvragen worden niet verzonden als de koppeling niet actief is of als er wijzigingen zijn doorgevoerd in de certificaatinstellingen. Controleer deze punten.</p>",
@@ -3805,7 +3821,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 248,
+"volg": 249,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:24:27Z",
 "html": "<p>Controleer of de HDN-aanvraag en de berekening dezelfde titel hebben om synchronisatieproblemen te voorkomen.</p><h2>Stappen om titel te controleren en openstaande HDN-aanvraag te verwijderen</h2><ol><li><p>Open de gewenste berekening.</p></li><li><p>Start of bekijk de gekoppelde HDN-aanvraag.</p></li><li><p>Vergelijk de titel van de HDN-aanvraag met de titel van de berekening.</p></li><li><p>Zorg dat de titels exact overeenkomen.</p></li></ol><h3>Openstaande HDN-aanvraag verwijderen bij afwijkende titel</h3><ol><li><p>Ga naar het onderdeel HDN status.</p></li><li><p>Controleer of er een openstaande HDN-aanvraag is.</p></li><li><p>Klik op het prullenbak-icoon om de aanvraag te verwijderen.</p></li><li><p>Start opnieuw de HDN-aanvraag vanuit de juiste berekening.</p></li></ol><h2>Veel voorkomende problemen en oplossingen</h2><ul><li><p><b>HDN-aanvraag kan niet opnieuw worden gestart:</b> Controleer of de vorige aanvraag daadwerkelijk is verwijderd in HDN status. Je kunt geen nieuwe aanvraag starten als er nog een openstaat.</p></li><li><p><b>Titel blijft onjuist:</b> Controleer of je de juiste berekening hebt geopend. Pas eventueel eerst de titel van de berekening aan voordat je een nieuwe HDN-aanvraag start.</p></li></ul><h2>Belangrijk</h2><ul><li><p>De titel van de HDN-aanvraag moet exact overeenkomen met die van de berekening.</p></li><li><p>Verwijder alleen openstaande aanvragen.</p></li><li><p>Een correcte titel voorkomt problemen bij verwerking en synchronisatie.</p></li></ul><h2>Best practices</h2><ul><li><p>Controleer titels vóór verzending van een HDN-aanvraag.</p></li><li><p>Gebruik vaste naamconventies voor berekeningen.</p></li><li><p>Start een aanvraag alleen vanuit de meest actuele versie van de berekening.</p></li></ul><h2>FAQ</h2><h3>Wat gebeurt er als de titels niet overeenkomen?</h3><p>Als de titels niet overeenkomen, moet je eerst een openstaande HDN-aanvraag verwijderen voordat je een nieuwe kunt starten.</p><h3>Hoe verwijder ik een openstaande HDN-aanvraag?</h3><p>Je verwijdert een openstaande HDN-aanvraag door naar HDN status te gaan en op het prullenbak-icoon te klikken.</p>",
@@ -3821,7 +3837,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 249,
+"volg": 250,
 "omschrijving": "",
 "bijgewerkt": "2026-07-21T08:54:54Z",
 "html": "<p>Een hypotheekaanvraag kan via de HDN-lijn slechts één keer naar de geldverstrekker worden verzonden.</p><h2>Oorzaak van het probleem</h2><ul><li><p>Je ontvangt een blokkade wanneer je een reeds verzonden aanvraag opnieuw probeert te versturen via HDN.</p></li><li><p>Fastlane voorkomt duplicaat-aanvragen naar bijvoorbeeld Rabobank.</p></li></ul><h2>Stappen om de aanvraag opnieuw te verzenden</h2><ol><li><p>Open het bestaande advies in Hypotheekadvies.</p></li><li><p>Kopieer het advies binnen Hypotheekadvies.</p></li><li><p>Controleer en wijzig de gegevens waar nodig.</p></li><li><p>Verzend de gekopieerde aanvraag opnieuw via HDN.</p></li></ol><p><b>Opmerking:</b> Door het kopiëren van het advies wordt een nieuwe aanvraag aangemaakt die via HDN verzonden kan worden.</p><h2>FAQ</h2><h3>Waarom kan ik een aanvraag niet opnieuw verzenden via HDN?</h3><p>Een aanvraag kan slechts één keer via HDN naar de geldverstrekker verstuurd worden. Fastlane blokkeert dubbele verzendingen.</p><h3>Wat moet ik doen als ik wijzigingen wil doorvoeren en de aanvraag opnieuw wil versturen?</h3><p>Kopieer het advies, pas het aan en verzend de nieuwe aanvraag via HDN.</p>",
@@ -3837,7 +3853,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 250,
+"volg": 251,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:30:14Z",
 "html": "<p>Het artikel legt uit waarom de borgtochtprovisie automatisch als inbreng eigen geld wordt verwerkt bij NHG in eBlinqx Hypotheekadvies.</p><h2>Hoe werkt de automatische berekening?</h2><ol><li><p>Wanneer NHG van toepassing is, berekent het systeem automatisch de borgtochtprovisie.</p></li><li><p>Deze provisie wordt standaard bij de inbreng eigen geld opgeteld, ook als dat bedrag eerder op 0 stond.</p></li><li><p>Bij wijzigingen in de lening wordt het bedrag en de provisie automatisch opnieuw berekend.</p></li></ol><h2>Waarom gebeurt dit?</h2><ul><li><p>Het verwerken van de borgtochtprovisie via eigen middelen is een bewuste ontwerpkeuze.</p></li><li><p>Het systeem doet dit altijd, zodat de berekeningen kloppen volgens de NHG-regels.</p></li></ul><p><b>Opmerking:</b> Het automatisch verschijnen van een bedrag bij inbreng eigen geld is geen fout maar onderdeel van het systeem.</p><h2>Veelgestelde vragen</h2><h3>Waarom verschijnt er een bedrag bij inbreng eigen geld, zelfs als ik dit op 0 heb gezet?</h3><p>Omdat de borgtochtprovisie altijd via eigen middelen wordt verwerkt, vult het systeem dit automatisch aan.</p><h3>Wordt het bedrag opnieuw aangepast als de lening verandert?</h3><p>Ja, bij wijzigingen in de lening wordt de borgtochtprovisie en het eigen geldbedrag opnieuw berekend.</p>",
@@ -3853,7 +3869,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 251,
+"volg": 252,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:57:23Z",
 "html": "<p>Uitleg over het opvoeren van een familiebankhypotheek, inclusief keuze van geldverstrekker en productlijn in eBlinqx Hypotheekadvies.</p><h2>Stappen voor het opvoeren van een familiebankhypotheek</h2><ol><li><p>Open het klantdossier en ga naar het tabblad Hypotheken.</p></li><li><p>Kies 'Hypotheek toevoegen' om een nieuw leningdeel aan te maken.</p></li><li><p>Selecteer bij Geldverstrekker de optie 'Afwijkend'.</p></li><li><p>Kies als Productlijn de optie 'Familiebank'.</p></li><li><p>Vul de details van de familiehypotheek in, zoals bedrag, rente, looptijd, aflosvorm en afspraken.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Een familiehypotheek wordt niet via HDN verzonden en valt buiten het HDN-protocol.</p></li><li><p><b>Belangrijk:</b> Het leningdeel wordt wel volledig meegenomen in alle berekeningen en rapportages.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Voeg bij de vrije tekst eventueel toelichting toe, bijvoorbeeld over de leen-schenkregeling.</p></li><li><p><b>Opmerking:</b> Controleer bij combinatie met een reguliere hypotheek altijd de maandlasten per leningdeel.</p></li><li><p><b>Opmerking:</b> Sla de familiehypotheekovereenkomst op in het dossier voor een compleet klantdossier.</p></li></ul><h2>FAQ</h2><h3>Wordt de familiehypotheek meegenomen in een HDN-aanvraag?</h3><p>De familiehypotheek wordt niet meegenomen in een HDN-aanvraag, omdat familie niet in het HDN-netwerk voorkomt.</p><h3>Waarvoor wordt de familiehypotheek wel gebruikt?</h3><p>De familiehypotheek wordt gebruikt voor maandlastberekeningen, toetsingsnormen, overbruggingsberekeningen en rapportages.</p>",
@@ -3869,7 +3885,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 252,
+"volg": 253,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:16:37Z",
 "html": "<p>Uitleg over het verwerken van een familiehypotheek samen met een reguliere hypotheek bij een geldverstrekker in eBlinqx Hypotheekadvies.</p><h2>Uitdaging</h2><ul><li><p>eBlinqx Hypotheekadvies ondersteunt slechts één geldverstrekker per aanvraag.</p></li><li><p>Een familiehypotheek kan niet als apart leningdeel worden opgevoerd.</p></li><li><p>Onvolledige financiering of onjuiste beoordeling kan ontstaan bij toetsing.</p></li></ul><h2>Oplossingen</h2><h3>Optie 1: Twee afzonderlijke berekeningen maken</h3><ol><li><p>Voer het familiebedrag als leningdeel op bij de samenstelling, alsof het via de geldverstrekker verloopt.</p></li><li><p>Gebruik deze berekening voor toetsing van leencapaciteit en advies.</p></li><li><p>Voor de werkelijke situatie: voer het familiebedrag op als eigen middelen.</p></li><li><p>Licht in de vrije tekst toe dat het om een familiehypotheek gaat.</p></li><li><p>Gebruik deze berekening voor rapportage richting klant en uiteindelijke aanvraag.</p></li></ol><h3>Optie 2: Alleen eigen middelen opvoeren</h3><ul><li><p>Gebruik bij een leen-schenkconstructie waarbij betalingen worden geschonken of als het bedrag fiscaal als eigen middelen wordt gezien.</p></li><li><p>Er is slechts één berekening nodig: voer de familiehypotheek volledig als eigen geld op.</p></li><li><p>Voeg toelichting toe in de vrije tekst.</p></li></ul><h2>Toelichting</h2><ul><li><p>eBlinqx Hypotheekadvies ondersteunt één primaire geldverstrekker per HDN-aanvraag.</p></li><li><p>Een familiehypotheek wordt niet via HDN aangevraagd.</p></li><li><p>De juiste werkwijze is een tweede berekening of aangepaste financieringsopzet.</p></li></ul><h2>Tips en aandachtspunten</h2><ul><li><p>Noem in de vrije tekst duidelijk: \"De inbreng van € … betreft een familiehypotheek.\"</p></li><li><p>Maak een berekening voor toetsing én voor de werkelijke aanvraag.</p></li><li><p>Neem rente, aflossing en looptijd van de familiehypotheek mee bij toetsing indien vereist.</p></li><li><p>Voeg een dossiernotitie toe waarin de familiehypotheek wordt uitgelegd.</p></li></ul><p><b>Belangrijk:</b> De familiehypotheek valt niet onder een HDN-aanvraag en iedere geldverstrekker kent eigen verwerking.</p><h2>FAQ</h2><h3>Hoe voer ik een familiehypotheek op als er sprake is van een schenking?</h3><p>Voer de familiehypotheek volledig als eigen middelen op en voeg toelichting toe in de vrije tekst.</p><h3>Krijgt de geldverstrekker een aparte aanvraag voor de familiehypotheek?</h3><p>De familiehypotheek wordt niet via HDN aangevraagd; er gaat geen aparte aanvraag naar de geldverstrekker.</p>",
@@ -3885,7 +3901,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 253,
+"volg": 254,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:31:45Z",
 "html": "<p>Uitleg over het verplicht invullen van de exacte einddatum per leningdeel bij meeneemhypotheken voor een correcte HDN-aanvraag.</p><h2>Waarom is een einddatum verplicht?</h2><ul><li><p>Geldverstrekkers eisen contractuele einddatum voor elk meegenomen leningdeel.</p></li><li><p>Renteafspraken en voorwaarden zijn afhankelijk van de einddatum.</p></li><li><p>Resterende looptijd in maanden kan afwijken door gewijzigde passeerdatum.</p></li><li><p>Werkelijke einddatum is nodig voor toetsing en verwerking.</p></li></ul><h2>Stappen voor invullen van de einddatum</h2><ol><li><p>Open het leningdeel dat wordt meegenomen.</p></li><li><p>Vul de exacte einddatum in zoals die vermeld staat op het oorspronkelijke hypotheekcontract.</p></li><li><p>Controleer dat de looptijd in maanden overeenkomt met de resterende looptijd vanaf de passeerdatum.</p></li><li><p>Sla de gegevens op.</p></li><li><p>Herbereken indien nodig.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> eBlinqx Hypotheekadvies berekent de einddatum nog niet automatisch op basis van looptijd.</p></li><li><p><b>Belangrijk:</b> Vul de einddatum handmatig per leningdeel in om aan HDN-verplichtingen te voldoen.</p></li></ul><h2>Tips</h2><ul><li><p>Gebruik het officiële leningoverzicht of contract om de einddatum over te nemen.</p></li><li><p>Zorg dat rentevastperiode en totale looptijd afzonderlijk correct staan.</p></li><li><p>Voeg een dossiernotitie toe waarin je vastlegt hoe de einddatum is bepaald.</p></li><li><p>Controleer na invullen altijd de HDN-exportweergave.</p></li></ul><h2>Opmerking</h2><ul><li><p>Automatische afleiding van een einddatum op basis van looptijd staat op de roadmap, maar is nu nog niet beschikbaar.</p></li></ul>",
@@ -3901,7 +3917,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 254,
+"volg": 255,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:35:08Z",
 "html": "<p>Dit artikel beschrijft waarom extra velden verplicht zijn bij oude leningdelen en hoe je HDN-instellingen juist toepast.</p><h2>Oorzaken van extra verplichte velden</h2><ul><li><p>De geldverstrekker bepaalt via HDN welke velden verplicht zijn, zoals box 1/box 3.</p></li><li><p>Instelling 'Meenemen naar HDN' kan bestaande leningdelen als nieuw aanmerken.</p></li></ul><h2>Stappen om verplichte HDN-velden correct in te vullen</h2><ol><li><p>Ga naar het betreffende leningdeel in het dossier.</p></li><li><p>Vul verplichte velden (zoals box 1/box 3) opnieuw in.</p></li><li><p>Sla de gegevens op.</p></li><li><p>Verzend de aanvraag opnieuw via HDN.</p></li></ol><h2>Stappen voor juiste 'Meenemen naar HDN'-instelling</h2><ol><li><p>Ga naar Hypotheek samenstellen.</p></li><li><p>Open elk bestaand leningdeel.</p></li><li><p>Zet het vinkje 'Meenemen naar HDN' uit bij bestaande leningdelen.</p></li><li><p>Zorg dat alleen het nieuwe leningdeel het vinkje aan heeft.</p></li><li><p>Verstuur de aanvraag opnieuw.</p></li></ol><h2>Toelichting</h2><ul><li><p>FastLane vraagt verplichte velden opnieuw uit omdat de geldverstrekker dit technisch vereist via HDN.</p></li><li><p>Bij verbouwing/verhoging hoort alleen het nieuwe financieringsdeel in de HDN-aanvraag.</p></li><li><p>Bestaande leningdelen worden alleen meegenomen bij meeneemregelingen bij aankoop.</p></li></ul><h2>Tips voor correct gebruik</h2><ul><li><p>Gebruik 'Meenemen naar HDN' alleen bij aankoop met meeneemregeling.</p></li><li><p>Check voor verzenden altijd de HDN-exportweergave om te bevestigen welke delen meegestuurd worden.</p></li><li><p>Voeg een toelichting toe als oude leningdelen alleen relevant zijn voor advies.</p></li><li><p>Let op aanbieder-specifieke HDN-verplichtingen: deze kunnen verschillen per geldverstrekker.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Als 'Meenemen naar HDN' verkeerd is ingesteld, worden oude leningdelen ten onrechte als nieuw aangemerkt. Dit kan foutieve HDN-berichten veroorzaken.</p><h2>Opmerking</h2><p><b>Opmerking:</b> FastLane is technisch verplicht alle HDN-verplichte velden te vragen, ook als deze gegevens elders zijn ingevuld.</p>",
@@ -3917,7 +3933,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 255,
+"volg": 256,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:06:06Z",
 "html": "<p>Uitleg over het aanvragen van interne omzettingen van Florius levenhypotheken via eBlinqx Hypotheekadvies en het FAN-portaal.</p><h2>Waarom is interne omzetting niet mogelijk via eBlinqx Hypotheekadvies?</h2><ul><li><p>Florius ondersteunt interne omzettingen uitsluitend via het FAN-portaal.</p></li><li><p>Deze transacties zijn niet beschikbaar via het HDN-protocol binnen eBlinqx Hypotheekadvies.</p></li><li><p>eBlinqx Hypotheekadvies kan scenario's inzichtelijk maken, maar niet de daadwerkelijke aanvraag verzenden.</p></li></ul><h2>Stappen om een interne omzetting aan te vragen</h2><ol><li><p>Gebruik eBlinqx Hypotheekadvies om de scenario's voor de klant door te rekenen:</p><ul><li><p>Ga naar \"Huidige situatie evalueren\".</p></li><li><p>Pas de gewenste wijzigingen toe, zoals: verrekening van opgebouwde waarde, instellen van nieuwe looptijd, aanpassen van leningvorm.</p></li><li><p>Bekijk de lasten voor en na omzetting.</p></li><li><p>Gebruik de resultaten in de klantpresentatie en rapportages.</p></li></ul></li><li><p>Laat de klant akkoord gaan met het scenario.</p></li><li><p>Dien de interne omzetting in via het FAN-portaal van Florius:</p><ul><li><p>Hier worden alle interne omzettingsfunctionaliteiten ondersteund.</p></li></ul></li></ol><h2>Belangrijk</h2><ul><li><p>De aanvraag kan niet via eBlinqx Hypotheekadvies/HDN worden verzonden.</p></li><li><p>Alle productwijzigingen binnen een lopende hypotheek worden om juridische en technische redenen uitsluitend via FAN verwerkt.</p></li></ul><h2>Opmerking</h2><ul><li><p>eBlinqx Hypotheekadvies blijft nuttig voor het inzichtelijk maken van de gevolgen en het ondersteunen van klantadvies.</p></li><li><p>Voeg een toelichting toe in eBlinqx Hypotheekadvies dat het dossier via FAN is ingediend.</p></li></ul><h2>Tips</h2><ul><li><p>Gebruik altijd \"Huidige situatie evalueren\" voor scenario's rond omzettingen.</p></li><li><p>Controleer bij Florius welke omzettingen mogelijk zijn binnen FAN.</p></li><li><p>Bewaar een PDF export van de berekening als onderbouwing voor het klantadvies.</p></li></ul><h2>FAQ</h2><h3>Kan ik interne omzettingen bij Florius via eBlinqx Hypotheekadvies indienen?</h3><p>Interne omzettingen bij Florius kunnen niet via eBlinqx Hypotheekadvies worden ingediend; dit moet via het FAN-portaal.</p><h3>Hoe gebruik ik eBlinqx Hypotheekadvies voor scenario's rond interne omzettingen?</h3><p>eBlinqx Hypotheekadvies kan worden gebruikt om scenario's door te rekenen en de klantpresentatie te ondersteunen, maar voor de aanvraag is FAN nodig.</p>",
@@ -3933,7 +3949,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 256,
+"volg": 257,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:39:36Z",
 "html": "<p>Handleiding voor het oplossen van de foutmelding bij ING-hypotheekaanvragen met te veel leningdelen.</p><h2>Situatie</h2><ul><li><p>Foutmelding verschijnt bij het samenstellen van een hypotheek of verzenden van een HDN-aanvraag.</p></li><li><p>Oorzaak: ING staat maximaal 4 leningdelen toe bij een hypotheekconstructie.</p></li></ul><h2>Stappen om de foutmelding op te lossen</h2><ol><li><p>Controleer het totale aantal leningdelen. Tel alle delen inclusief bestaande en nieuwe.</p></li><li><p>Voeg leningdelen samen die identieke kenmerken hebben (rentevastperiode, aflosvorm, tariefklasse).</p></li><li><p>Verwijder overbodige, test- of rekenvarianten uit het dossier.</p></li><li><p>Verstuur de HDN-aanvraag opnieuw wanneer er maximaal 4 leningdelen zijn.</p></li></ol><h2>Toelichting</h2><ul><li><p>ING accepteert maximaal 4 leningdelen per hypotheekstructuur.</p></li><li><p>FastLane volgt de ING-HDN schema restricties exact.</p></li></ul><h2>Tips</h2><ul><li><p>Houd vooraf rekening met de limiet van vier leningdelen bij ING.</p></li><li><p>Overweeg samenvoegen bij meerdere tariefopdelingen.</p></li><li><p>Maak aparte berekeningen voor alternatieve rente- of aflosvarianten.</p></li><li><p>Leg het samenvoegen van leningdelen vast in een notitie als onderbouwing richting klant en geldverstrekker.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Meer dan vier leningdelen resulteert altijd in een HDN-foutmelding. Win overleg in bij twijfel bij ING.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Het samenvoegen van leningdelen verandert het financiële effect niet, zolang de kenmerken gelijk blijven.</p>",
@@ -3949,7 +3965,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 257,
+"volg": 258,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:48:26Z",
 "html": "<p>Dit artikel legt uit hoe je foutmelding 10000 bij een zakelijke HDN-hypotheekaanvraag voorkomt en oplost wanneer dubbele inkomensvormen zijn opgevoerd.</p><h2>Oorzaak van foutmelding 10000</h2><ul><li><p>Bij zakelijke aanvragers mag slechts één ondernemersinkomen worden ingevuld.</p></li><li><p>Foutmelding ontstaat als er zowel een Inkomensverklaring Onderneming (IKV) als een andere inkomensvorm, zoals gemiddelde winst, zijn opgevoerd.</p></li><li><p>HDN accepteert geen dubbele inkomensopvoer; hierdoor wordt de aanvraag geblokkeerd.</p></li></ul><h2>Stappen om de foutmelding op te lossen</h2><ol><li><p>Open de inkomensgegevens van de zakelijke aanvrager.</p></li><li><p>Controleer of naast de IKV nog andere inkomenscomponenten zijn ingevuld, zoals gemiddelde winst van 3 jaar, jaarcijfers of andere vormen.</p></li><li><p>Verwijder alle inkomensvormen die niet bij de IKV horen.</p></li><li><p>Laat uitsluitend het inkomensdeel van de IKV staan.</p></li><li><p>Sla het dossier op.</p></li><li><p>Verstuur de aanvraag opnieuw via HDN.</p></li></ol><h2>Toelichting bij zakelijke aanvragen</h2><ul><li><p>Geldverstrekkers via HDN mogen slechts één inkomensbron ontvangen voor ondernemersinkomen.</p></li><li><p>Bij een IKV mag alleen de inkomensverklaring worden meegestuurd.</p></li><li><p>FastLane volgt het HDN-schema strikt; dubbele inkomensvelden worden geweigerd.</p></li></ul><h2>Tips voor het voorkomen van fouten</h2><ul><li><p>Controleer altijd of er maar één inkomenssoort is ingevuld.</p></li><li><p>Bij aanwezigheid van een IKV mogen er geen aanvullende winstgegevens in de inkomenssectie staan.</p></li><li><p>Gebruik de HDN-verzendcontrole om te zien welke inkomensvelden worden meegestuurd.</p></li><li><p>Maak een kopie van het dossier als je aanvullende ondernemersinkomsten wilt bewaren voor interne dossiervorming.</p></li></ul><h2>FAQ</h2><h3>Wat veroorzaakt foutmelding 10000?</h3><p>Foutmelding 10000 wordt veroorzaakt door dubbele inkomensopvoer, zowel IKV als andere ondernemersinkomens.</p><h3>Hoe weet ik of er dubbele inkomensvormen zijn opgevoerd?</h3><p>Controleer de inkomensgegevens van de ondernemer op meerdere ingevulde onderdelen zoals gemiddelde winst en jaarcijfers naast de IKV.</p><h3>Wat moet ik doen om de aanvraag weer te kunnen versturen?</h3><p>Verwijder alle extra ondernemersinkomens, laat alleen de IKV staan, sla het dossier op en verstuur opnieuw.</p><h3>Kan ik extra inkomensgegevens bewaren?</h3><p>Maak een kopie van het dossier voor interne dossiervorming indien nodig.</p><p><b>Belangrijk:</b> Bij zakelijke HDN-aanvragen mag slechts één inkomenssoort worden opgegeven. Dubbele invoer blokkeert de aanvraag en kan niet worden verzonden.</p>",
@@ -3965,7 +3981,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 258,
+"volg": 259,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:52:55Z",
 "html": "<p>Instructies voor het importeren van een nieuwe hypotheek uit een HDN-aanvraag in een bestaand klantdossier.</p><h2>Situatie &amp; Oorzaak</h2><ul><li><p>Na passeren van de hypotheek staat de oude hypotheek nog in het dossier.</p></li><li><p>Nieuwe hypotheekgegevens zijn ontvangen via HDN, maar niet automatisch aan het bestaande dossier gekoppeld.</p></li><li><p>FastLane kan niet bepalen welk dossier geüpdatet moet worden; handmatige koppeling is nodig.</p></li></ul><h2>Stappen om de nieuwe hypotheek in te lezen</h2><ol><li><p>Ga naar het importoverzicht.</p></li><li><p>Open links de donkergrijze taakbalk.</p></li><li><p>Klik bovenaan op <b>Klanten</b>.</p></li><li><p>Kies in het dropdownmenu voor <b>Importeren</b>.</p></li><li><p>Zoek de juiste HDN-aanvraag in de lijst.</p></li><li><p>Klik rechts op het groene pijltje bij de betreffende aanvraag.</p></li><li><p>Zoek de correcte klant in het overzicht.</p></li><li><p>Kies <b>Updaten</b> om de nieuwe hypotheek aan het dossier te koppelen.</p></li></ol><h2>Toelichting</h2><p>FastLane onderscheidt HDN-gegevens en dossiergegevens. Kies handmatig het juiste dossier voor een veilige verwerking.</p><h2>Tips</h2><ul><li><p>Controleer altijd de datum van verzending bij meerdere aanvragen voor één klant.</p></li><li><p>Bij een nieuwe aankoop kies <b>Nieuw dossier</b> in plaats van <b>Updaten</b>.</p></li><li><p>Bewaar oude hypotheekgegevens in het archief als referentie.</p></li><li><p>Het importoverzicht toont nog te koppelen HDN-berichten; gegevens kunnen alsnog worden ingelezen.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Door handmatige koppeling wordt voorkomen dat gegevens aan het verkeerde dossier worden toegevoegd.</p>",
@@ -3981,7 +3997,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 259,
+"volg": 260,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:53:39Z",
 "html": "<p>Uitleg over het genereren van een annuïteitenschema en het controleren van HDN-verzendstatus in FastLane.</p><h2>Aparte annuïteitenberekening genereren</h2><ol><li><p>Open de gewenste berekening in FastLane.</p></li><li><p>Zoek de regel waar het leningdeel is ingesteld.</p></li><li><p>Klik op de button ‘Aparte berekeningen’ op de bovenste balk naast de blauwe pijltjes.</p></li><li><p>Kies voor Annuïteitenberekening en vul de benodigde gegevens in.</p></li><li><p>Download of gebruik het schema als bijlage in je hypotheekdossier of leningovereenkomst.</p></li></ol><h3>Toepassingen</h3><ul><li><p>Familiebankhypotheek (nieuw/bestaand)</p></li><li><p>Maatwerklening</p></li><li><p>Contractbijlagen en onderbouwingen</p></li></ul><h2>ORV: annuïtair dalend</h2><ul><li><p>Er is geen aparte module voor annuïtair dalende ORV.</p></li><li><p>Vergelijk premies via ORV → Premies vergelijken.</p></li><li><p>Selecteer of communiceer de gewenste polis.</p></li></ul><h2>Controle van HDN-verzendstatus</h2><ul><li><p>De verzendstatus in de interface is tijdelijk niet beschikbaar.</p></li><li><p>Controleer verzendstatus via Documenten → HDN in het dossier.</p></li></ul><p><b>Belangrijk:</b> De HDN-functionaliteit wordt naar verwachting eind 2025/begin 2026 opnieuw toegevoegd.</p><h2>Tips</h2><ul><li><p>Gebruik altijd een apart annuïteitenschema bij familiebankadvies.</p></li><li><p>Je kunt een schema ook achteraf genereren en toevoegen.</p></li><li><p>De button Aparte berekeningen staat direct op de leningregel.</p></li><li><p>Voor HDN-verzendlogboek: raadpleeg Documenten → HDN.</p></li></ul><p><b>Opmerking:</b> De aparte annuïteitenmodule werkt direct binnen de leningregel voor maximale aansluiting op dossier en berekening.</p>",
@@ -3997,7 +4013,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 260,
+"volg": 261,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:54:03Z",
 "html": "<p>Stappen om foutmelding 10000 te voorkomen bij interne inkomensbeoordeling voor Rabobank en succesvol een HDN-aanvraag te versturen.</p><h2>Stappen voor een succesvolle interne IKV-aanvraag</h2><ol><li><p>Ga naar het ondernemersinkomen.</p></li><li><p>Controleer of er externe IKV-partijen zoals Raadhuys of Zakelijke IKV-partij zijn ingevuld.</p></li><li><p>Verwijder indien aanwezig alle externe beoordelaars.</p></li><li><p>Open Inkomen → Ondernemer.</p></li><li><p>Vul alle verplichte bedrijfsinformatie aan onder 'Onderneming':</p><ul><li><p>Jaarcijfers</p></li><li><p>Bedrijfsgegevens</p></li><li><p>SBI-code</p></li><li><p>Toelichtingen</p></li><li><p>Aanvullende financiële informatie</p></li></ul></li><li><p>Ga naar het veld inkomensgegevens en kies \"Rabobank beoordeelt inkomen intern\".</p></li><li><p>Controleer in de verzendcontrole of alleen Rabobank als beoordelende partij zichtbaar is.</p></li><li><p>Verstuur de aanvraag.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Rabobank accepteert alleen een interne IKV-aanvraag wanneer álle ondernemersinformatie via de entiteit 'Onderneming' wordt meegestuurd.</p></li><li><p><b>Belangrijk:</b> HDN geeft foutmelding 10000 als er nog een externe partij is ingevuld of de interne informatie niet volledig is.</p></li></ul><h2>Opmerking</h2><ul><li><p>Controleer of het ondernemersinkomen is toegevoegd om de entiteit 'Onderneming' zichtbaar te krijgen.</p></li><li><p>Verwijder altijd externe IKV-partijen voordat je overgaat op interne beoordeling.</p></li><li><p>Blijft de foutmelding terugkomen? Maak een screenshot van ondernemersinkomen, IKV-instellingen en verzendcontrole en stuur deze naar Support.</p></li></ul><h2>FAQ</h2><h3>Wat betekent foutmelding 10000?</h3><p>Foutmelding 10000 betekent dat er niet eenduidig is ingesteld wie de IKV opstelt. Rabobank accepteert enkel interne beoordelaars wanneer de correcte entiteit is ingevuld.</p><h3>Waarom zie ik de entiteit 'Onderneming' niet?</h3><p>Je ziet de entiteit 'Onderneming' alleen wanneer het ondernemersinkomen is toegevoegd in het aanvraagproces.</p><h3>Wat moet ik doen als de foutmelding blijft terugkomen?</h3><p>Maak een screenshot van het ondernemersinkomen, de IKV-instellingen en verzendcontrole en stuur deze naar Support. Wij onderzoeken het HDN-bericht direct.</p>",
@@ -4013,7 +4029,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 261,
+"volg": 262,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:24:46Z",
 "html": "<p>Dit artikel helpt bij het oplossen van HDN-melding 8402 door foutieve placeholder-datums te corrigeren.</p><h2>Wat betekent HDN-melding 8402?</h2><ul><li><p>HDN-melding 8402 wijst op een ongeldige datum in het HDN-bericht</p></li><li><p>Voorbeeldfout: waarde '9999-10-09' voldoet niet aan het patroon YYYY-MM-DD</p></li><li><p>Placeholder-datums als 9999-…-… zijn niet toegestaan in een HDN-aanvraag</p></li></ul><h2>Stappen om de fout op te lossen</h2><ol><li><p>Bekijk de toelichting bij de HDN-melding en noteer de ongeldige datum(s)</p></li><li><p>Zoek in het dossier naar deze datum, vooral in ingangs-, einddata of looptijden</p></li><li><p>Controleer leningdelen, verzekeringen, dienstverbanden, documenten en producten op foutieve datums</p></li><li><p>Corrigeer de foutieve datum naar een geldige, realistische waarde (bijv. einde looptijd)</p></li><li><p>Sla het dossier op en verstuur de aanvraag opnieuw</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Placeholder-datums mogen nooit in een HDN-aanvraag staan en moeten altijd worden vervangen</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Kan de foutieve datum niet gevonden worden? Maak tijdelijk een kopie en controleer elk datumveld in het dossier</p></li><li><p>Bij meeneem- en doorstroomcases komen foutieve einddata vaak voor</p></li><li><p>Voeg indien nodig een dossiernotitie toe bij een bewust gekozen einddatum</p></li></ul><h2>FAQ</h2><h3>Wat betekent de regex '[1-2]\\d{3}-[0-1]\\d{1}-[0-3]\\d{1}' in de melding?</h3><p>De regex '[1-2]\\d{3}-[0-1]\\d{1}-[0-3]\\d{1}' betekent dat het jaar moet beginnen met 1 of 2 (1000-2999), geen 9999, en datums als 9999-…-… zijn daarom niet toegestaan.</p><h3>Wat als er echt geen einddatum hoort te zijn?</h3><p>Gebruik een realistische einddatum die past bij de afspraken, bijvoorbeeld einde looptijd hypotheek of contract.</p>",
@@ -4029,7 +4045,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 262,
+"volg": 263,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:03:51Z",
 "html": "<p>De oplossing voor foutmelding 16391 bij het verzenden van een HDN-aanvraag met KEW, SEW of LEW en een meeneemhypotheek.</p><h2>Oorzaak van de foutmelding</h2><ul><li><p>Foutmelding ontstaat wanneer verplichte velden rondom de financiële dekking niet volledig zijn ingevuld in het dossier.</p></li></ul><h2>Te vullen verplichte velden</h2><ul><li><p>Soort financiële dekking</p></li><li><p>Fiscaal geruisloze voortzetting (Ja/Nee)</p></li><li><p>Overige relevante velden zoals vereist door geldverstrekker (afhankelijk van product en aanbieder)</p></li></ul><h2>Stappen om de foutmelding op te lossen</h2><ol><li><p>Open het tabblad van de leningdelen in het dossier.</p></li><li><p>Controleer of je KEW, SEW of LEW aan de lening hebt gekoppeld.</p></li><li><p>Vul het veld 'Soort financiële dekking' in.</p></li><li><p>Vul het veld 'Fiscaal geruisloze voortzetting' (Ja/Nee) in.</p></li><li><p>Controleer productinstellingen van de gekozen geldverstrekker en vul alle aanvullende verplichte velden in.</p></li><li><p>Raadpleeg de HDN-documentatie van de geldverstrekker voor de volledige lijst van verplichte velden.</p></li><li><p>Verzend de HDN-aanvraag opnieuw.</p></li></ol><h2>Voorbeeld: Florius Hypotheek</h2><ul><li><p>Velden invullen op het tabblad van de leningdelen zoals getoond in de productinstellingen van de aanvraag.</p></li></ul><p><b>Opmerking:</b> Raadpleeg altijd de HDN-productdocumentatie van de betreffende geldverstrekker voor actuele en volledige eisen.</p><h2>FAQ</h2><h3>Wat is foutmelding 16391?</h3><p>Foutmelding 16391 is een HDN-validatie die aangeeft dat verplichte velden voor de financiële dekking niet zijn ingevuld bij een commerciële afloswijze.</p><h3>Welke velden zijn verplicht om in te vullen?</h3><p>De verplicht in te vullen velden zijn 'Soort financiële dekking', 'Fiscaal geruisloze voortzetting', en aanvullende velden die de geldverstrekker vereist.</p>",
@@ -4045,7 +4061,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 263,
+"volg": 264,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:03:04Z",
 "html": "<p>Instructie voor het beheren en importeren van binnengekomen HDN-adviezen in eBlinqx Hypotheekadvies via Nationale Hypotheekbond.</p><h2>Beheren van HDN-adviezen</h2><ol><li><p>Open eBlinqx Hypotheekadvies en ga naar het menu <b>Klanten</b>.</p></li><li><p>Kies <b>Te importeren dossiers</b>.</p></li><li><p>Klik op <b>Binnen gekomen</b> om de aanvraag te vinden.</p></li><li><p>Gebruik het zwarte driehoekje om te sorteren; klik nogmaals om de meest recente dossiers bovenaan te zetten.</p></li><li><p>Klik op het groene pijltje naast <b>Binnen gekomen</b> om het importmenu te openen.</p></li><li><p>Kies één van de volgende opties:</p><ul><li><p>Nieuw dossier aanmaken</p></li><li><p>Bestaand dossier bijwerken</p></li></ul></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Alleen dossiers die als HDN-aanvraag zijn opgeslagen verschijnen in Te importeren dossiers.</p></li><li><p><b>Belangrijk:</b> Controleer altijd of je het juiste dossier importeert, met name bij het bijwerken van een bestaand klantdossier.</p></li></ul>",
@@ -4061,7 +4077,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 264,
+"volg": 265,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:07:15Z",
 "html": "<p>Uitleg over het versturen van een bestaande aanvraag via een andere serviceprovider binnen Fastlane.</p><h2>Wat gebeurt er als je een aanvraag kopieert?</h2><ul><li><p>Een gekopieerde HDN-aanvraag wordt opnieuw verstuurd naar de oorspronkelijke serviceprovider.</p></li><li><p>De serviceproviderinstelling wordt niet automatisch aangepast bij het kopiëren.</p></li></ul><h2>Stappen om te wisselen van serviceprovider</h2><ol><li><p>Ga naar de instellingen van het dossier en wijzig de serviceprovider.</p></li><li><p>Maak een nieuw advies aan in Fastlane (gebruik bij voorkeur een nieuwe naam zoals \"Versie 2\" of \".2\").</p></li><li><p>Verstuur de aanvraag via HDN.</p></li></ol><h2>Belangrijk</h2><p><b>Belangrijk:</b> Alleen door een nieuw advies aan te maken kun je de serviceprovider wijzigen voor een HDN-aanvraag. Een kopie van een aanvraag behoudt altijd de oorspronkelijke serviceprovider.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Het kopiëren van een HDN-aanvraag werkt niet voor het wisselen van serviceprovider; maak een nieuw advies aan.</p>",
@@ -4077,7 +4093,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 265,
+"volg": 266,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:18:23Z",
 "html": "<p>De productnaam bij een leningdeel wordt niet opgeslagen wanneer het hypotheekproduct niet meer als nieuw kan worden afgesloten, bijvoorbeeld bij uitgefaseerde producten.</p><h2>Uitleg</h2><ul><li><p>De productnaam wordt niet opgeslagen omdat het product niet meer actief is bij de geldverstrekker.</p></li><li><p>Uitgefaseerde producten kunnen bij een meeneemhypotheek nog zichtbaar zijn, maar deze selectie wordt niet meegenomen in de aanvragen.</p></li><li><p>Dit voorkomt dat de HDN-aanvraag wordt afgewezen door gebruik van een niet-actief product.</p></li></ul><h2>Stappen bij meeneemsituaties</h2><ol><li><p>Selecteer de gewenste condities voor het meeneemende leningdeel.</p></li><li><p>Laat het veld productnaam leeg als deze niet wordt bewaard.</p></li><li><p>Ga door naar de HDN-aanvraag – er volgt geen foutmelding.</p></li></ol><p><b>Belangrijk:</b> Dit gedrag is normaal bij uitgefaseerde producten en vereist geen extra actie.</p><h2>Actie wanneer wel vereist</h2><ol><li><p>Controleer bij twijfel of er een actief opvolgend product beschikbaar is bij de geldverstrekker.</p></li><li><p>Raadpleeg de productcatalogus van de geldverstrekker voor actuele producten.</p></li><li><p>Neem contact op met support als je denkt dat het product nog actief zou moeten zijn.</p></li></ol><h2>Achtergrond</h2><ul><li><p>Uitgefaseerde producten kunnen soms nog zichtbaar zijn in de selectiemenu’s.</p></li><li><p>De applicatie schrijft de productnaam niet weg om afwijzing van de aanvraag te voorkomen.</p></li><li><p>Er wordt altijd gewerkt met de actuele productlijst van de geldverstrekker.</p></li></ul>",
@@ -4093,7 +4109,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 266,
+"volg": 267,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:28:15Z",
 "html": "<p>Uitleg over de oorzaak van de foutmelding bij het selecteren van Woonfonds en hoe je een aanvraag correct indient.</p><h2>Wat is er veranderd?</h2><ul><li><p>Woonfonds is overgenomen door Centraal Beheer.</p></li><li><p>Nieuwe hypotheekaanvragen kunnen niet meer op naam van Woonfonds worden gedaan.</p></li></ul><h2>Stappen voor het oplossen van de foutmelding</h2><ol><li><p>Selecteer Centraal Beheer als geldverstrekker voor nieuwe aanvragen in plaats van Woonfonds.</p></li><li><p>Dien de aanvraag in onder het label Centraal Beheer.</p></li></ol><h2>Wat gebeurt er met bestaande hypotheken?</h2><ul><li><p>Lopende hypotheken bij Woonfonds blijven bestaan.</p></li><li><p>De administratieve afhandeling gebeurt nu via Centraal Beheer.</p></li><li><p>Controleer bij bestaande klanten altijd of voorwaarden zijn overgenomen of gewijzigd.</p></li></ul><h2>Ondersteuning</h2><ul><li><p>Neem contact op met de supportafdeling via 020-7582111.</p></li><li><p>Stuur een ticket in via de Feedback-knop voor hulp.</p></li></ul><p><b>Belangrijk:</b> Bij het selecteren van Woonfonds als geldverstrekker verscheen er een foutmelding. Gebruik voortaan Centraal Beheer om dit te voorkomen.<b>Opmerking:</b> Bestaande hypotheken bij Woonfonds blijven behouden, maar de administratie loopt via Centraal Beheer.</p>",
@@ -4109,7 +4125,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 267,
+"volg": 268,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:31:25Z",
 "html": "<p>Foutmelding 10000 treedt op bij OHA-aanvragen richting Nationale Nederlanden wanneer bepaalde combinatie van mutatiesoort en regeling wordt gekozen.</p><h2>Situatie</h2><ul><li><p>De foutmelding verschijnt bij OHA-aanvraag via HDN bij Nationale Nederlanden.</p></li><li><p>Toepasbaar bij de mutatiesoorten \"Echtscheiding\" of \"Kwaliteitsverbetering\".</p></li><li><p>Regeling is gekozen als \"eerste hypotheek (nieuw)\" of \"meeneemhypotheek\".</p></li></ul><h2>Oorzaak</h2><ul><li><p>Nationale Nederlanden ondersteunt deze mutatiesoorten niet met de genoemde regelingen.</p></li></ul><h2>Oplossingen per mutatiesoort</h2><h3>Echtscheiding</h3><ol><li><p>Kies \"Omzetting\" als regeling, niet \"eerste hypotheek (nieuw)\" of \"meeneemhypotheek\".</p></li><li><p>Verzend de aanvraag opnieuw.</p></li></ol><h3>Kwaliteitsverbetering</h3><ol><li><p>Verzending met deze regeling is niet mogelijk.</p></li><li><p>Raadpleeg de actuele richtlijnen van Nationale Nederlanden.</p></li><li><p>Neem contact op met support als meer uitleg nodig is.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Deze foutmelding is niet op te lossen door de aanvraag ongewijzigd opnieuw te verzenden, een andere regeling is vereist.</p></li></ul><h2>FAQ</h2><h3>Wat betekent foutmelding 10000 bij OHA-aanvraag Nationale Nederlanden?</h3><p>Foutmelding 10000 bij OHA-aanvraag Nationale Nederlanden betekent dat de combinatie van mutatiesoort en gekozen regeling niet wordt ondersteund door Nationale Nederlanden.</p><h3>Hoe kan ik een aanvraag bij echtscheiding toch indienen?</h3><p>U kunt een aanvraag bij echtscheiding indienen door de regeling Omzetting te kiezen in plaats van \"eerste hypotheek (nieuw)\" of \"meeneemhypotheek\".</p>",
@@ -4125,7 +4141,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 268,
+"volg": 269,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:38:32Z",
 "html": "<p>Uitleg over het oplossen van foutmelding 16391 bij het indienen van een hypotheekaanvraag.</p><h2>Wat betekent foutmelding 16391?</h2><ul><li><p>Bepaalde verplichte identificatiegegevens ontbreken of zijn niet volledig ingevuld.</p></li><li><p>Het verzendproces van de hypotheekaanvraag wordt hierdoor geblokkeerd.</p></li></ul><h2>Stappen om foutmelding 16391 op te lossen</h2><ol><li><p>Open het dossier van de hypotheekaanvraag.</p></li><li><p>Ga naar Inkomen → Huidige woonlasten → Verplichtingen → Legitimatie.</p></li><li><p>Controleer alle verplichte velden binnen deze secties.</p></li><li><p>Vul ontbrekende gegevens in, zoals:</p><ul><li><p>Type legitimatie</p></li><li><p>Documentnummer</p></li><li><p>Geldigheidsdatum</p></li><li><p>Uitgevende instantie</p></li></ul></li><li><p>Sla de wijzigingen op.</p></li><li><p>Controleer of het blok volledig is ingevuld.</p></li><li><p>Verzend de aanvraag opnieuw.</p></li></ol><h2>Belangrijk</h2><p><b>Belangrijk:</b> De foutmelding blokkeert het verzendproces tot de noodzakelijke HDN-velden zijn aangevuld.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Fastlane voert standaardvalidaties uit op de benodigde HDN-velden tijdens het proces.</p>",
@@ -4141,7 +4157,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 269,
+"volg": 270,
 "omschrijving": "",
 "bijgewerkt": "2026-10-12T14:59:37Z",
 "html": "<p>Uitleg hoe je een aanvraag indient voor een woning zonder lopende hypotheek in eBlinqx Hypotheekadvies.</p><h2>Probleem</h2><ul><li><p>Je klant heeft een eigen woning zonder lopende hypotheek.</p></li><li><p>Het aanvraagproces voor een nieuwe hypotheek loopt vast omdat er geen bestaande hypotheek is opgevoerd.</p></li><li><p>Geldverstrekkers en het systeem verwachten bij een bestaande woning altijd een lopende hypotheek.</p></li><li><p>Woningen kunnen niet als \"onbelast\" worden opgevoerd, ook al komt dat in de praktijk voor.</p></li></ul><h2>Let op sinds 7 oktober 2026</h2><p>Een woning zonder gekoppelde hypotheek staat voortaan standaard op <b>huurwoning</b> in plaats van eigen woning. Bij een klant met een onbelaste eigen woning moet je de woonsituatie dus altijd controleren en zo nodig aanpassen.</p><h2>Oplossing: bestaande hypotheek administratief toevoegen</h2><ol><li><p>Ga naar <b>Inventariseren &gt; Woningen</b> en controleer of de woning als eigen woning staat. Pas dit zo nodig aan.</p></li><li><p>Voeg bij de huidige hypotheek een bestaande hypotheek toe, ook als die er niet is.</p></li><li><p>Kies een willekeurige geldverstrekker (puur administratief) en voer een symbolisch bedrag in, bijvoorbeeld € 1,00.</p></li><li><p>Koppel de hypotheek aan de woning en controleer opnieuw of de woning als eigen woning staat.</p></li><li><p>Selecteer als doelstelling: Oversluiten van de hypotheek.</p></li><li><p>Bouw en verzend de aanvraag zoals gebruikelijk.</p></li></ol><h2>Extra toelichting</h2><ul><li><p>Deze werkwijze wordt breed geaccepteerd door geldverstrekkers.</p></li><li><p>De inhoudelijke beoordeling van het dossier wordt hierdoor niet beïnvloed.</p></li><li><p>Voeg eventueel een toelichting aan het dossier toe waarom deze stap is toegepast.</p></li></ul><h2>Meldingen</h2><ul><li><p>Er verschijnt geen specifieke foutmelding bij het ontbreken van een hypotheek; het aanvraagproces wordt geblokkeerd.</p></li><li><p>Staat de woning onterecht op huurwoning, dan kun je bij de aanvraag foutmelding 16391 krijgen over ontbrekende huurlasten. Zie <a href=\"https://support-fastlane.vh.blinqx.tech/nl/articles/600841-hoe-los-ik-foutmelding-16391-op-bij-huurwoning-aanvraag\">Hoe los ik foutmelding 16391 op bij huurwoning aanvraag?</a></p></li></ul><p><b>Belangrijk:</b> Controleer altijd of deze administratieve handeling geen consequenties heeft voor het uiteindelijke oordeel van de geldverstrekker.</p>",
@@ -4157,7 +4173,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 270,
+"volg": 271,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:42:40Z",
 "html": "<p>Deze foutmelding verschijnt bij een gezamenlijke aanvraag als de burgerlijke staat van een aanvrager niet klopt.</p><h2>Wanneer ontstaat de foutmelding?</h2><ul><li><p>Twee personen doen samen een aanvraag</p></li><li><p>Burgerlijke staat van één aanvrager is ingesteld op 'ongehuwd'</p></li></ul><h2>Stappen om het probleem op te lossen</h2><ol><li><p>Ga naar de gegevens van de betreffende aanvrager</p></li><li><p>Wijzig de burgerlijke staat van 'ongehuwd' naar 'samenwonend' of 'gehuwd', afhankelijk van de situatie</p></li><li><p>Sla de wijzigingen op</p></li></ol><h2>Gevolg</h2><ul><li><p>Na het aanpassen van de burgerlijke staat verdwijnt de foutmelding automatisch</p></li><li><p>De aanvraag kan worden voortgezet</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> De foutmelding heeft te maken met conflicten in burgerlijke staat bij een gezamenlijke aanvraag, niet direct met de geboortedatum.</p>",
@@ -4173,7 +4189,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 271,
+"volg": 272,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:59:45Z",
 "html": "<p>Uitleg waarom de aanvraagknop soms niet getoond wordt bij het indienen van een hypotheekaanvraag via eBlinqx Hypotheekadvies.</p><h2>Oorzaken van het ontbreken van de aanvraagknop</h2><ul><li><p>Er is geen geldverstrekker geselecteerd.</p></li><li><p>Er is geen productlijn gekozen bij de geselecteerde geldverstrekker.</p></li></ul><h2>Stappen om de aanvraagknop zichtbaar te maken</h2><ol><li><p>Controleer of een geldverstrekker is geselecteerd.</p></li><li><p>Selecteer een productlijn bij de gekozen geldverstrekker.</p></li><li><p>Nadat beide keuzes zijn bevestigd, verschijnt de aanvraagknop automatisch.</p></li></ol><h2>Meldingen en notificaties</h2><ul><li><p>eBlinqx Hypotheekadvies geeft geen foutmelding of waarschuwing als de productlijn niet is ingevuld.</p></li><li><p>De knop wordt niet getoond en ontbreekt volledig; controleer dit handmatig.</p></li></ul><p><b>Belangrijk:</b> De aanvraagknop blijft verborgen zolang er geen productlijn is gekozen, ook als andere onderdelen van het advies volledig zijn ingevuld.</p>",
@@ -4189,7 +4205,7 @@
 "HDN aanvraag",
 "Taxatie"
 ],
-"volg": 272,
+"volg": 273,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:44:27Z",
 "html": "<p>Fastlane ondersteunt maximaal twee aanvragers per hypotheekaanvraag door HDN-beperkingen.</p><h2>Mogelijke aanpak bij meer dan twee aanvragers</h2><ol><li><p>Voer de twee hoofdaanvragers in zoals gebruikelijk.</p></li><li><p>Gebruik het open veld in het HDN-bericht om aan te geven dat het om meer dan twee aanvragers gaat (bijv. “Aanvraag betreft 3 aanvragers, zie toelichting.”).</p></li><li><p>Voeg extra informatie over de derde of vierde aanvrager toe in de toelichting of als bijlage in het dossier.</p></li></ol><p><b>Belangrijk:</b> HDN ondersteunt maximaal twee aanvragers. Extra aanvragers worden niet verwerkt bij verzenden naar HDN.</p><h2>Speciale situatie: ouder en kind kopen samen</h2><ol><li><p>Voer de ouder niet op als \"ongehuwd\" wanneer deze als partner wordt toegevoegd.</p></li><li><p>Kies bij burgerlijke staat bijvoorbeeld \"samenwonend\" zodat het inkomen meegenomen wordt in de toetsing.</p></li></ol><h2>Tips voor een juiste toetsing</h2><ul><li><p>Tel het inkomen van aanvrager 1 en 2 op en vul dit bij aanvrager 1 in.</p></li><li><p>Voer het inkomen van aanvrager 3 en/of 4 bij aanvrager 2 in.</p></li><li><p>Denk eraan dat deze workaround handmatig gecorrigeerd moet worden bij de beoordeling.</p></li></ul><p><b>Opmerking:</b> Deze oplossingen zijn benaderingen; het blijft noodzakelijk alle relevante gegevens goed toe te lichten in het dossier.</p>",
@@ -4205,7 +4221,7 @@
 "HDN aanvraag",
 "Verzekering"
 ],
-"volg": 273,
+"volg": 274,
 "omschrijving": "Bij een HDN-verzekeringsaanvraag in eBlinqx Hypotheekadvies zijn alleen partijen selecteerbaar als begunstigde of premiebetaler die al als PartijNAWData in het formulier zijn geregistreerd. Dit is geen fout, maar een vereiste vanuit het HDN-schema.",
 "bijgewerkt": "2026-12-01T07:59:41Z",
 "html": "<p><b>Stap 1: Controleer welke partijen al aanwezig zijn</b></p><p>Open de verzekeringsaanvraag in het HDN-formulier in eBlinqx. Controleer welke partijen al als NAW-gegevensblok zijn toegevoegd. Staat de partner (begunstigde/premiebetaler) er niet bij? Voer dan de stappen hieronder uit.</p><hr><p><b>Stap 2: Voeg de partner toe als PartijNAWData</b></p><ol><li><p>Scroll naar het laatste NAW-gegevensblok in het formulier.</p></li><li><p>Klik op het plusje naast PartijNAWData toevoegen.</p></li><li><p>Vul de verplichte velden in: naam, geboortedatum en overige NAW-gegevens van de begunstigde of premiebetaler.</p></li><li><p>Sla het blok op. De partij is nu beschikbaar als selecteerbare optie in de rollenkeuzevelden.</p></li></ol><hr><p><b>Stap 3: Wijs de rollen toe</b></p><ol><li><p>Ga naar het tabblad Verzekering.</p></li><li><p>Selecteer bij het veld Begunstigde de zojuist toegevoegde partij.</p></li><li><p>Selecteer bij het veld Premiebetaler (indien van toepassing) dezelfde of een andere partij.</p></li><li><p>Verzend de aanvraag via de knop Verzenden rechtsboven.</p></li></ol>",
@@ -4221,7 +4237,7 @@
 "HDN aanvraag",
 "Verzekering"
 ],
-"volg": 274,
+"volg": 275,
 "omschrijving": "Uitleg over hoe actief ingevoerde werkgeversverzekeringen (WGA Hiaat basis, WGA-uitgebreid, WIA-excedent) worden meegenomen in het toetsinkomen bij het scenario Arbeidsongeschiktheid, en met welke percentages het scenario rekent.",
 "bijgewerkt": "2026-12-01T07:59:46Z",
 "html": "<h2>Het scenario Arbeidsongeschiktheid houdt rekening met een WGA Hiaat-, WGA-uitgebreid- of WIA-excedentverzekering</h2><p>Bij het doorrekenen van het scenario Arbeidsongeschiktheid (AO-scenario) wordt een actief ingevoerde werkgeversverzekering meegenomen in de berekening van het toetsinkomen. Dit geldt voor:</p><ul><li><p>WGA Hiaat Basis</p></li><li><p>WGA-uitgebreid</p></li><li><p>WIA-excedent</p></li></ul><p>Dit werkt sinds de release van 7 oktober 2026. In eerdere versies werden deze verzekeringen niet meegenomen, waardoor het scenario een te somber beeld gaf van de inkomenspositie van je klant. Dat is nu opgelost.</p><h2>Hoe worden deze verzekeringen meegenomen?</h2><p>Een WGA Hiaat-verzekering (basis of uitgebreid) vult het inkomensgat aan bij WGA-uitkeringen. Een WIA-excedentverzekering vult het inkomen aan boven het maximumdagloon. Beide dekkingen tellen nu mee in het toetsinkomen bij arbeidsongeschiktheid.</p><p>Zorg dat de verzekering actief is ingevoerd, inclusief polisgegevens en einddatum. Een verzekering die niet actief is of waarvan de einddatum is verstreken, telt niet mee.</p><p>De WGA-uitkering die je vastlegt bij Werkgeversregelingen telt, net als voorheen, mee in het totale bruto jaarinkomen bij arbeidsongeschiktheid. Je ziet dit bedrag terug in de specificatie die verschijnt als je bij Verantwoord blijven wonen op het groene deel van de staafdiagram klikt.</p><h2>Met welke percentages rekent het AO-scenario?</h2><p>Het AO-scenario rekent met het resterend inkomen dat je instelt bij <b>Instellingen &gt; eBlinqx Hypotheekadvies &gt; Tarieven &gt; Percentages &gt; Resterend inkomen AO</b>. Sinds de release van 7 oktober 2026 stel je hier twee opties in, apart voor loondienst en voor ondernemers:</p><div class=\"tabel\"><table><tr><td><p>Type inkomen</p></td><td><p>Optie 1 (standaard)</p></td><td><p>Optie 2 (standaard)</p></td></tr><tr><td><p>Loondienst</p></td><td><p>50%</p></td><td><p>25%</p></td></tr><tr><td><p>Ondernemer</p></td><td><p>0% (afwijkend uit)</p></td><td><p>25%</p></td></tr></table></div><p>Het adviesrapport toont beide opties als twee scenario's in het hoofdstuk Arbeidsongeschiktheid, met de bijbehorende tekst en bedragen. De staafdiagram in het rapport is gebaseerd op scenario 1.</p><h2>Wat kun je nu doen</h2><ul><li><p>Controleer of de werkgeversverzekering (WGA Hiaat, WGA-uitgebreid of WIA-excedent) actief is ingevoerd, inclusief polisgegevens en einddatum.</p></li><li><p>Controleer bij Instellingen of de percentages voor optie 1 en optie 2 passen bij je advieswerkwijze.</p></li><li><p>Licht de werkelijke dekking van de werkgeversverzekering toe in de adviesmotivering.</p></li></ul>",
@@ -4237,7 +4253,7 @@
 "HDN aanvraag",
 "Aanvraag naar notaris"
 ],
-"volg": 275,
+"volg": 276,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:03:29Z",
 "html": "<p>Instructie voor het toevoegen van een taxatiedatum die automatisch zichtbaar wordt in Portefeuille Signalen via Fastlane.</p><h2>Voorbereiding</h2><ul><li><p>Toegangsrechten in Fastlane zijn vereist.</p></li><li><p>Zorg voor het juiste taxatierapport.</p></li></ul><h2>Stappen om de taxatiedatum toe te voegen</h2><ol><li><p>Open Fastlane.</p></li><li><p>Ga naar het menu en kies <b>Gegevens &gt; Woningen</b>.</p></li><li><p>Zoek het veld <b>Laatste taxatie</b>.</p></li><li><p>Voer de taxatiedatum in zoals vermeld op het rapport.</p></li><li><p>Sla de wijziging op.</p></li></ol><h2>Wat gebeurt er verder?</h2><ul><li><p>De datum wordt direct zichtbaar in Portefeuille Signalen.</p></li><li><p>Omdat beide systemen dezelfde database gebruiken, is koppeling automatisch.</p></li></ul><p><b>Belangrijk:</b> Alleen kantoren met de juiste rechten kunnen data aanpassen. Vul altijd de daadwerkelijke taxatiedatum in om fouten te voorkomen.</p>",
@@ -4253,7 +4269,7 @@
 "HDN aanvraag",
 "Aanvraag naar notaris"
 ],
-"volg": 276,
+"volg": 277,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:01:13Z",
 "html": "<p>Het aanvragen van een taxatierapport is niet mogelijk via eBlinqx Hypotheekadvies; dit valt onder relatiebeheer (CRM).</p><h2>Waarom is het niet mogelijk?</h2><ul><li><p>Taxatierapport aanvragen is geen onderdeel van het adviestraject.</p></li><li><p>eBlinqx Hypotheekadvies ondersteunt het adviesproces en hypotheekaanvragen, niet CRM-processen.</p></li></ul><h2>Alternatieven voor het aanvragen van een taxatierapport</h2><ul><li><p>Gebruik je eigen CRM-systeem.</p></li><li><p>Maak gebruik van gekoppelde aanbieders of tools binnen jouw organisatie.</p></li></ul><h2>Opmerking</h2><p>Voor operationele afhandeling kun je externe systemen inzetten die voor taxatieaanvragen zijn ingericht.</p>",
@@ -4267,7 +4283,7 @@
 "rubriek": [
 "Instellingen en configuratie"
 ],
-"volg": 277,
+"volg": 278,
 "omschrijving": "Tweestap verificatie inregelen",
 "bijgewerkt": "2026-07-31T08:17:46Z",
 "html": "<p>Het is mogelijk om een tweestapsverificatie in te richten op de Fastlane accounts. Dit kan wanneer er rechtsboven op de eigen naam gedrukt wordt &gt; Mijn account &gt; Tweestapsverificatie, en dan kiezen om dit in te schakelen. Op dat moment komt er een QR-code die gescand kan worden met de google of microsoft authentication app. Voor de snelheid kan het ook na inloggen direct via <a href=\"https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.hypotheekbond.nl%2Ftussenpersoon%2Fpersoonlijk%2Ftweestapsverificatie%2Finstellen&amp;data=05%7C02%7Ctimothy.dolman%40blinqx.tech%7Cd9612491e5104977b0dc08deeed0c5c8%7Cc2557dc9987f4827af2a8532ab931198%7C0%7C0%7C639210777603192032%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=b%2BnrA3VPWP%2FF983PqD%2B0SFV%2FKinuwhY6in7%2B%2FdPHepY%3D&amp;reserved=0\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">deze link</a>.</p><p>Voor de zekerheid de stappen hieronder:</p><p>Stap 1:</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/166439880.webp\" alt=\"\"></p><p>Stap 2:</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/166439879.webp\" alt=\"\"></p><p>Stap 3:</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/166439881.webp\" alt=\"\"></p>",
@@ -4283,7 +4299,7 @@
 "Installatie",
 "Server"
 ],
-"volg": 278,
+"volg": 279,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:48:49Z",
 "html": "<p>Stapsgewijze oplossing voor HDN foutcode 16391 bij het versturen van verzekeringsaanvragen.</p><h2>Oorzaak van foutcode 16391</h2><ul><li><p>Identificatievelden worden niet automatisch gevuld vanuit algemene klantgegevens.</p></li><li><p>Minimaal het veld Geslacht moet handmatig worden ingevuld.</p></li><li><p>Foutcode verschijnt als verplichte identificatiegegevens ontbreken.</p></li></ul><h2>Stappen om de foutmelding op te lossen</h2><ol><li><p>Open het onderdeel Identificatie in het dossier.</p></li><li><p>Selecteer de betreffende persoon.</p></li><li><p>Zoek de sectie Identificatie (aparte rubriek naast klantgegevens).</p></li><li><p>Vul minimaal het veld Geslacht in.</p></li><li><p>Controleer de overige velden zoals documenttype, documentnummer, geldigheidsdatum, nationaliteit indien van toepassing.</p></li><li><p>Sla het dossier op.</p></li><li><p>Verzend de aanvraag opnieuw via HDN.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Het veld Geslacht is verplicht voor iedere natuurlijke persoon. Ontbreken hiervan blokkeert het verzenden via HDN.</p></li><li><p>Identificatiegegevens worden bewust gescheiden van algemene klantgegevens en nooit automatisch overgenomen.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Bij duo-aanvragen moeten de identificatiegegevens voor beide personen worden ingevuld.</p></li><li><p>Heeft een klant geen identiteitsbewijs? Vul alvast het geslacht in; andere gegevens kunnen later worden toegevoegd.</p></li><li><p>Controleer bij aanhoudende foutmelding of gegevens bij beide rollen (aanvrager en mede-aanvrager) staan.</p></li></ul><h2>FAQ</h2><h3>Waarom worden identificatievelden niet automatisch gevuld?</h3><p>Identificatievelden worden niet automatisch gevuld om kans op fouten met onjuiste of verouderde klantgegevens te verkleinen.</p><h3>Welke identificatiegegevens zijn verplicht voor HDN?</h3><p>Minimaal het veld Geslacht is verplicht voor iedere natuurlijke persoon in een aanvraag.</p><h3>Wat doe ik bij duo-aanvraag?</h3><p>Bij duo-aanvraag moeten identificatiegegevens van beide personen worden ingevuld, anders treedt foutcode 16391 op.</p>",
@@ -4299,7 +4315,7 @@
 "Installatie",
 "Server"
 ],
-"volg": 279,
+"volg": 280,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:59:36Z",
 "html": "<p>Uitleg over het oplossen van de foutmelding bij een verlopen HDN certificaat voor verzekeringen en hypotheken.</p><h2>Benodigdheden</h2><ul><li><p>Toegang tot Blinqx Verzekering &amp; Hypotheek</p></li><li><p>Eventueel Faster Forward koppeling</p></li></ul><h2>Stappen bij een verlopen HDN certificaat</h2><ol><li><p>Controleer of er een koppeling is met Faster Forward.</p></li><li><p>Indien er een koppeling is, vul de volgende velden in:</p><ul><li><p>HDN node nummer (dit veroorzaakt vaak de melding als het niet ingevuld is)</p></li></ul></li><li><p>Indien er geen koppeling met Faster Forward is, vul het veld HDN Koppeling in.</p></li><li><p>Controleer of het veld 'HDN Koppeling' leeg is als Faster Forward gekoppeld is.</p><ul><li><p>Indien het niet leeg is, ontkoppel het.</p></li></ul></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Vul altijd het juiste HDN node nummer in als Faster Forward is gekoppeld. Ontkoppel HDN Koppeling als nodig om fouten te voorkomen.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> HDN Koppeling hoeft alleen ingevuld te zijn als er geen Faster Forward koppeling is.</p></li></ul>",
@@ -4315,7 +4331,7 @@
 "Installatie",
 "Server"
 ],
-"volg": 280,
+"volg": 281,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:20:10Z",
 "html": "<p>Uitleg over hoe je het AFM-nummerveld bij HDN aanvragen richting Getmore correct invult.</p><h2>Wat is het ServiceProvider AFM RegistratieNr veld?</h2><p>Bij het versturen van een HDN aanvraag naar Getmore verschijnt het veld waarin een AFM-registratienummer gevraagd wordt.</p><h2>Stappen voor het invullen van het veld</h2><ol><li><p>Start een HDN aanvraag richting Getmore.</p></li><li><p>Zoek het veld 'ServiceProviderAFMRegistratieNr'.</p></li><li><p>Vul een willekeurig getal in het veld in, omdat Getmore geen serviceprovider is en geen AFM-nummer heeft.</p></li><li><p>Verzend de aanvraag.</p></li></ol><h2>Resultaat</h2><ul><li><p>De aanvraag wordt zonder problemen verzonden.</p></li></ul><p><b>Belangrijk:</b> Deze oplossing is administratief en heeft geen invloed op de inhoudelijke verwerking van de aanvraag.</p><ul><li><p>Deze standaard geldt alleen voor aanvragen richting Getmore.</p></li></ul>",
@@ -4331,7 +4347,7 @@
 "Installatie",
 "Server"
 ],
-"volg": 281,
+"volg": 282,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:56:51Z",
 "html": "<p>Handleiding voor het registreren van een verzekering binnen een klantdossier in eBlinqx Hypotheekadvies voor een volledige adviesanalyse.</p><h2>Verzekering toevoegen aan een klantdossier</h2><ol><li><p>Klik in het linker menu op Klanten.</p></li><li><p>Selecteer de gewenste klant uit de lijst.</p></li><li><p>Ga in het klantdossier naar het tabblad Gegevens.</p></li><li><p>Scroll naar beneden en klik op Verzekeringen.</p></li><li><p>Klik op 'Nieuwe verzekering' of het '+'-icoon.</p></li><li><p>Kies het type verzekering uit:</p><ul><li><p>Levensverzekering</p></li><li><p>Inkomensverzekering</p></li><li><p>Oudedagsvoorziening</p></li><li><p>Schadeverzekering</p></li><li><p>Zorgverzekering</p></li></ul></li></ol><p><b>Belangrijk:</b> Kies altijd het type verzekering dat past bij de dekking die je wilt registreren, bijvoorbeeld 'Levensverzekering' voor ORV.</p><h2>Verzekeringsgegevens invullen</h2><ol><li><p>Vul de gevraagde verzekeringsgegevens in:</p><ul><li><p>Soort verzekering</p></li><li><p>Aanbieder</p></li><li><p>Polisnummer</p></li><li><p>Ingangsdatum</p></li><li><p>Einddatum</p></li></ul></li><li><p>Voeg premiegegevens toe:</p><ul><li><p>Premiebedrag</p></li><li><p>Premieduur</p></li><li><p>Premiesplitsing (optioneel)</p></li></ul></li><li><p>Voeg de verzekerde persoon/personen toe:</p><ul><li><p>Naam</p></li><li><p>Verzekeringspercentage</p></li><li><p>ORV-dekking indien van toepassing</p></li></ul></li><li><p>Klik op 'Opslaan' om te bewaren.</p></li></ol><h2>Controle en beheer van verzekeringen</h2><ul><li><p>Bewerken: pas gegevens aan indien nodig</p></li><li><p>Verwijderen: haal de verzekering weg als deze niet meer relevant is</p></li></ul>",
@@ -4346,7 +4362,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 282,
+"volg": 283,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:59:57Z",
 "html": "<p>Instructies voor het collectief aanpassen van de adviseurnaam in Blinqx Verzekering &amp; Hypotheek rapportages.</p><h2>Stappen voor het wijzigen van de adviseurnaam</h2><ol><li><p>Log in op de adminomgeving van Blinqx.</p></li><li><p>Navigeer naar het gedeelte voor bedrijfsgegevens.</p></li><li><p>Kies het gewenste onderdeel om te wijzigen:</p><ul><li><p>Mailadres</p></li><li><p>Bedrijfsnaam</p></li></ul></li><li><p>Sla de wijziging op.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> De wijziging geldt direct voor alle medewerkers binnen het bedrijf.</p></li></ul><h2>Opmerking</h2><ul><li><p><b>Opmerking:</b> Je kunt kiezen welk onderdeel wordt gewijzigd, afhankelijk van in welke rapportage de naam zichtbaar moet zijn.</p></li></ul>",
@@ -4361,7 +4377,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 283,
+"volg": 284,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:15:44Z",
 "html": "<p>Dit artikel geeft stapsgewijze uitleg voor het veilig behouden van toegang tot eBlinqx Hypotheekadvies wanneer een beheerder-collega vertrekt.</p><h2>Voorbereiding</h2><ul><li><p>Controleer of je toegang hebt tot de wachtwoordmanager.</p></li><li><p>Noteer de gebruikersnaam en het wachtwoord van eBlinqx Hypotheekadvies van de vertrekkende collega.</p></li></ul><h2>Stappen om verlies van toegang te voorkomen</h2><ol><li><p>Kijk in de wachtwoordmanager of de inloggegevens van de collega zijn opgeslagen als eBlinqx Hypotheekadvies-inlog.</p></li><li><p>Pas de inloggegevens aan door je eigen gebruikersnaam en wachtwoord in de wachtwoordmanager te zetten.</p></li><li><p>Controleer of je nu als beheerder zelf kunt inloggen op eBlinqx Hypotheekadvies.</p></li><li><p>Zet de vertrekkende collega pas op inactief in eBlinqx Hypotheekadvies via de instellingen zodra je zelf toegang hebt.</p></li></ol><p><b>Belangrijk:</b> Zet de collega niet op inactief voordat je de inloggegevens hebt overgezet. Doe je dit eerder, dan verlies je mogelijk de toegang tot eBlinqx Hypotheekadvies.</p><h2>FAQ</h2><h3>Wat gebeurt er als ik de collega te vroeg op inactief zet?</h3><p>Als je een collega op inactief zet zonder eerst de inloggegevens over te nemen, verlies je mogelijk de toegang tot eBlinqx Hypotheekadvies.</p>",
@@ -4376,7 +4392,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 284,
+"volg": 285,
 "omschrijving": "",
 "bijgewerkt": "2026-10-26T14:25:57Z",
 "html": "<p>Uitleg over het invullen en controleren en wijzigen AFM-nummer in eBlinqx Hypotheekadvies.</p><h2>Het AFM-nummer </h2><p>In eBlinqx Hypotheekadvies kunt u niet zelf uw AFM nummer ingeven of wijzigen. Ook niet wanneer u toegang hebt tot de beheeromgeving.</p><p>Stuur ons een mail met het verzoek tot wijziging en wij passen het AFM nummer op uw verzoek aan. </p><h2>Belangrijk</h2><p>Stuur uw mail met het verzoek naar:  <a href=\"mailto:support-hypotheekadvies@blinqx.tech\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">support-hypotheekadvies@blinqx.tech</a></p><p>U krijgt van ons een bericht wanneer de aanpassing heeft plaatsgevonden.</p><p>U bent verantwoordelijk voor het juist doorgeven van dit nummer en de juiste gekoppelde tenaamstelling bij de AFM.</p>",
@@ -4391,7 +4407,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 285,
+"volg": 286,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:05:01Z",
 "html": "<p>Instructies voor het zichtbaar maken van een hypotheekverstrekker of verzekeraar in eBlinqx Hypotheekadvies door aanbieders te activeren.</p><h2>Mogelijke oorzaken</h2><ul><li><p>De aanbieder is niet geactiveerd in je instellingen.</p></li></ul><h2>Stappen om een aanbieder te activeren</h2><ol><li><p>Ga in het adviesdossier naar de instellingen.</p></li><li><p>Selecteer <b>Algemeen</b>.</p></li><li><p>Kies <b>Verstrekkers</b>.</p></li><li><p>Maak een keuze uit <b>Hypotheekverstrekkers</b> of <b>Verzekeraars</b>.</p></li><li><p>Selecteer de juiste aanbieder en activeer deze.</p></li></ol><h2>Belangrijk</h2><ul><li><p>Een aanbieder activeren geldt voor het gehele kantoor; dit hoeft slechts één keer te worden gedaan.</p></li><li><p>Als je als gebruiker geen wijzigingen kunt aanbrengen, vraag dit dan aan een Beheerder.</p></li><li><p>Het kan een beleidskeuze zijn dat een specifieke aanbieder niet wordt getoond.</p></li></ul>",
@@ -4406,7 +4422,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 286,
+"volg": 287,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:55:35Z",
 "html": "<p>Klantgegevens kunnen vanuit eBlinqx Hypotheekadvies naar eBlinqx worden geëxporteerd via een HDN-AX-bericht.</p><h2>Benodigdheden</h2><ul><li><p>Toegang tot eBlinqx Hypotheekadvies</p></li><li><p>Toegang tot eBlinqx</p></li><li><p>Juiste autorisaties in beide systemen</p></li></ul><h2>Stappen voor exporteren van klantgegevens</h2><ol><li><p>Maak een nieuw dossier aan in eBlinqx (mag met minimale dataset).</p></li><li><p>Open het aangemaakte dossier in eBlinqx.</p></li><li><p>Druk op de knop eBlinqx Hypotheekadvies in eBlinqx.</p></li><li><p>De klantgegevens worden nu overgezet via het HDN-AX-bericht.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Zonder vooraf aangemaakt dossier in eBlinqx kan de koppeling niet worden gelegd.</p></li><li><p><b>Belangrijk:</b> Exporteren werkt alleen van eBlinqx Hypotheekadvies naar eBlinqx, niet andersom.</p></li><li><p><b>Belangrijk:</b> Je moet in beide systemen de juiste autorisaties hebben om gegevens te delen.</p></li></ul>",
@@ -4421,7 +4437,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 287,
+"volg": 288,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:13:33Z",
 "html": "<p>Handleiding voor het zichtbaar maken van ontbrekende geldverstrekkers of productlijnen in eBlinqx Hypotheekadvies via de instellingen.</p><h2>Stappen om verstrekkers te activeren</h2><ol><li><p>Log in op eBlinqx Hypotheekadvies en ga naar het beginscherm.</p></li><li><p>Klik bovenin op 'Instellingen' in de antracietkleurige navigatiebalk.</p></li><li><p>Kies in de witte navigatiebalk links voor 'Verstrekkers'.</p></li><li><p>Vink de geldverstrekkers en productlijnen aan die je zichtbaar wilt maken in jouw adviesomgeving.</p></li><li><p>De aanpassingen worden automatisch opgeslagen en zijn direct actief voor het hele eBlinqx Hypotheekadvies-kantoor.</p></li></ol><h2>Wat te doen zonder beheersrechten</h2><ol><li><p>Neem contact op met een collega die wél beheersrechten heeft.</p></li><li><p>Of neem contact op met het supportteam om beheeractivatie te laten uitvoeren.</p></li></ol><h2>Controle na inschakeling</h2><ul><li><p>Controleer altijd of de gewenste productlijn zichtbaar is bij het maken of wijzigen van een berekening.</p></li></ul><p><b>Belangrijk:</b> Controleer of het beleid van je kantoor het toevoegen van de geldverstrekker of productlijn toestaat voordat je deze actief maakt.</p><h2>Opmerking</h2><ul><li><p>Mogelijk wordt een productlijn bewust niet aangeboden vanwege kantoorbeleid.</p></li></ul>",
@@ -4436,7 +4452,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 288,
+"volg": 289,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:00:18Z",
 "html": "<p>Uitleg over het toevoegen van zelfgekozen standaard rapportageteksten binnen eBlinqx Hypotheekadvies.</p><h2>Reden voor ontbreken van standaardteksten</h2><ul><li><p>eBlinqx Hypotheekadvies bevat geen vooraf ingestelde rapportageteksten om de bibliotheek overzichtelijk te houden.</p></li><li><p>Meer dan 500 voorbeeldteksten zijn beschikbaar, maar niet standaard ingeladen vanwege gebruiksvriendelijkheid.</p></li></ul><h2>Stappen om rapportageteksten toe te voegen</h2><ol><li><p>Ga naar de website met voorbeeldteksten.</p></li><li><p>Open de pagina en selecteer de gewenste tekst.</p></li><li><p>Kopieer de tekst.</p></li><li><p>Plak de tekst in je eigen bibliotheek binnen eBlinqx Hypotheekadvies.</p></li><li><p>Sla de tekst op voor later gebruik.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Kies alleen teksten die je daadwerkelijk gebruikt om je bibliotheek overzichtelijk te houden.</p></li><li><p><b>Opmerking:</b> Je kunt toegevoegde teksten altijd bewerken of verwijderen.</p></li></ul>",
@@ -4451,7 +4467,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 289,
+"volg": 290,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:02:54Z",
 "html": "<p>Instructie voor het aanpassen van het arbeidsongeschiktheidspercentage (AO-percentage) in eBlinqx Hypotheekadvies voor nieuwe berekeningen.</p><h2>Stappen om AO-percentage aan te passen</h2><ol><li><p>Open het hoofdmenu en ga naar Instellingen.</p></li><li><p>Klik op eBlinqx Hypotheekadvies.</p></li><li><p>Selecteer het tabblad Tarieven.</p></li><li><p>Scroll naar beneden tot het onderdeel Percentages.</p></li><li><p>Voer het gewenste AO-percentage in.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> De wijziging geldt alleen voor nieuwe berekeningen vanaf het moment van aanpassen. Bestaande berekeningen worden niet automatisch aangepast.</p></li></ul>",
@@ -4466,7 +4482,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 290,
+"volg": 291,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:57:33Z",
 "html": "<p>Instellen van standaard notariskosten zorgt ervoor dat nieuwe dossiers automatisch het juiste bedrag tonen.</p><h2>Standaardtarief instellen</h2><ol><li><p>Navigeer naar Instellingen.</p></li><li><p>Klik in het linker menu op Instellingen.</p></li><li><p>Ga naar eBlinqx Hypotheekadvies &gt; Tarieven.</p></li><li><p>Zoek de optie Tarieven onder de eBlinqx Hypotheekadvies-instellingen.</p></li><li><p>Selecteer het tarief dat je wilt aanpassen (bijvoorbeeld Hypotheekakte notaris, Leveringsakte notaris, Dossierkosten).</p></li><li><p>Klik op het gewenste tarief.</p></li><li><p>Voer het standaardbedrag in.</p></li><li><p>Sla de wijziging op.</p></li></ol><h2>Resultaat</h2><ul><li><p>De aangepaste bedragen worden automatisch toegepast in nieuwe dossiers.</p></li><li><p>Je kunt per dossier de bedragen handmatig wijzigen indien nodig.</p></li></ul><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Alleen gebruikers met beheerdersrechten kunnen tarieven beheren.</p></li><li><p>Bestaande dossiers blijven ongewijzigd na de aanpassing.</p></li><li><p>Wijzigingen gelden alleen voor nieuwe dossiers.</p></li><li><p>Houd rekening met interne afspraken of afwijkende tarieven per ketenpartner.</p></li></ul>",
@@ -4481,7 +4497,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 291,
+"volg": 292,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:58:11Z",
 "html": "<p>Handleiding voor het handmatig instellen van de toetsrente in eBlinqx Hypotheekadvies voor adviseurs met beheerdersrechten.</p><h2>Benodigdheden</h2><ul><li><p>Beheerdersaccount voor eBlinqx Hypotheekadvies</p></li></ul><h2>Stappen om toetsrente aan te passen</h2><ol><li><p>Log in met je beheerdersaccount.</p></li><li><p>Navigeer naar <b>Instellingen</b> → <b>eBlinqx Hypotheekadvies</b> → <b>Tarieven</b>.</p></li><li><p>Voer de gewenste toetsrente in het daarvoor bestemde veld in.</p></li><li><p>Optioneel: beheer hier ook eventuele maatwerktarieven voor specifieke situaties of geldverstrekkers.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Alleen gebruikers met beheerdersrechten kunnen de toetsrente aanpassen.</p></li><li><p>De aanpassing geldt per adviseur; deze wijziging wordt niet centraal toegepast.</p></li></ul><h2>Opmerking</h2><ul><li><p>Er verschijnt geen automatische melding bij het aanpassen van de toetsrente.</p></li><li><p>Let bij het advies op de gekozen rente, omdat deze de maximale leencapaciteit beïnvloedt.</p></li></ul>",
@@ -4496,7 +4512,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 292,
+"volg": 293,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:05:40Z",
 "html": "<p>Korte uitleg over het instellen van de koppeling tussen Faster Forward en eBlinqx Hypotheekadvies voor veilige overdracht van dossiergegevens.</p><h2>Benodigdheden</h2><ul><li><p>Toegang tot eBlinqx Hypotheekadvies</p></li><li><p>Gegevens van Faster Forward/Elements/eBlinqx (URL, Gebruikersnaam, Secret, Kantoor ID)</p></li></ul><h2>Stappen voor het instellen van de koppeling</h2><ol><li><p>Ga in eBlinqx Hypotheekadvies naar het betreffende dossier.</p></li><li><p>Open het tabblad Koppelingen.</p></li><li><p>Selecteer Faster Forward / Elements / eBlinqx als bron.</p></li><li><p>Vul de gevraagde gegevens in (URL, Gebruikersnaam, Secret, Kantoor ID).</p></li></ol><h2>Wat gebeurt er na het instellen?</h2><ul><li><p>De aanvraag wordt zichtbaar als afkomstig uit Elements of eBlinqx.</p></li><li><p>Je kunt de aanvraag verder verwerken in eBlinqx Hypotheekadvies zonder handmatige overdracht.</p></li><li><p>Er is geen extra configuratie vereist aan de klantzijde.</p></li></ul><h2>Meldingen</h2><ul><li><p>Er volgt geen foutmelding als het HDN node-nummer leeg blijft; dit veld is niet verplicht.</p></li></ul><p><b>Belangrijk:</b> De velden URL, Gebruikersnaam, Secret en Kantoor ID zijn verplicht en verschillen per dossier.</p><p><b>Opmerking:</b> Het HDN node-nummer hoeft niet te worden ingevuld voor deze koppeling.</p>",
@@ -4511,7 +4527,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 293,
+"volg": 294,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:45:08Z",
 "html": "<p>Deze instructie legt uit hoe je hypotheekdossiers synchroniseert tussen Accelerate en Nationale Hypotheekbond wanneer de HDN-status 'finaal akkoord' is bereikt.</p><h2>Koppeling instellen</h2><ol><li><p>Ga in Accelerate naar Instellingen → Koppelingen en externe bronnen → de Nationale Hypotheekbond.</p></li><li><p>Voer de inloggegevens van de Hypotheekbond in.</p></li><li><p>Bepaal of nieuwe dossiers standaard gesynchroniseerd moeten worden met de NHB.</p></li></ol><p><b>Belangrijk:</b> Alleen dossiers die in Accelerate zijn aangemaakt kunnen worden gesynchroniseerd. Als er al een dossier van dezelfde klant bestaat in NHB, wordt er een nieuw dossier aangemaakt.</p><h2>Koppeling gebruiken per dossier</h2><ol><li><p>Open het hypotheekdossier in Accelerate.</p></li><li><p>Ga naar Externe bronnen → de Nationale Hypotheekbond.</p></li><li><p>Kies:</p></li></ol><ul><li><p><b>Handmatig synchroniseren</b>: klik op 'nu synchroniseren'.</p></li><li><p><b>Automatisch synchroniseren</b>: vink 'automatisch synchroniseren' aan en klik op 'opslaan'.</p></li></ul><p>Na het bereiken van de status 'finaal akkoord' wordt het dossier automatisch verzonden bij automatische synchronisatie.</p><h2>Notificaties en meldingen</h2><ul><li><p>Er wordt geen aparte melding gegeven bij automatische synchronisatie.</p></li><li><p>Controleer de koppeling vooraf om fouten te voorkomen.</p></li></ul><h2>Module niet zichtbaar?</h2><ul><li><p>Neem contact op met HD Connect via 0570-665144 of <a href=\"mailto:support@hdconnect.nl\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">support@hdconnect.nl</a>.</p></li></ul><h2>Hulp nodig?</h2><ul><li><p>Bel de supportafdeling via 020-7582111, of stuur een ticket via de Feedback-knop.</p></li></ul>",
@@ -4526,7 +4542,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 294,
+"volg": 295,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:00:13Z",
 "html": "<p>Synchronisatie tussen eBlinqx Hypotheekadvies en eBlinqx is mogelijk, maar automatische updates zijn standaard uitgeschakeld om dataverlies te voorkomen.</p><h2>Automatische synchronisatie</h2><ul><li><p>Standaard uitgeschakeld om het overschrijven van dossiers te voorkomen</p></li><li><p>Bij activeren kan eBlinqx wijzigingen aanbrengen in eBlinqx Hypotheekadvies-dossiers, wat tot dataverlies kan leiden</p></li></ul><p><b>Belangrijk:</b> Bij actieve automatische synchronisatie kunnen dossiers in eBlinqx Hypotheekadvies ongewild worden overschreven.</p><h2>Handmatig synchroniseren</h2><ol><li><p>Open het gewenste dossier in eBlinqx</p></li><li><p>Start handmatige synchronisatie met eBlinqx Hypotheekadvies via de daarvoor beschikbare functie</p></li><li><p>De meest recente gegevens worden naar eBlinqx Hypotheekadvies overgebracht</p></li></ol><p><b>Opmerking:</b> Synchroniseer alleen als je zeker weet dat updates gewenst zijn.</p><h2>Veelgestelde vragen</h2><h3>Wat gebeurt er bij automatische synchronisatie?</h3><p>Bij automatische synchronisatie kunnen wijzigingen uit eBlinqx bestaande dossiers in eBlinqx Hypotheekadvies overschrijven.</p><h3>Kan ik altijd handmatig synchroniseren?</h3><p>Je kunt op elk gewenst moment handmatig synchroniseren wanneer je de gegevens wilt bijwerken.</p>",
@@ -4541,7 +4557,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 295,
+"volg": 296,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:08:32Z",
 "html": "<p>Uitleg over het uploaden en beheren van klantbestanden via Excel of CSV in de applicatie-instellingen.</p><h2>Klantbestand importeren</h2><ol><li><p>Log in met uw gebruikersnaam en wachtwoord.</p></li><li><p>Ga in het linkermenu naar Instellingen.</p></li><li><p>Klik op Algemeen om het submenu uit te klappen.</p></li><li><p>Kies Klantenbestand aanleveren.</p></li><li><p>Upload het Excel- of CSV-bestand met de klantgegevens.</p></li></ol><h3>Belangrijk</h3><ul><li><p><b>Belangrijk:</b> Zorg voor correcte opmaak van het bestand om fouten tijdens import te voorkomen.</p></li><li><p><b>Belangrijk:</b> Uploaden is niet mogelijk met een servicelogin.</p></li></ul><h2>Status en beheer van bestanden</h2><ul><li><p>Bekijk per bestand de verwerkingsstatus, zoals \"verwerkt\" of \"in afwachting\".</p></li><li><p>Gebruik kolommen bron en opmerkingen om bestanden snel terug te vinden.</p></li><li><p>Controleer de aanleverdatum voor inzendhistorie.</p></li></ul><h2>Meldingen en terugkoppeling</h2><ul><li><p>Verwerkingsstatus wordt getoond zodra een bestand is verwerkt.</p></li><li><p>Eventuele foutmeldingen verschijnen op dezelfde plek.</p></li></ul>",
@@ -4556,7 +4572,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 296,
+"volg": 297,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:13:57Z",
 "html": "<p>Uitleg over wat te doen als de optie HDN TP-nummers niet zichtbaar is in eBlinqx Hypotheekadvies en hoe je deze alsnog kunt laten instellen.</p><h2>Oorzaken van het ontbreken</h2><ul><li><p>Gebruikersaccount heeft niet de juiste rechten om TP-nummers te bekijken of wijzigen.</p></li></ul><h2>Stappen voor het laten instellen van HDN TP-nummers</h2><ol><li><p>Stel een e-mail op gericht aan <a href=\"mailto:support@eblinqx.nl\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">support@eblinqx.nl</a>.</p></li><li><p>Vermeld de naam van jouw organisatie.</p></li><li><p>Noteer het HDN TP-nummer of de HDN TP-nummers die ingesteld moeten worden.</p></li><li><p>Geef optioneel eventueel een toelichting (bijvoorbeeld welk TP-nummer hoort bij welke vestiging).</p></li><li><p>Verstuur de e-mail.</p></li><li><p>Wacht op bevestiging dat de inrichting in eBlinqx Hypotheekadvies is afgerond door Eblinqx.</p></li></ol><h2>Beheerder raadplegen voor rechten</h2><ul><li><p>Neem contact op met de beheerder binnen jouw organisatie als je denkt dat je toegang zou moeten hebben tot TP-instellingen.</p></li><li><p>De beheerder kan je gebruikersrechten controleren en aanpassen indien nodig.</p></li></ul><h3>Belangrijk</h3><p><b>Belangrijk:</b> Alleen beheerder-gebruikers kunnen rechten aanpassen. Directe toegang tot TP-instellingen is afhankelijk van jouw rol.</p><h3>Opmerking</h3><p><b>Opmerking:</b> Je kunt via <a href=\"mailto:support@eblinqx.nl\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">support@eblinqx.nl</a> altijd HDN TP-nummers laten instellen, zelfs zonder admin-rechten.</p>",
@@ -4571,7 +4587,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 297,
+"volg": 298,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:05:20Z",
 "html": "<p>Uitleg over het bekijken en beheren van HDN TP-nummers binnen eBlinqx Hypotheekadvies voor het versturen en ontvangen van HDN-berichten.</p><h2>HDN TP-nummers bekijken of wijzigen</h2><ol><li><p>Log in op eBlinqx Hypotheekadvies.</p></li><li><p>Klik op Instellingen (tandwielicoon onderaan links).</p></li><li><p>Open het tabblad Koppelingen.</p></li><li><p>Kies HDN TP-nummers.</p></li><li><p>Bekijk het overzicht van TP-nummers voor jouw organisatie.</p></li></ol><h2>Toepassingen</h2><ul><li><p>Controleren of het juiste TP-nummer gebruikt wordt voor een HDN-koppeling.</p></li><li><p>Wijzigen van TP-nummers bij overstap naar andere software.</p></li><li><p>Oplossen van problemen met HDN-berichten.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Alleen gebruikers met beheerdersrechten kunnen TP-nummers bekijken en aanpassen.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Heb je geen toegang tot deze instellingen? Neem contact op met een beheerder binnen jouw organisatie of met onze supportafdeling.</p>",
@@ -4586,7 +4602,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 298,
+"volg": 299,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:14:06Z",
 "html": "<p>Deze instructie beschrijft hoe je Accelerate koppelt aan eBlinqx Hypotheekadvies met een HDN TP-nummer.</p><h2>Benodigdheden</h2><ul><li><p>Beheerdersaccount voor eBlinqx Hypotheekadvies</p></li><li><p>HDN TP-nummer van Accelerate</p></li></ul><h2>Stappen om Accelerate te koppelen</h2><h3>Inloggen als beheerder</h3><ol><li><p>Log in op de beheeromgeving van eBlinqx Hypotheekadvies met beheerdersrechten.</p></li></ol><h3>Navigeren naar koppelingen</h3><ol><li><p>Ga naar Instellingen in het linkermenu.</p></li><li><p>Klik op Koppelingen.</p></li><li><p>Selecteer HDN TP-nummers.</p></li></ol><h3>TP-nummer van Accelerate invoeren</h3><ol><li><p>Zoek in de lijst de regel van Accelerate.</p></li><li><p>Vul het juiste HDN TP-nummer in de kolom TP-nummer in.</p></li><li><p>Klik rechtsboven op Opslaan.</p></li></ol><h2>Belangrijk</h2><ul><li><p><b>Belangrijk:</b> Het TP-nummer moet exact overeenkomen met het nummer van Accelerate om vertraging of afwijzing van aanvragen te voorkomen.</p></li><li><p><b>Opmerking:</b> Dit nummer bepaalt naar welke postbus jouw aanvraag via HDN wordt verzonden. Neem contact op met Accelerate support als je het TP-nummer niet weet.</p></li></ul>",
@@ -4601,7 +4617,7 @@
 "Instellingen en configuratie",
 "Koppelingen"
 ],
-"volg": 299,
+"volg": 300,
 "omschrijving": "Stap-voor-stap uitleg voor adviseurs over het aanmaken van een applicatiewachtwoord in eBlinqx Hypotheekadvies, zodat eBlinqx de koppeling kan instellen.",
 "bijgewerkt": "2026-05-18T13:35:50Z",
 "html": "<h2>Applicatiewachtwoord aanmaken in eBlinqx Hypotheekadvies</h2><p>Om de koppeling met eBlinqx in te stellen, heeft de adviseur een applicatiewachtwoord nodig vanuit eBlinqx Hypotheekadvies. Volg onderstaande stappen om dit wachtwoord aan te maken en door te sturen. </p><hr><h3>Stap 1. Ga naar je accountinstellingen</h3><p>Klik rechtsboven in eBlinqx Hypotheekadvies op de naam van de adviseur. Er verschijnt een dropdown. Kies hier voor <b>Mijn account</b>.</p><h3>Stap 2. Open Applicatie Wachtwoorden</h3><p>Ga in de accountinstellingen naar het onderdeel <b>Applicatie Wachtwoorden</b>. Vul hier het persoonlijke wachtwoord van de adviseur in om door te gaan.</p><h3>Stap 3. Geef het wachtwoord een naam</h3><p>Vul een naam in voor het nieuwe applicatiewachtwoord. De naam maakt niet uit. Dit is alleen voor eigen herkenning en wordt verder niet gebruikt.</p><h3>Stap 4. Kopieer en stuur het wachtwoord op</h3><p>Het applicatiewachtwoord wordt nu gegenereerd en getoond. Kopieer dit wachtwoord en stuur het op naar eBlinqx, zodat zij de koppeling verder kunnen instellen.</p><p>⚠️ <b>Belangrijk:</b> Het wachtwoord wordt slechts één keer getoond. Zorg dat je het direct kopieert voordat je de pagina verlaat.</p><p> <br></p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/143070680.webp\" alt=\"\"></p>",
@@ -4617,7 +4633,7 @@
 "Koppelingen",
 "HDN"
 ],
-"volg": 300,
+"volg": 301,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:25:41Z",
 "html": "<p>Je krijgt bij de aanvraag een retourmelding van de aanbieder via het HDN-protocol dat het bankrekeningnummer van de eindgebruiker verplicht is en niet is ingevuld. Dit is geen fout in eBlinqx Hypotheekadvies. Het veld is in de inventarisatie leeg gelaten, waardoor het niet wordt meegestuurd in het HDN-aanvraagbericht. Vul het bankrekeningnummer in bij de inventarisatie en je voorkomt deze melding aan de bron.</p><p><b>De hoofdregel</b></p><p>Het bankrekeningnummer is een verplicht veld in het HDN-aanvraagbericht. Vul je het niet in, dan kaatst de aanbieder de aanvraag terug met een retourmelding.</p><ul><li><p><b>Groot:</b> vul het bankrekeningnummer van de eindgebruiker in bij het onderdeel <b>Vermogen</b> in de inventarisatie van eBlinqx Hypotheekadvies. Het wordt dan automatisch geprefilled in het HDN-aanvraagformulier en meegestuurd.</p></li><li><p><b>Detail:</b> doe dit vooraf, niet pas na de retourmelding.</p></li></ul><p><b>Wanneer wijkt het af / aandachtspunten</b></p><ul><li><p>Controleer of het rekeningnummer een geldig IBAN is. Een ongeldig of onvolledig IBAN kan ook een retourmelding triggeren, ook al is het veld gevuld. <code>[CONTROLEREN IN APP: valideert eBlinqx Hypotheekadvies het IBAN-formaat bij invoer?]</code></p></li><li><p>Bij twee aanvragers: ga na of de aanbieder het rekeningnummer van de hoofdaanvrager verwacht of van beide. <code>[CONTROLEREN: aanbieder-specifieke HDN-eis]</code></p></li><li><p>De exacte locatie binnen het onderdeel Vermogen (schermnaam, veldlabel) kan per eBlinqx Hypotheekadvies-versie verschillen. <code>[CONTROLEREN IN APP: exact pad en veldlabel naar het bankrekeningnummer onder Vermogen]</code></p></li></ul><p><b>Wettelijke basis en bron</b></p><p>Dit is een functioneel onderwerp (HDN-berichtuitwisseling), geen fiscaal of juridisch onderwerp, dus een wettelijke grondslag is niet van toepassing. De verplichting komt voort uit de HDN-berichtspecificatie (HDN Hypotheek Aanvraag-bericht), beheerd door Stichting HDN.</p>",
@@ -4631,7 +4647,7 @@
 "rubriek": [
 "Training & educatie"
 ],
-"volg": 301,
+"volg": 302,
 "omschrijving": "",
 "bijgewerkt": "2026-11-06T15:58:37Z",
 "html": "",
@@ -4645,7 +4661,7 @@
 "rubriek": [
 "Training & educatie"
 ],
-"volg": 302,
+"volg": 303,
 "omschrijving": "Bij oversluiten naar een verhuurhypotheek bij Dynamic komt de restschuld binnen als aankoopprijs. Vul de oorspronkelijke aankoopprijs handmatig in op het HDN-aanvraagformulier.",
 "bijgewerkt": "2026-11-17T13:43:50Z",
 "html": "<h2>Wat is het probleem?</h2><p>Sluit je een bestaande box 1-hypotheek over naar een verhuurhypotheek bij <b>Dynamic</b>? Dan vraagt Dynamic om de <b>oorspronkelijke aankoopprijs</b> van de woning. Op dit moment komt in plaats daarvan de <b>huidige restschuld</b> van de hypotheek bij Dynamic binnen als aankoopprijs.</p><h2>Hoe los je het op?</h2><p>Het HDN-aanvraagformulier wordt vooraf gevuld op basis van je inventarisatie en advies. Alle vooraf gevulde velden kun je in het formulier handmatig aanvullen of aanpassen.</p><ol><li><p>Open het HDN-aanvraagformulier van het dossier.</p></li><li><p>Zoek het veld voor de aankoopprijs van de woning.</p></li><li><p>Vervang de restschuld door de <b>oorspronkelijke aankoopprijs</b> van de woning.</p></li><li><p>Controleer de overige gegevens en verstuur de aanvraag.</p></li></ol><h2>Wordt dit structureel opgelost?</h2><p>Ja. We passen de software aan, zodat de oorspronkelijke aankoopprijs voortaan direct goed wordt meegeleverd. Tot die tijd vul je de aankoopprijs handmatig in op het HDN-aanvraagformulier.</p><h2>Kom je er niet uit?</h2><p>Neem dan contact met ons op en stuur het <b>dossiernummer</b> mee. Dan kijken we gericht mee.</p>",
@@ -4660,7 +4676,7 @@
 "Training & educatie",
 "Trainingen"
 ],
-"volg": 303,
+"volg": 304,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:21:03Z",
 "html": "<p>Dit artikel beantwoordt veelgestelde vragen over het gebruik en de functionaliteit van Blinqx Verzekering &amp; Hypotheekadvies.</p><h2>FAQ over platformmogelijkheden</h2><ul><li><p>Naast het volledige traject kan een losse financieringsopzet en berekening worden gemaakt.</p></li><li><p>De oplossing werkt ook voor ondernemers als hun financiële situatie voldoende inzichtelijk is.</p></li><li><p>Het platform is breder inzetbaar en niet alleen bestemd voor hypotheken.</p></li><li><p>Voor bestaande klanten kan het worden ingezet bij herfinanciering of wijzigingen.</p></li><li><p>Er zijn koppelingen mogelijk met bestaande CRM-systemen.</p></li><li><p>De brondata wordt continu geactualiseerd voor betrouwbare inzichten.</p></li><li><p>White-label mogelijkheden zijn beschikbaar.</p></li><li><p>Vaak is er vrijwel direct een eerste resultaat zichtbaar.</p></li><li><p>Het platform voldoet aan geldende wet- en regelgeving.</p></li><li><p>Benodigde input voor de klant is beperkt en grotendeels geautomatiseerd.</p></li><li><p>Zeer geschikt voor doorstromers.</p></li><li><p>Maatwerk is afhankelijk van situatie en wensen mogelijk.</p></li><li><p>Begeleiding bij implementatie is beschikbaar.</p></li><li><p>Privacy wordt geborgd conform AVG-richtlijnen.</p></li><li><p>Geschikt voor meerdere adviseurs.</p></li><li><p>Er kan een demo worden ingepland.</p></li><li><p>De doorlooptijd is korter dan bij traditionele trajecten.</p></li><li><p>Vergelijken van meerdere scenario’s is mogelijk.</p></li><li><p>Platform is schaalbaar voor kleine en grote organisaties.</p></li><li><p>Continue doorontwikkeling staat op de roadmap.</p></li><li><p>Het onboardingproces is gestructureerd en wordt begeleid.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Privacy wordt strikt geborgd conform AVG. Het platform is compliant met wet- en regelgeving.</p><h2>Opmerking</h2><p><b>Opmerking:</b> Een demo kan altijd worden ingepland en maatwerk is beschikbaar op aanvraag.</p><h2>FAQ</h2><ol><li><p>Kan er ook een losse financieringsopzet en berekening worden gemaakt? Ja, dat kan.</p></li><li><p>Werkt dit ook voor ondernemers? Ja, mits de financiële situatie inzichtelijk is.</p></li><li><p>Is dit alleen voor hypotheken of ook voor andere financieringen? Het is breder inzetbaar en niet beperkt tot hypotheken.</p></li><li><p>Hoe zit het met bestaande klanten? Ook voor bestaande klanten kan het worden ingezet.</p></li><li><p>Wordt dit gekoppeld aan het huidige CRM? Ja, koppelingen zijn mogelijk.</p></li><li><p>Hoe actueel zijn de brondata? Data wordt continu geactualiseerd.</p></li><li><p>Kun je dit white-label aanbieden? Ja, er zijn white-label mogelijkheden.</p></li><li><p>Hoe snel is een eerste resultaat zichtbaar? Vrijwel direct.</p></li><li><p>Is dit compliant met wet- en regelgeving? Ja, conform eisen.</p></li><li><p>Wat vraagt dit van de klant aan input? Input is beperkt en grotendeels automatisch.</p></li><li><p>Kan dit ook ingezet worden bij doorstromers? Ja, zeer geschikt.</p></li><li><p>Hoe zit het met maatwerk? Maatwerk is mogelijk.</p></li><li><p>Is er ondersteuning bij implementatie? Ja, begeleiding is beschikbaar.</p></li><li><p>Hoe wordt privacy geborgd? Conform AVG-richtlijnen.</p></li><li><p>Kunnen meerdere adviseurs hiermee werken? Ja, geschikt voor meerdere adviseurs.</p></li><li><p>Is er een demo beschikbaar? Ja, kan worden ingepland.</p></li><li><p>Wat is de doorlooptijd gemiddeld? Korter dan traditioneel.</p></li><li><p>Kun je hiermee scenario’s vergelijken? Ja, het vergelijken is een belangrijk onderdeel.</p></li><li><p>Is dit schaalbaar voor grotere kantoren? Ja, goed schaalbaar.</p></li><li><p>Wordt dit verder doorontwikkeld? Ja, continue doorontwikkeling.</p></li><li><p>Hoe verloopt het onboardingproces? Gestructureerd en begeleid door het team.</p></li></ol>",
@@ -4675,7 +4691,7 @@
 "Training & educatie",
 "Trainingen"
 ],
-"volg": 304,
+"volg": 305,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:17:06Z",
 "html": "<p>eBlinqx Hypotheekadvies ondersteunt het exporteren van documenten uitsluitend in PDF-formaat om kwaliteit en veiligheid te waarborgen.</p><h2>Waarom is er geen Word-export?</h2><ul><li><p>Documenten worden alleen als PDF gegenereerd.</p></li><li><p>PDF garandeert een vaste, uniforme structuur.</p></li><li><p>Bewerken van Word-bestanden brengt risico's voor betrouwbaarheid en juridische geldigheid.</p></li><li><p>PDF voorkomt ongewenste wijzigingen en behoudt de integriteit van het adviesdocument.</p></li></ul><h2>Alternatief: aanpassingen via tekstenbibliotheek en sjablonen</h2><ol><li><p>Voeg eigen sjablonen toe aan de tekstenbibliotheek.</p></li><li><p>Pas de inhoud van sjablonen aan (zoals extra tekst of disclaimers).</p></li><li><p>Genereer het definitieve document als PDF met uw bewerkingen verwerkt.</p></li></ol><h3>Klant- of kantoorspecifieke elementen toevoegen</h3><ul><li><p>Gebruik sjablonen om extra teksten en formuleringen toe te voegen zonder in te leveren op structuur of veiligheid.</p></li></ul><h2>Werken met sjabloonvarianten</h2><ul><li><p>Meerdere sjabloonversies voor verschillende klantgroepen zijn mogelijk.</p></li><li><p>Sjablonen kunnen automatisch worden geselecteerd op basis van dossiergegevens zoals burgerlijke staat of inkomen.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> Aanpassen van Word-documenten kan de juridische geldigheid en betrouwbaarheid aantasten. Daarom wordt alleen PDF ondersteund.</p><h2>FAQ</h2><h3>Kan ik documenten in Word-formaat (.docx) genereren vanuit eBlinqx Hypotheekadvies?</h3><p>Documenten in Word-formaat (.docx) kunnen niet worden gegenereerd vanuit eBlinqx Hypotheekadvies. eBlinqx Hypotheekadvies ondersteunt alleen PDF.</p><h3>Hoe pas ik de inhoud van documenten aan als PDF-export verplicht is?</h3><p>U kunt de tekstenbibliotheek en sjablonen binnen eBlinqx Hypotheekadvies gebruiken om de documentinhoud vóór PDF-export aan te passen.</p>",
@@ -4690,7 +4706,7 @@
 "Training & educatie",
 "Best practices"
 ],
-"volg": 305,
+"volg": 306,
 "omschrijving": "Wat FINrecht.nl is, welke wetten je er vindt en wanneer je het portaal gebruikt bij hypotheekadvies.",
 "bijgewerkt": "2026-05-20T19:10:04Z",
 "html": "<p>FINrecht.nl is een gratis online portaal met alle Nederlandse wet- en regelgeving die relevant is voor de financiële dienstverlening. Het portaal is een initiatief van de Nederlandse Vereniging van Hypothecair Planners (NVHP) en wordt actief onderhouden. Op één plek vind je directe links naar de actuele wetteksten op wetten.overheid.nl, plus naar uitspraken van Kifid en publicaties van de AFM.</p><p><b>Link:</b> <a href=\"https://www.finrecht.nl\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://www.finrecht.nl</a></p><h2>Wanneer gebruik je FINrecht.nl?</h2><p>Gebruik FINrecht.nl als je:</p><ul><li><p>de actuele tekst van een wet of regeling nodig hebt;</p></li><li><p>onderbouwing zoekt voor een advies;</p></li><li><p>een fiscale of juridische regel wilt natrekken;</p></li><li><p>vergelijkbare Kifid-uitspraken zoekt;</p></li><li><p>als nieuwe medewerker wegwijs wilt worden in het juridisch landschap van hypotheekadvies.</p></li></ul><h2>Financiële wetgeving</h2><p>De belangrijkste wetten en regelingen voor het hypotheekadvies zelf:</p><ul><li><p><b>Wft (Wet op het financieel toezicht):</b> vergunningplicht, zorgplicht, advies- en bemiddelingsregels.</p></li><li><p><b>BGFO (Besluit Gedragstoezicht financiële ondernemingen):</b> uitwerking van de Wft. Provisieverbod, vakbekwaamheid, klantbelang.</p></li><li><p><b>TRHK (Tijdelijke regeling hypothecair krediet):</b> LTI- en LTV-normen, financieringslastpercentages.</p></li><li><p><b>NHG-voorwaarden en normen:</b> Nationale Hypotheek Garantie, acceptatiecriteria.</p></li><li><p><b>WCK (Wet op het consumentenkrediet):</b> voor consumptief krediet en overbruggingen.</p></li><li><p><b>Wwft (Wet ter voorkoming van witwassen en financieren van terrorisme):</b> identificatie klant, PEP-check, ongebruikelijke transacties.</p></li><li><p><b>Kifid-register:</b> eerdere uitspraken bij klachten en geschillen.</p></li><li><p><b>AFM-publicaties:</b> toezichtkaders, leidraden en onderzoeken.</p></li></ul><h2>Burgerlijk Wetboek</h2><p>Voor casussen rond relatievormen, eigendom, erfrecht en geldleningen:</p><ul><li><p><b>Boek 1:</b> personen- en familierecht. Huwelijk, geregistreerd partnerschap, samenwonen, scheiding.</p></li><li><p><b>Boek 3:</b> vermogensrecht, eigendom, gemeenschap.</p></li><li><p><b>Boek 4:</b> erfrecht, nalatenschappen, legitieme portie, testament.</p></li><li><p><b>Boek 5:</b> zakelijke rechten, hypotheekrecht, erfpacht.</p></li><li><p><b>Boek 6:</b> verbintenissenrecht, algemene voorwaarden, dwaling.</p></li><li><p><b>Boek 7:</b> bijzondere overeenkomsten, koop, geldlening, opdracht.</p></li><li><p><b>Boek 10:</b> internationaal privaatrecht, voor klanten met een buitenlandse situatie.</p></li><li><p><b>Faillissementswet en WSNP:</b> bij financiële problemen of restschuldscenario's.</p></li></ul><h2>Belastingwet </h2><p>Voor de fiscaliteit rond de eigen woning en aanverwante onderwerpen:</p><ul><li><p><b>Wet IB 2001:</b> eigenwoningregeling, box 1/2/3, hypotheekrenteaftrek.</p></li><li><p><b>Invoeringswet Wet IB 2001:</b> overgangsrecht (KEW, SEW, BEW).</p></li><li><p><b>Uitvoeringsbesluit en Uitvoeringsregeling IB 2001:</b> detailregels rond aftrek en aflossing.</p></li><li><p><b>Wet op belastingen van rechtsverkeer:</b> overdrachtsbelasting (2%, startersvrijstelling, 10,4%).</p></li><li><p><b>Successiewet 1956:</b> schenk- en erfbelasting.</p></li><li><p><b>Invorderingswet 1990:</b> belastingschulden en betalingsregelingen.</p></li><li><p><b>Wet WOZ:</b> waardering eigen woning.</p></li></ul><h2>Pensioen en sociale zekerheid</h2><p>Relevant bij inkomenstoetsing, scenario's en advies aan klanten met een afwijkende inkomenssituatie:</p><ul><li><p><b>Pensioenwet:</b> werknemerspensioen, opbouw, uitkering.</p></li><li><p><b>Wet verevening pensioenrechten bij scheiding:</b> verdeling pensioen na scheiding.</p></li><li><p><b>AOW:</b> eerste pijler, ingangsdatum, hoogte.</p></li><li><p><b>WIA, WW en Ziektewet:</b> inkomen bij arbeidsongeschiktheid of werkloosheid.</p></li><li><p><b>ANW:</b> nabestaandenuitkering.</p></li><li><p><b>Zorgverzekeringswet:</b> basispremie en zorgtoeslag.</p></li></ul><h2>Overgangsrechten </h2><p>Belangrijk bij oudere dossiers en bestaande situaties:</p><ul><li><p><b>Wet aanpassing wettelijke gemeenschap van goederen (2012):</b> voor huwelijken tussen 2012 en 2017.</p></li><li><p><b>Wet beperking gemeenschap van goederen (2018):</b> voor huwelijken vanaf 2018. Beperkte gemeenschap is het uitgangspunt.</p></li><li><p><b>Wet herziening partneralimentatie (2020):</b> duur en hoogte alimentatie.</p></li><li><p><b>Verzamelbesluit kapitaalverzekeringen, SEW en BEW:</b> voor klanten met oude verzekeringsproducten.</p></li></ul><h2>Veelgestelde vragen</h2><h3>Waar vind ik de actuele tekst van de Wft?</h3><p>Op FINrecht.nl staat een directe link naar de Wft op wetten.overheid.nl. Ga naar finrecht.nl en klik op \"WFT - Wet op het financieel toezicht\".</p><h3>Hoeveel moet een klant aflossen op een annuïteitenlening voor renteaftrek?</h3><p>FINrecht.nl linkt door naar de rekenhulp van de Belastingdienst die de aflossingsverplichting voor je berekent.</p><h3>Welke wet regelt de verdeling van pensioen na scheiding?</h3><p>De Wet verevening pensioenrechten bij scheiding. Te vinden onder de rubriek Pensioenwet op FINrecht.nl.</p><h3>Waar vind ik Kifid-uitspraken over hypotheekadvies?</h3><p>Via FINrecht.nl naar het Uitspraken register Kifid. Je kunt daar zoeken op onderwerp of trefwoord.</p><h3>Hoe vind ik wat er fiscaal verandert in 2026?</h3><p>FINrecht.nl heeft een directe link naar de overheidspublicatie \"Wijzigingen belastingen 2026\".</p><h3>Welke wet geldt bij echtscheiding voor huwelijken vanaf 2018? </h3><p>De Wet beperking gemeenschap van goederen (2018). Beperkte gemeenschap is dan het uitgangspunt, niet de algehele gemeenschap zoals daarvoor.</p><h3>Waar vind ik de financieringslastpercentages?</h3><p>In de Tijdelijke regeling hypothecair krediet (TRHK), paragraaf 4. FINrecht.nl heeft hier een directe link naar.</p><h3>Wat is het verschil tussen FINrecht.nl en wetten.overheid.nl? </h3><p>Wetten.overheid.nl bevat alle Nederlandse wetten. FINrecht.nl is een geselecteerde verzameling specifiek voor de financiële dienstverlening, met directe links naar de relevante teksten op wetten.overheid.nl.</p><h2>Handige extra's op FINrecht.nl</h2><ul><li><p>Zoekfunctie over alle wetten tegelijk.</p></li><li><p>Alfabetisch register en afkortingenlijst.</p></li><li><p>Wijzigingen belastingen 2026 (directe link naar overheidspublicatie).</p></li><li><p>Rekenhulpen van de Belastingdienst (jaarruimte, lijfrentepremie, aflossingsverplichting annuïteit).</p></li><li><p>CBS-overlevingstafel voor levensverwachting-berekeningen.</p></li><li><p>NVHP-publicaties en masterclasses.</p></li></ul><h2>Belangrijk</h2><p><b>Belangrijk:</b> FINrecht.nl is een verwijsportaal, geen juridisch advies. Controleer altijd of je naar de juiste versiedatum van een wet kijkt, want wetten veranderen. Bij complexe juridische of fiscale vragen schakel je een fiscalist of jurist in.</p><h2>Zoekwoorden</h2><p>FINrecht, finrecht.nl, wetten, wet- en regelgeving, juridische naslag, wettenbundel, Wft, BGFO, TRHK, NHG, Wwft, Kifid, AFM, Burgerlijk Wetboek, BW, Wet IB 2001, hypotheekrenteaftrek, eigenwoningregeling, overdrachtsbelasting, Successiewet, Pensioenwet, AOW, WIA, gemeenschap van goederen, partneralimentatie, NVHP, hypothecair planner, fiscaliteit hypotheek, juridische bron, wettenoverzicht.</p>",
@@ -4705,7 +4721,7 @@
 "Training & educatie",
 "Gebruikersinstructies"
 ],
-"volg": 306,
+"volg": 307,
 "omschrijving": "Stappenplan voor het opvoeren van een ABN Amro overwaarde hypotheek (opeethypotheek) in eBlinqx, inclusief HDN-aanvraag en bekende beperkingen in de visuele weergave.",
 "bijgewerkt": "2026-08-20T07:59:43Z",
 "html": "<h2>Wat is een overwaarde hypotheek?</h2><p>Een overwaarde hypotheek — ook wel <b>opeethypotheek</b> genoemd — is een product waarbij een klant de overwaarde op zijn woning geleidelijk of in één keer opneemt als aanvullende hypotheek. Let op: dit is <b>iets anders</b> dan het ophogen van een bestaande hypotheek of een overbruggingskrediet.</p><h2>ABN Amro overwaarde hypotheek opvoeren</h2><p>De overwaarde hypotheek van ABN Amro kan worden opgevoerd in eBlinqx Hypotheekadvies. Houd rekening met de volgende voorwaarde:</p><p><b>De eerste (bestaande) hypotheek moet ook bij ABN Amro lopen.</b> Is dat niet het geval, dan moet de bestaande hypotheek eerst worden overgesloten naar ABN Amro voordat de overwaarde hypotheek aangevraagd kan worden.</p><p><b>Stappen in eBlinqx:</b></p><ol><li><p>Ga naar <b>Hypotheek Samenstellen</b>.</p></li><li><p>Kies bij <b>Geldverstrekker</b>: <i>ABN Amro</i>.</p></li><li><p>Kies bij <b>Productlijn</b>: <i>Overwaarde Hyp – eenmalig</i> of <i>Overwaarde Hyp – maandelijks</i>, afhankelijk van de gewenste opnamevorm.</p></li></ol><h2>Moet de bestaande hypotheek ook worden overgesloten? Twee HDN-aanvragen</h2><p>Wanneer de huidige hypotheek nog niet bij ABN Amro loopt en tegelijk moet worden overgesloten, zijn er <b>twee afzonderlijke HDN-aanvragen</b> nodig. De twee leningdelen vallen namelijk onder verschillende productlijnen:</p><ul><li><p><b>1e hypotheek (oversluiten):</b> productlijn <i>Budget</i> of <i>Woning</i>.</p></li><li><p><b>Overwaarde hypotheek:</b> productlijn <i>Overwaarde Hyp – eenmalig</i> of <i>Overwaarde Hyp – maandelijks</i>.</p></li></ul><p>Dien beide aanvragen apart in via HDN. Het combineren in één aanvraag is niet mogelijk.</p><h2>HDN-aanvraag</h2><p>De overwaarde hypotheek is goed aan te vragen via HDN. Hierbij zijn geen bijzonderheden gemeld; de reguliere HDN-workflow volstaat.</p><h2>Bekende beperking: visuele weergave in eBlinqx</h2><p>Op dit moment wordt de overwaarde hypotheek in eBlinqx Hypotheekadvies <b>nog niet correct visueel weergegeven</b>. Zo zijn de maandlasten van de klant zichtbaar, maar wordt de oplopende schuld niet jaar op jaar bij de totale hypotheekschuld opgeteld.</p><p>Dit is een <b>bekend probleem</b> dat wordt opgepakt onder <b>IT-30926</b>. Houd de releasenotes in de gaten voor de oplossing. <b>Dit hoeft niet opnieuw gemeld te worden.</b></p><h2>'s-Gravenhage verzilverhypotheek</h2><p>Hetzelfde geldt voor de onderlinge 's-Gravenhage verzilverhypotheek. Ook dit product is aan te vragen via HDN, maar de visuele weergave in eBlinqx is nog niet volledig correct. Hier wordt eveneens aan gewerkt. Ook dit hoeft niet opnieuw te worden gemeld.</p>",
@@ -4720,7 +4736,7 @@
 "Training & educatie",
 "Gebruikersinstructies"
 ],
-"volg": 307,
+"volg": 308,
 "omschrijving": "",
 "bijgewerkt": "2026-08-20T06:09:22Z",
 "html": "<h2>Wat is er veranderd</h2><p>De feedbackknop is aangepast. Feedback en vragen verlopen voortaan altijd eerst via de chatbot, in plaats van direct bij ons supportteam terecht te komen. Deze aanpassing zorgt ervoor dat je sneller een antwoord krijgt, zonder dat dit ten koste gaat van de kwaliteit van de ondersteuning.</p><h2>Hoe werkt het</h2><p>Klik je op de feedbackknop, dan kom je terecht in de chatbot. De chatbot is zo ingericht dat deze in de meeste gevallen direct een passend en volledig antwoord kan geven op je vraag of opmerking.</p><p>Kan de chatbot je vraag niet voldoende beantwoorden, dan word je automatisch doorverwezen naar ons team voor verdere ondersteuning. Je hoeft hier zelf niets extra's voor te doen, de doorverwijzing gebeurt automatisch vanuit het gesprek met de chatbot.<br></p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/173344122.webp\" alt=\"\"></p><h2>Wat betekent dit voor jou</h2><p>●        Je krijgt in veel gevallen direct antwoord, zonder wachttijd.</p><p>●        Kan de chatbot je niet verder helpen, dan schakelt het gesprek automatisch door naar ons team.</p><p>●        Je hoeft niet apart contact op te nemen als de chatbot je doorverwijst, dat gebeurt vanuit hetzelfde gesprek.</p><h2>Tips voor een snelle en goede afhandeling</h2><p>Licht zo concreet mogelijk toe waar je precies tegenaan loopt. Denk aan: wat je probeerde te doen, welke melding of situatie je tegenkwam, en in welk onderdeel van de software dit gebeurde. Op die manier kan de chatbot, of ons team als de vraag wordt doorgezet, je zo snel en goed mogelijk van dienst zijn.</p>",
@@ -4735,7 +4751,7 @@
 "Training & educatie",
 "Gebruikersinstructies"
 ],
-"volg": 308,
+"volg": 309,
 "omschrijving": "Stap-voor-stap uitleg over hoe je een draagplichtovereenkomst vastlegt in eBlinqx Hypotheekadvies via drie onderdelen: Financieringsbehoefte, Hypotheek samenstellen en Motiveren.",
 "bijgewerkt": "2026-09-10T11:02:23Z",
 "html": "<h2>Inleiding</h2><p>Wanneer aanvragers een draagplichtovereenkomst hebben afgesloten, legt u de verdeling van eigen inleg en hypotheeklasten vast op drie plekken in eBlinqx Hypotheekadvies. Dit artikel beschrijft per stap wat u waar invult.<br></p><h2>Stap 1: Financieringsbehoefte</h2><p>Ga naar het onderdeel <b>Financieringsbehoefte</b>. Hier geeft u per persoon aan hoeveel eigen geld hij of zij inlegt. Op deze manier wordt de eigen inbreng van elke aanvrager afzonderlijk vastgelegd en meegenomen in de financieringsberekening.<br></p><h2>Stap 2: Hypotheek samenstellen</h2><p>Ga naar het onderdeel <b>Hypotheek samenstellen</b> en open het gewenste leningdeel. Per leningdeel kunt u aangeven welk deel toebehoort aan welke aanvrager. Door meerdere leningdelen aan te maken, legt u exact vast hoeveel elke persoon van de hypotheek draagt.</p><p><i>Tip: maak voor elke aanvrager een afzonderlijk leningdeel aan zodat de onderlinge verhouding duidelijk traceerbaar is.</i><br></p><h2>Stap 3: Motiveren</h2><p>Ga naar het onderdeel <b>Motiveren</b> en zoek het kopje <b>Draagplichtovereenkomst</b>. Hier legt u de motivatie van de aanvragers vast: waarom is gekozen voor deze verdeling en hoe zijn de verhoudingen bepaald? Een heldere motivatie zorgt voor een volledig en controleerbaar dossier.<br></p><h2>Samenvatting</h2><div class=\"tabel\"><table><tr><td><p>Stap</p></td><td><p>Onderdeel</p></td><td><p>Wat u vastlegt</p></td></tr><tr><td><p>1</p></td><td><p>Financieringsbehoefte</p></td><td><p>Eigen inleg per persoon</p></td></tr><tr><td><p>2</p></td><td><p>Hypotheek samenstellen</p></td><td><p>Leningdeel per aanvrager</p></td></tr><tr><td><p>3</p></td><td><p>Motiveren &gt; Draagplichtovereenkomst</p></td><td><p>Motivatie en verdeling</p></td></tr></table></div><p>Heeft u vragen over het verwerken van een draagplichtovereenkomst? Neem contact op met de supportdesk. </p>",
@@ -4750,7 +4766,7 @@
 "Training & educatie",
 "Gebruikersinstructies"
 ],
-"volg": 309,
+"volg": 310,
 "omschrijving": "Deze handleiding beschrijft stap voor stap hoe je als beheerder een nieuwe gebruiker aanmaakt in Fastlane.",
 "bijgewerkt": "2026-11-12T12:20:35Z",
 "html": "<p>Deze handleiding beschrijft stap voor stap hoe je als beheerder een nieuwe gebruiker aanmaakt in Hypotheekadvies (voorheen Fastlane). Volg de onderstaande stappen in volgorde.</p><h2>Stap 1. Open het menu Gebruikers</h2><p>Log in als beheerder. Ga in het linker menu naar Instellingen en kies vervolgens Gebruikers.</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/204251103.webp\" alt=\"\"></p><h2><br>Stap 2. Start een nieuwe gebruiker aanmaken</h2><p>Klik rechtsboven op de knop Nieuwe gebruiker.</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/204251537.webp\" alt=\"\"></p><h2>Stap 3. Vul de gegevens en rechten in</h2><p>Vul de verplichte velden in en stel de juiste rechten in:</p><ul><li><p>E-mail (verplicht)</p></li><li><p>Volledige naam (verplicht)</p></li><li><p>Toegang tot Advies — aanvinken</p></li><li><p>Instellingen — aanvinken</p></li><li><p>Gebruikers — uitvinken</p></li></ul><p><b>Let op: </b>het e-mailadres mag <b>geen hoofdletters</b> bevatten.</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/204252103.webp\" alt=\"\"></p><h2>Stap 4. Opslaan</h2><p>Klik rechtsboven op Opslaan. De nieuwe gebruiker ontvangt automatisch een e-mail met instructies om in te loggen.</p>",
@@ -4764,7 +4780,7 @@
 "rubriek": [
 "Probleemoplossing en Technische ondersteuning"
 ],
-"volg": 310,
+"volg": 311,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T11:27:24Z",
 "html": "<p>Wanneer Elements synchronisatie actief is, kan een tweede aanvrager verdwijnen uit het dossier doordat Elements leidend is en gegevens automatisch overschrijft.</p><h2>Oorzaken</h2><ul><li><p>Elements is het bron-systeem en synchroniseert gegevens naar het dossier</p></li><li><p>Gegevens die niet in Elements staan, worden uit het dossier verwijderd</p></li><li><p>Als de tweede aanvrager niet (correct) in Elements is vastgelegd, verdwijnt deze bij synchronisatie</p></li></ul><h2>Herkenningspunten</h2><ul><li><p>De tweede aanvrager was zichtbaar en is plotseling verdwenen</p></li><li><p>In het scherm staat rechtsboven \"Elements Synchronisatie staat aan\"</p></li><li><p>Het dossier toont alleen de hoofd-aanvrager</p></li><li><p>De burgerlijke staat of relatie in het dossier klopt niet meer</p></li></ul><h2>Stappen om het probleem op te lossen</h2><ol><li><p>Zet de toggle \"Elements Synchronisatie\" uit</p></li><li><p>Voeg de tweede aanvrager handmatig toe in het dossier</p></li><li><p>Leg de tweede aanvrager correct vast in Elements</p></li><li><p>Schakel de synchronisatie opnieuw in om te synchroniseren</p></li></ol><p><b>Belangrijk:</b> Bij het opnieuw inschakelen van synchronisatie kan Elements het dossier weer overschrijven als de tweede aanvrager niet in Elements staat.</p><h2>FAQ</h2><h3>Waarom verdwijnt alleen de tweede aanvrager?</h3><p>Omdat deze persoon niet of niet correct in Elements staat geregistreerd, en Elements het dossier automatisch bijwerkt.</p><h3>Is dit een bug?</h3><p>Dit is geen bug. Het is verwacht gedrag wanneer synchronisatie met Elements actief is.</p><h3>Kan ik dit herstellen?</h3><p>Je kunt het herstellen door de tweede aanvrager goed vast te leggen in Elements en vervolgens opnieuw te synchroniseren.</p>",
@@ -4778,7 +4794,7 @@
 "rubriek": [
 "Probleemoplossing en Technische ondersteuning"
 ],
-"volg": 311,
+"volg": 312,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T12:01:44Z",
 "html": "<p>Deze foutmelding ontstaat wanneer de einddatum van een geregistreerde studielening ontbreekt.</p><h2>Oorzaak van de foutmelding</h2><ul><li><p>De studielening is ingevoerd zonder een einddatum.</p></li><li><p>Fastlane controleert de gegevens en meldt foutcode 16391 zodra een einddatum ontbreekt.</p></li></ul><h2>Stappen om het probleem op te lossen</h2><ol><li><p>Open het dossier waar de foutmelding is verschenen.</p></li><li><p>Navigeer naar het gedeelte waar de studielening is ingevoerd.</p></li><li><p>Controleer of de studielening een einddatum heeft.</p></li><li><p>Vul de correcte einddatum in.</p></li><li><p>Sla de wijzigingen op.</p></li><li><p>Voer de berekening opnieuw uit in Fastlane.</p></li></ol><p><b>Opmerking:</b> Controleer altijd alle velden bij het invoeren van een lening om foutmeldingen te voorkomen.</p>",
@@ -4792,7 +4808,7 @@
 "rubriek": [
 "Probleemoplossing en Technische ondersteuning"
 ],
-"volg": 312,
+"volg": 313,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T06:58:19Z",
 "html": "<p>Stappenplan voor het opschonen van de eBlinqx Hypotheekadvies-omgeving en verminderen van adviezen.</p><h2>Benodigdheden</h2><ul><li><p>Formulier 'Opschonen eBlinqx Hypotheekadvies omgeving' (nog niet beschikbaar)</p></li><li><p>Toegang tot e-mail</p></li></ul><h2>Stappen</h2><ol><li><p>Vul het formulier 'Opschonen eBlinqx Hypotheekadvies omgeving' volledig in. Vermeld welke onderdelen aangepast of verwijderd moeten worden en de reden daarvoor.</p></li><li><p>Mail het ingevulde formulier naar de desbetreffende accountmanager. Voeg een korte toelichting toe dat het verzoek via support is ontvangen.</p></li></ol><h2>Verwerking van het verzoek</h2><ul><li><p>De accountmanager neemt contact op met de klant voor verdere afhandeling.</p></li></ul><p><b>Belangrijk:</b> Zonder volledig ingevuld formulier wordt het verzoek niet behandeld. De uiteindelijke afstemming gebeurt altijd door de accountmanager.</p>",
@@ -4806,7 +4822,7 @@
 "rubriek": [
 "Probleemoplossing en Technische ondersteuning"
 ],
-"volg": 313,
+"volg": 314,
 "omschrijving": "",
 "bijgewerkt": "2026-03-10T13:09:16Z",
 "html": "<p>Uitleg over het laten weergeven van een ander e-mailadres in rapportages dan het standaard klantadres.</p><h2>Wanneer is dit relevant?</h2><ul><li><p>Als u een zakelijk e-mailadres in rapportages wilt tonen</p></li><li><p>Als correspondentie via een ander adres gewenst is</p></li></ul><h2>Stappen om een afwijkend e-mailadres in te laten stellen</h2><ol><li><p>Stel vast welk alternatief e-mailadres u in de rapportages wilt laten opnemen</p></li><li><p>Neem contact op met het supportteam</p></li><li><p>Geef het gewenste e-mailadres door aan het supportteam</p></li><li><p>Het supportteam past de rapportage-instelling aan</p></li></ol><p><b>Belangrijk:</b> Het wijzigen van het adres in rapportages kan niet zelf worden uitgevoerd; dit wordt door het supportteam gedaan.</p><h2>Veelgestelde vragen</h2><h3>Kan ik zelf een afwijkend e-mailadres instellen voor rapportages?</h3><p>Het instellen van een afwijkend e-mailadres voor rapportages kan alleen door het supportteam worden uitgevoerd.</p>",
@@ -4820,7 +4836,7 @@
 "rubriek": [
 "Rapportages & analytics"
 ],
-"volg": 314,
+"volg": 315,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:02:09Z",
 "html": "<p>Momenteel is het niet mogelijk om de rapportages in eBlinqx Hypotheekadvies aan te passen naar de huisstijl van jouw kantoor.</p><h2>Huidige situatie</h2><ul><li><p>Rapportages worden automatisch gegenereerd in een standaard opmaak.</p></li><li><p>Je kunt geen kleuren, logo's of stijlelementen aanpassen.</p></li><li><p>Eigen toelichtingen of secties kunnen niet worden toegevoegd.</p></li><li><p>De opmaak en structuur zijn voor iedereen gelijk.</p></li></ul><p><b>Belangrijk:</b> Alle advieskantoren gebruiken dezelfde layout en stijl voor rapportages.</p><h2>Vooruitblik: nieuwe rapportgenerator in 2026</h2><ul><li><p>Mogelijkheid om kleuren en stijlen aan te passen.</p></li><li><p>Je kunt eigen logo's toevoegen.</p></li><li><p>Eigen teksten en toelichtingen opnemen.</p></li><li><p>Onderdelen in rapportages (de)activeren naar wens.</p></li></ul><p><b>Opmerking:</b> Feedback van gebruikers is belangrijk bij het ontwikkelen van de nieuwe rapportgenerator.</p>",
@@ -4834,7 +4850,7 @@
 "rubriek": [
 "Toetsrentes"
 ],
-"volg": 315,
+"volg": 316,
 "omschrijving": "Rente verschil door energielabelkorting",
 "bijgewerkt": "2026-12-01T07:59:36Z",
 "html": "<p>Indien rentepercentage in eBlinqx Hypotheekadvies niet klopt, controleer 'rentekortingen' en selecteer op het energielabel welke van toepassing.</p><p>​</p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/140723013.webp\" alt=\"\"></p><p><img data-lokaal=\"bronnen/helpcenters/fastlane/img/140722554.webp\" alt=\"\"></p><p>​</p><p>Na het selecteren van het juiste energielabel wordt:</p><ul><li><p>het rentepercentage correct berekend;</p></li><li><p>het maximaal te lenen bedrag opnieuw doorgerekend.</p></li></ul><p>Mocht je na het aanvinken nog steeds een afwijking zien, horen wij het graag en kijken we samen verder.</p>",
@@ -4848,7 +4864,7 @@
 "rubriek": [
 "Toetsrentes"
 ],
-"volg": 316,
+"volg": 317,
 "omschrijving": "",
 "bijgewerkt": "2026-06-03T07:26:58Z",
 "html": "<p>Dit is geen bug. In eBlinqx Hypotheekadvies hangen de rente en de rentekortingen aan de <b>productlijn</b> van het leningdeel. Zolang er geen productlijn is gekozen, blijft de rente leeg en zijn de opties niet aanklikbaar. Zet de productlijn op 'Hypotheek' en de rente, de kortingen en de doorvoer naar het voorstel komen vanzelf op gang.</p><p><b>De hoofdregel</b></p><p>Wat groot is:</p><ul><li><p><b>De rente en de kortingen volgen de productlijn.</b> Geen productlijn betekent geen rente op het leningdeel en geen selecteerbare opties.</p></li><li><p><b>Bij ING kies je 'Hypotheek'.</b> Dat is de enige productlijn die ING nog voert.</p></li></ul><p>Wat detail is:</p><ul><li><p>Met de productlijn op 'Hypotheek' toont het leningdeel de actuele ING-rente, worden de rentekortingen aanklikbaar bij de opties en neemt het voorstel rente plus gekozen korting over.</p></li></ul><p><b>Voorwaarden</b></p><ul><li><p>Je hebt bewerkrechten op het dossier. [CONTROLEREN IN APP: exacte rolnaam]</p></li><li><p>Het dossier staat in een bewerkbare status (niet definitief of vergrendeld).</p></li><li><p>Op het leningdeel is ING als geldverstrekker gekozen.</p></li><li><p>Het leningdeel is aangemaakt op het leningdelen-scherm. [CONTROLEREN IN APP: scherm 4/5]</p></li></ul><p><b>Stappen</b></p><ol><li><p>Open het dossier en ga naar het scherm met de leningdelen. [CONTROLEREN IN APP: schermnaam/-nummer] [SCREENSHOT: leningdelen-scherm]</p></li><li><p>Open het nieuwe leningdeel waar de rente niet doorkomt.</p></li><li><p>Controleer dat ING als geldverstrekker is geselecteerd.</p></li><li><p>Zet het veld <b>Productlijn</b> op 'Hypotheek'. [SCREENSHOT: veld Productlijn op leningdeel]</p></li><li><p>Controleer de rente op het leningdeel: deze toont nu de actuele ING-rente.</p></li><li><p>Open de opties en selecteer de gewenste rentekorting(en). Deze zijn nu beschikbaar omdat ze aan de productlijn hangen.</p></li><li><p>Ga naar het voorstel en controleer dat de rente en de gekozen korting zijn overgenomen.</p></li></ol><p><b>Resultaat:</b> op het leningdeel staat de actuele ING-rente, de rentekortingen zijn aanklikbaar bij de opties, en het voorstel toont dezelfde rente en korting als op het leningdeel.</p><p><b>Wanneer wijkt het af / aandachtspunten</b></p><div class=\"tabel\"><table><tr><td><p>Symptoom</p></td><td><p>Oorzaak</p></td><td><p>Oplossing</p></td></tr><tr><td><p>Rente blijft leeg, opties niet aanklikbaar</p></td><td><p>Geen productlijn gekozen</p></td><td><p>Productlijn op 'Hypotheek' zetten</p></td></tr><tr><td><p>Onjuiste of oude rente</p></td><td><p>Vervallen productlijn uit een overgenomen of gekopieerd dossier</p></td><td><p>Productlijn opnieuw op 'Hypotheek' zetten</p></td></tr><tr><td><p>Korting ontbreekt in voorstel</p></td><td><p>Korting wel beschikbaar, niet geselecteerd bij opties</p></td><td><p>Korting alsnog aanvinken bij de opties</p></td></tr></table></div><ul><li><p>ING heeft nog maar één productlijn. Bij andere geldverstrekkers kies je de productlijn die bij het betreffende product hoort. [CONTROLEREN IN APP: gedrag overige geldverstrekkers]</p></li><li><p>Of de rente op het leningdeel handmatig te overschrijven is en wat dat doet met de doorvoer naar het voorstel: [CONTROLEREN IN APP]</p></li></ul><p><b>Escalatie:</b> komt de rente niet door terwijl de productlijn op 'Hypotheek' staat en het dossier bewerkbaar is? Dan is het waarschijnlijk een bug. Neem contact op met support via [CONTROLEREN: functioneel supportkanaal eBlinqx] en vermeld het dossiernummer (fictief voorbeeld: DOS-000123), de geldverstrekker en het leningdeel.</p><p><b>Gerelateerd</b></p><ul><li><p>Leningdeel vastleggen [link]</p></li><li><p>Rentekorting toepassen op een leningdeel [link]</p></li><li><p>Productlijn per geldverstrekker [link]</p></li></ul><p><b>Wettelijke basis en bron</b></p><p>Niet van toepassing. Dit is functioneel inrichtingsgedrag in eBlinqx Hypotheekadvies; de productlijn-logica is een keuze in de software, geen fiscaal of juridisch onderwerp. Er is dus geen wetsartikel of Belastingdienst-bron aan te koppelen.</p>",
