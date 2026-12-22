@@ -3936,16 +3936,16 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter": {
-"h": "fefc9d56af39006d",
-"d": "2026-12-21"
+"h": "640a50b7b1609929",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
-"h": "96c95ea3b0541962",
-"d": "2026-12-18"
+"h": "450980c66f1c3404",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/aanmaken-en-opvoeren-schadeverzekering": {
-"h": "75b5c5fbd6eeea92",
-"d": "2026-12-18"
+"h": "4c0d4e9051b6c6ed",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/aanmaken-leveranciersdossier": {
 "h": "413b404f29da4f5f",
@@ -3956,8 +3956,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/activatie-klantportaal": {
-"h": "54f7967d1c5c5d3b",
-"d": "2026-12-18"
+"h": "8a027dfd9ad5d4e1",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
 "h": "625701c33558c3cb",
@@ -3968,8 +3968,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/beheer-van-documenten": {
-"h": "1586b62a4428ee3e",
-"d": "2026-12-18"
+"h": "84a25c04de29963b",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/betalingsoverzicht-aanmaken": {
 "h": "5f748b58519a2ca5",
@@ -4000,16 +4000,16 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/dossier-splitsen-of-samenvoegen": {
-"h": "a6b8dcec6fa870c3",
-"d": "2026-12-18"
+"h": "c6b16ae978497421",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/email": {
-"h": "0079bf2e3a646805",
-"d": "2026-12-18"
+"h": "1960947196943f0c",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/email-koppelen": {
-"h": "052c091685fb9675",
-"d": "2026-12-18"
+"h": "0b45e46f234b4323",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/factuur-aanmaken-onder-een-klantdossier": {
 "h": "e04ec7b8c4a22d5d",
@@ -4036,8 +4036,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/hypotheekaanvraag-verwerken-en-versturen": {
-"h": "308c00c16ad2028e",
-"d": "2026-12-18"
+"h": "65602c4c41ebd07a",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/importeren-bankafschrift": {
 "h": "103a94b985432b30",
@@ -4052,28 +4052,32 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/kalender-en-kalenderinstellingen": {
-"h": "0e555ea1a60e6896",
-"d": "2026-12-18"
+"h": "325dbe119b9033ef",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/klant-aanmaken": {
-"h": "e3be0cc7340095ce",
-"d": "2026-12-18"
+"h": "f028133b6e7daefe",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/klant-zoeken": {
-"h": "6327c5625455fe24",
-"d": "2026-12-18"
+"h": "dd122e2ba5405128",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/klanten-automatisch-indelen-in-relatiesoorten": {
 "h": "611cf27eb7c8916d",
 "d": "2026-12-21"
 },
 "eblinqx-helpcenter/kolom-of-lijstweergave-email": {
-"h": "5b63a7773440ddbf",
-"d": "2026-12-18"
+"h": "5231d28384d067b6",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/lx-apart-van-de-ax-versturen": {
 "h": "54ab84441543f431",
 "d": "2026-12-18"
+},
+"eblinqx-helpcenter/mytp-aov": {
+"h": "8aad825cbea5cee0",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/nodig-klanten-uit-voor-de-belastingaangifte": {
 "h": "fe271c385e6c099b",
@@ -4084,16 +4088,16 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/opstarten-inloggen-instellingen": {
-"h": "9805a25e0842400b",
-"d": "2026-12-18"
+"h": "acdf131a7a129a7f",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/overige-instellingen-van-de-mailbox": {
-"h": "242d8b841c2d239b",
-"d": "2026-12-18"
+"h": "421bcd1fd732bfa3",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/personen-toevoegen": {
-"h": "dae1a68f243ac682",
-"d": "2026-12-18"
+"h": "fce62596e56d0174",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/postex-koppeling": {
 "h": "09c0f4140f6766cb",
@@ -4112,16 +4116,16 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/schademelding-registreren-en-verwerken": {
-"h": "6505c8683de1ef05",
-"d": "2026-12-18"
+"h": "56ec3c2c06e429b2",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/smart": {
-"h": "8af818e127540ba5",
-"d": "2026-12-18"
+"h": "cd4537f72ede8fef",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/speciale-instellingen-van-de-mailbox": {
-"h": "75bab903df7ceeff",
-"d": "2026-12-18"
+"h": "d82e305767645aa2",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/starten-met-de-boekhouding-rechten": {
 "h": "084444d2385df216",
@@ -4132,12 +4136,12 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/taken": {
-"h": "b285b148c96006d8",
-"d": "2026-12-18"
+"h": "3ec47328b1b8551f",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/tips-en-handigheden": {
-"h": "ac80c8e0b922f76f",
-"d": "2026-12-18"
+"h": "e60404d5f1ed3908",
+"d": "2026-12-22"
 },
 "eblinqx-helpcenter/toewijzingsregels-definieren-en-gebruiken": {
 "h": "793862b24370ede1",
@@ -4160,8 +4164,12 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/werking-klantportaal": {
-"h": "29be7f75fe368c53",
-"d": "2026-12-18"
+"h": "5903b6057c079987",
+"d": "2026-12-22"
+},
+"eblinqx-helpcenter/werking-mytp-schadeverzekering-particulier": {
+"h": "6cf9929b1a3ed273",
+"d": "2026-12-22"
 },
 "een-mailing-versturen-wat-nu": {
 "h": "f72038089b5f43db",
@@ -9228,7 +9236,7 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "7594b57a8b3bbb81",
+"h": "dc26fefe29211402",
 "d": "2026-12-22"
 },
 "kent-digimap-tips-al": {
@@ -10220,7 +10228,7 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "3f062fc7932756f6",
+"h": "b658309195e7c9fa",
 "d": "2026-12-22"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
