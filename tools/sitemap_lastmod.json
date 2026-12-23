@@ -1,7 +1,7 @@
 {
 "": {
-"h": "4ddf37afe9a348dc",
-"d": "2026-12-22"
+"h": "c43fe38aabae3b02",
+"d": "2026-12-23"
 },
 "14-nieuwe-features-en-verbeteringen": {
 "h": "9dc780efd088f91f",
@@ -3496,8 +3496,8 @@
 "d": "2026-12-18"
 },
 "asn-bank-verkoopt-fitrex-aan-blinqx": {
-"h": "26727fdce0e3baca",
-"d": "2026-12-22"
+"h": "0ab789ad9d023e24",
+"d": "2026-12-23"
 },
 "augustus-2023": {
 "h": "397bc72d1bea2682",
@@ -3936,8 +3936,32 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter": {
-"h": "640a50b7b1609929",
-"d": "2026-12-22"
+"h": "52fea4b0cb0d849b",
+"d": "2026-12-23"
+},
+"eblinqx-helpcenter/08-12-2026-verbeteringen-quinn-mail-en-voorbereiding-op-hdn-26-1": {
+"h": "6f0242180a23260e",
+"d": "2026-12-23"
+},
+"eblinqx-helpcenter/11-08-2026-inkoop-via-per-maatschappij-instellen-aanleveren-stuk-taak-ia-berichten-en-meer": {
+"h": "ec4592d13a7c8c97",
+"d": "2026-12-23"
+},
+"eblinqx-helpcenter/20-10-2026-inzicht-dataverbruik-en-verbeteringen-klantportaal-e-mail-en-inloggen": {
+"h": "fee90ebe048a9301",
+"d": "2026-12-23"
+},
+"eblinqx-helpcenter/22-09-2026-optimalisaties-uwkluis-verbeteringen-quinn-mail-en-ai-gebruik-gemakkelijk-inzie": {
+"h": "2b6c9c6e24013707",
+"d": "2026-12-23"
+},
+"eblinqx-helpcenter/22-12-2026-data-opschonen-verbeteringen-klantportaal-en-documenten-verzenden-via-postex": {
+"h": "49dbf9e3a6317bb0",
+"d": "2026-12-23"
+},
+"eblinqx-helpcenter/24-11-2026-verbeteringen-klantportaal-quinn-mail-en-boekhoudkundige-optimalisaties": {
+"h": "4334f837b78aa39f",
+"d": "2026-12-23"
 },
 "eblinqx-helpcenter/aanmaken-dienst": {
 "h": "450980c66f1c3404",
@@ -3990,10 +4014,6 @@
 "eblinqx-helpcenter/data-opschonen-als-beheerder": {
 "h": "c34d1ed3e21ce2e9",
 "d": "2026-12-21"
-},
-"eblinqx-helpcenter/data-opschonen-verbeteringen-klantportaal-en-documenten-verzenden-via-postex": {
-"h": "a872f1580510661c",
-"d": "2026-12-22"
 },
 "eblinqx-helpcenter/deelbetalingen-aan-rc-maatschappijen-en-deelnemers-en-omschrijving-aanpassen": {
 "h": "0e45c54b684e2ef6",
@@ -4149,14 +4169,6 @@
 },
 "eblinqx-helpcenter/trainingen": {
 "h": "cadca77c9db290d0",
-"d": "2026-12-18"
-},
-"eblinqx-helpcenter/verbeteringen-klantportaal-quinn-mail-en-boekhoudkundige-optimalisaties": {
-"h": "c57b317668d79758",
-"d": "2026-12-18"
-},
-"eblinqx-helpcenter/verbeteringen-quinn-mail-en-voorbereiding-op-hdn-26-1": {
-"h": "b6a8492fb46be18c",
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/welke-maatschappij-koppelt-met-hdn": {
@@ -5224,8 +5236,8 @@
 "d": "2026-12-18"
 },
 "finly/het-tabblad-instellingen-bij-klanten-wat-stel-je-daar-in": {
-"h": "bda3785bb0782bf1",
-"d": "2026-12-21"
+"h": "734087af2d9cec8c",
+"d": "2026-12-23"
 },
 "finly/het-tabblad-medewerkers-van-een-formulier": {
 "h": "f2107c1b2a15476e",
@@ -6092,8 +6104,8 @@
 "d": "2026-12-18"
 },
 "fitrex-webinar-eblinqx-hypotheek-2027": {
-"h": "2599c6d897f77d89",
-"d": "2026-12-22"
+"h": "d700999f5bf321b4",
+"d": "2026-12-23"
 },
 "ga-veilig-om-met-je-klantgegevens": {
 "h": "e11096f121717ac6",
@@ -7512,8 +7524,8 @@
 "d": "2026-12-18"
 },
 "informatieronde-acceptatievoorwaarden-hypotheken-2026": {
-"h": "5926198868eca7ea",
-"d": "2026-12-22"
+"h": "7b249da74a8af68f",
+"d": "2026-12-23"
 },
 "informeer-jouw-klanten-over-kosten-en-veranderingen-in-2022": {
 "h": "9506772649404c6b",
@@ -9236,8 +9248,8 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "dc26fefe29211402",
-"d": "2026-12-22"
+"h": "3168b0e3faf7b2b6",
+"d": "2026-12-23"
 },
 "kent-digimap-tips-al": {
 "h": "4a6bc4926a72b7d7",
@@ -9412,8 +9424,8 @@
 "d": "2026-12-18"
 },
 "nieuws": {
-"h": "75e303c945b7157f",
-"d": "2026-12-22"
+"h": "7b39fc04e7d9ef2d",
+"d": "2026-12-23"
 },
 "nieuwsbrief": {
 "h": "38c8477bf70409b4",
@@ -9764,8 +9776,8 @@
 "d": "2026-12-18"
 },
 "releasenotes": {
-"h": "eb5400e687a7c2ad",
-"d": "2026-12-18"
+"h": "5fb969f573383945",
+"d": "2026-12-23"
 },
 "releasenotes-adviesbox": {
 "h": "216cb401e8f08261",
@@ -10228,8 +10240,8 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "8b9a42f4da7fa020",
-"d": "2026-12-22"
+"h": "453accd8fd55cc6b",
+"d": "2026-12-23"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
 "h": "d088893d6010d9cf",
@@ -10844,8 +10856,8 @@
 "d": "2026-12-18"
 },
 "woonprijs-live-in-mijnhuiszaken": {
-"h": "e150dc4eb9ab34c5",
-"d": "2026-12-22"
+"h": "b58a3b7e4d787bea",
+"d": "2026-12-23"
 },
 "yes-co": {
 "h": "9cac6dfcc54759b6",
