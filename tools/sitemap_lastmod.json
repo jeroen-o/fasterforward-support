@@ -5816,7 +5816,7 @@
 "d": "2026-12-18"
 },
 "finrust": {
-"h": "7d417d7da66933f9",
+"h": "65ab4f609d447182",
 "d": "2026-12-24"
 },
 "finrust/aanbieders-lijfrente-banksparen-in-finrust": {
@@ -5836,7 +5836,7 @@
 "d": "2026-12-18"
 },
 "finrust/benodigd-kapitaal-en-inflatie-hoe-rekent-finrust": {
-"h": "de24369b0e20b5fa",
+"h": "4429c7bb859dd745",
 "d": "2026-12-24"
 },
 "finrust/box-3-vermogensrendementsheffing": {
@@ -5896,8 +5896,8 @@
 "d": "2026-12-24"
 },
 "finrust/handleiding-scenario-arbeidsongeschiktheid": {
-"h": "cf6a5fccfe9bb553",
-"d": "2026-12-18"
+"h": "5fc491c60352cbc2",
+"d": "2026-12-24"
 },
 "finrust/handleiding-url-brondata-genereren": {
 "h": "41c8b7f0b867cb88",
@@ -5932,7 +5932,7 @@
 "d": "2026-12-24"
 },
 "finrust/hoog-laag-constructie-met-3-of-meer-stappen-invoeren-in-finrust": {
-"h": "a061f1de740a3c73",
+"h": "552fa720971a1493",
 "d": "2026-12-24"
 },
 "finrust/ik-heb-een-bedrijf-overgenomen-en-wil-het-lopende-contract-direct-opzeggen-kan-dat": {
@@ -5968,7 +5968,7 @@
 "d": "2026-12-24"
 },
 "finrust/lijfrente-invoeren-bij-toekomstig-inkomen-of-bij-vermogen": {
-"h": "eb7db099ad695817",
+"h": "bebe3cbf43d18f2b",
 "d": "2026-12-24"
 },
 "finrust/mijn-factuur-is-meer-gestegen-dan-het-gecommuniceerde-indexatiepercentage-waarom": {
@@ -5976,7 +5976,11 @@
 "d": "2026-12-18"
 },
 "finrust/minder-werken-hoe-verwerk-je-een-lager-salaris-en-minder-pensioenopbouw": {
-"h": "ff8fe625346d5ed0",
+"h": "8111143ce7067879",
+"d": "2026-12-24"
+},
+"finrust/ontslagvergoeding-inleggen-in-een-lijfrente-zo-laat-je-het-voordeel-zien": {
+"h": "a874d81582191172",
 "d": "2026-12-24"
 },
 "finrust/partners-apart-aangeleverd-samenvoegen-in-een-dossier": {
@@ -6006,6 +6010,10 @@
 "finrust/uw-abonnement-opzeggen": {
 "h": "8d551292684ca31b",
 "d": "2026-12-18"
+},
+"finrust/vermogen-opmaken-tot-een-bepaalde-leeftijd-hoeveel-kan-je-klant-per-maand-uitgeven": {
+"h": "392d1c47d472756c",
+"d": "2026-12-24"
 },
 "finrust/vermogensaanbieders-lijfrente-en-box-3": {
 "h": "d3b968f2432cd128",
@@ -6054,6 +6062,10 @@
 "finrust/waarom-klopt-het-huidig-inkomen-in-finrust-niet-met-de-salarisstrook": {
 "h": "aed5c95f0e43b777",
 "d": "2026-12-23"
+},
+"finrust/woning-en-overwaarde-invoeren-in-finrust": {
+"h": "438332703fc71efe",
+"d": "2026-12-24"
 },
 "finrust/zo-bepaal-je-het-nabestaandenpensioen-bij-uitdiensttreding": {
 "h": "1bf35c72f9e95a38",
@@ -6104,19 +6116,19 @@
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-een-hypotheek-toe-in-finrust": {
-"h": "55dda9daaabdd314",
+"h": "ebcbe201037d3c79",
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-een-indicatief-pensioen-toe-in-finrust": {
-"h": "304459d1f11eebc3",
+"h": "1d5822319adea08c",
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-een-lijfrente-toe": {
-"h": "a962baa418955a6b",
+"h": "db0a96db088260ad",
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-handmatig-pensioen-toe-in-finrust": {
-"h": "8b751ded5f8474e9",
+"h": "cb8ac32ce3acc3a5",
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-huidig-inkomen-toe": {
@@ -6128,7 +6140,7 @@
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-vermogen-toe-aan-finrust": {
-"h": "1b84342b6f62b91c",
+"h": "ed07c40f306474c4",
 "d": "2026-12-24"
 },
 "finrust/zo-werkt-de-dexxi-koppeling-in-finrust": {
@@ -9288,7 +9300,7 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "6a12a5460d0f5299",
+"h": "a497bf993a875396",
 "d": "2026-12-24"
 },
 "kent-digimap-tips-al": {
@@ -10280,7 +10292,7 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "c65b16c89c2d81a2",
+"h": "0dfb33c59ca4d5c6",
 "d": "2026-12-24"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {

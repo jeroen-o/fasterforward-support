@@ -69,8 +69,8 @@
 
 ## Kennisbanken per product
 
-- [Kennisbanken van Blinqx Verzekering & Hypotheek](https://support-eblinqx-connect.nl/kennisbanken/): Alle 1682 handleidingen en uitlegartikelen uit de kennisbanken van Blinqx Verzekering & Hypotheek: FinRust, Adviesbox Classic, Adviesbox Online, eBlinqx…
-- [Kennisbank FinRust](https://support-eblinqx-connect.nl/finrust/): Alle 81 artikelen uit de kennisbank van FinRust: handleidingen en uitleg over algemeen, training & educatie, koppelingen, security & compliance.
+- [Kennisbanken van Blinqx Verzekering & Hypotheek](https://support-eblinqx-connect.nl/kennisbanken/): Alle 1685 handleidingen en uitlegartikelen uit de kennisbanken van Blinqx Verzekering & Hypotheek: FinRust, Adviesbox Classic, Adviesbox Online, eBlinqx…
+- [Kennisbank FinRust](https://support-eblinqx-connect.nl/finrust/): Alle 84 artikelen uit de kennisbank van FinRust: handleidingen en uitleg over algemeen, training & educatie, koppelingen, security & compliance.
 - [Kennisbank Adviesbox Classic](https://support-eblinqx-connect.nl/adviesbox-classic/): Alle 717 artikelen uit de kennisbank van Adviesbox Classic: handleidingen en uitleg over algemeen, implementatie & onboarding, training & educatie, storingen…
 - [Kennisbank Adviesbox Online](https://support-eblinqx-connect.nl/adviesbox-online/): Alle 133 artikelen uit de kennisbank van Adviesbox Online: handleidingen en uitleg over algemeen, implementatie & onboarding, training & educatie, storingen…
 - [Kennisbank eBlinqx Hypotheekadvies](https://support-eblinqx-connect.nl/hypotheekadvies-helpcenter/): Alle 318 artikelen uit de kennisbank van eBlinqx Hypotheekadvies: handleidingen en uitleg over algemeen, implementatie & onboarding, storingen, productupdates…
@@ -112,6 +112,9 @@
 - [Een lopende WIA-, WW- of AOV-uitkering invoeren](https://support-eblinqx-connect.nl/finrust/een-lopende-wia-ww-of-aov-uitkering-invoeren/): Welk type inkomen je kiest voor een lopende uitkering en welk type doorloopt bij arbeidsongeschiktheid.
 - [Zo maak je een klant aan in FinRust](https://support-eblinqx-connect.nl/finrust/zo-maak-je-een-klant-aan-in-finrust/): In dit artikel leggen we in een paar eenvoudige stappen uit hoe je een klant aanmaakt binnen FinRust.
 - [Zo voeg je huidig inkomen toe](https://support-eblinqx-connect.nl/finrust/zo-voeg-je-huidig-inkomen-toe/): In dit artikel leggen we in een paar eenvoudige stappen uit hoe je huidig inkomen toevoegt binnen FinRust.
+- [Vermogen opmaken tot een bepaalde leeftijd: hoeveel kan je klant per maand uitgeven?](https://support-eblinqx-connect.nl/finrust/vermogen-opmaken-tot-een-bepaalde-leeftijd-hoeveel-kan-je-klant-per-maand-uitgeven/): Zo bereken je in FinRust hoeveel je klant per maand kan uitgeven als het vermogen in box 3 tot bijvoorbeeld 85 jaar mee moet gaan.
+- [Woning en overwaarde invoeren in FinRust](https://support-eblinqx-connect.nl/finrust/woning-en-overwaarde-invoeren-in-finrust/): Waar je de woning van je klant invoert, hoe je de overwaarde berekent en wanneer die meetelt voor het benodigd kapitaal.
+- [Ontslagvergoeding inleggen in een lijfrente: zo laat je het voordeel zien](https://support-eblinqx-connect.nl/finrust/ontslagvergoeding-inleggen-in-een-lijfrente-zo-laat-je-het-voordeel-zien/): Zo laat je met twee berekeningen in FinRust zien wat het belastingvoordeel is als je klant een ontslagvergoeding inlegt in een lijfrente.
 - [Zo voeg je een lijfrente toe](https://support-eblinqx-connect.nl/finrust/zo-voeg-je-een-lijfrente-toe/): In dit artikel leggen we in een paar eenvoudige stappen uit hoe je lijfrente toevoegt binnen FinRust.
 - [Minder werken: hoe verwerk je een lager salaris en minder pensioenopbouw?](https://support-eblinqx-connect.nl/finrust/minder-werken-hoe-verwerk-je-een-lager-salaris-en-minder-pensioenopbouw/): Zo reken je in FinRust door wat minder werken betekent voor het inkomen nu en het pensioen later.
 - [Benodigd kapitaal en inflatie: hoe rekent FinRust?](https://support-eblinqx-connect.nl/finrust/benodigd-kapitaal-en-inflatie-hoe-rekent-finrust/): Waarom het benodigd kapitaal hoger of lager is dan verwacht, en wat inflatie en de NBI-periode doen.
