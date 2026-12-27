@@ -5266,18 +5266,18 @@ def main():
     info = seo.uitvoeren(ROOT, SITE_URL)
     kb = sorted((u for u in info if u.startswith("kennisbank/")), key=lambda u: info[u]["h1"].lower())
     seo.llms_txt(ROOT, SITE_URL, info, [
-        ("Start", ["", "kennisbank", "contact", "zoeken"]),
+        ("Start", ["", "kennisbank", "contact", "status", "zoeken"]),
         ("Partners", ["partners"] + sorted(u for u in info if u.startswith("partners/"))),
         ("Productinformatie", ["websitetools", "mijnhuiszaken", "yes-co", "tools-voor-vastgoed", "woningwaarderapport",
                                "actiefbeheerscan", "hypotheekrente-app", "finly-crm", "demo-kantoor", "banking-insurance", "adviescoach", "procesversneller",
-                               "procesversneller/stukken-per-geldverstrekker"]),
+                               "procesversneller/stukken-per-geldverstrekker", "procesversneller/gegevens-zelf-downloaden", "brochures/propositieplaat"]),
         ("Over Blinqx", ["historie", "brochures", "waar-kan-ik-terecht"]),
         ("Kennisbanken per product", ["kennisbanken"] + [c["pad"] for c in HELPCENTERS]),
         *[(hc_titel(c), [u for u in (c["pad"] + "/" + a["slug"] for a in hc_artikelen(c)) if u in info]) for c in HELPCENTERS],
         ("Handige websites", ["sites"] + sorted(u for u in info if u.startswith("sites/"))),
         ("Video's", ["video", "video/finrust"] + sorted(u for u in info if u.startswith("video/") and u != "video/finrust")),
         ("Releasenotes", ["releasenotes", "releasenotes-hypotheekadvies", "releasenotes-finconnect", "releasenotes-dias"]),
-        ("Nieuws, tips en leren", ["nieuws", "tips", "elearning", "video", "trainingen", "downloads"]),
+        ("Nieuws, tips en leren", ["nieuws"] + [n["slug"] for n in eigen_nieuws() if n["slug"] in info] + ["tips", "elearning", "video", "trainingen", "downloads"]),
         ("Beleid", ["supportbeleid", "opdrachtenbeleid", "klachtenbeleid", "wensenbeleid", "privacy"]),
         ("Kennisbank-artikelen", kb),
     ])
