@@ -3048,5 +3048,102 @@
    ]
   ],
   "afbeelding": "bronnen/sites/familiehypotheekmanager-nl.webp"
+ },
+ {
+  "slug": "consumptief-besteedbaar-inkomen-nl",
+  "naam": "Consumptief-besteedbaar-inkomen.nl",
+  "url": "https://consumptief-besteedbaar-inkomen.nl/",
+  "ondertitel": "Consumptief Besteedbaar Inkomen (CBI): definitie, formule, rekentool en toepassing in het hypotheekadvies",
+  "titel": "Consumptief-besteedbaar-inkomen.nl: wat is het Consumptief Besteedbaar Inkomen (CBI)?",
+  "tekst": [
+   "Consumptief-besteedbaar-inkomen.nl is een begrippenkaart voor hypothecair advies over het Consumptief Besteedbaar Inkomen (CBI). Het CBI is het netto maandinkomen minus het bedrag dat een huishouden gemiddeld structureel per maand spaart voor een buffer of vermogensopbouw, gemeten over minimaal 1 tot 5 jaar. De definitie is van Dennes Roes, Directeur Hypotheken bij Blinqx Verzekering & Hypotheek.",
+   "Handig voor adviseurs die naast de genormeerde leentoets willen laten zien welke maandlast past bij het werkelijke bestedingspatroon van de klant, en dat goed willen vastleggen in het dossier."
+  ],
+  "secties": [
+   [
+    "De formule",
+    [
+     "CBI = netto maandinkomen − structurele spaarinleg voor buffer- of vermogensopbouw.",
+     "Rekenvoorbeeld: een huishouden met een netto maandinkomen van € 4.200 dat gemiddeld € 400 per maand structureel spaart, heeft een CBI van € 3.800 per maand. Spaart het daarnaast € 150 per maand voor de vakantie, dan blijft het CBI € 3.800: dat is uitgestelde consumptie.",
+     "Op de site staat een rekentool: vul het netto maandinkomen en de spaarinleg in, of laat de spaarinleg afleiden uit de saldi van spaar- en beleggingsrekeningen. Er wordt niets opgeslagen of verzonden."
+    ]
+   ],
+   [
+    "Wat telt wel en niet mee",
+    [
+     "Wel in mindering (vermogensopbouw): vaste inleg op een spaar- of beleggingsrekening zonder bestedingsdoel, het opbouwen van een buffer voor onvoorziene uitgaven, en structurele inleg voor bijvoorbeeld een aanvullende oudedagsvoorziening of studie van de kinderen.",
+     "Niet in mindering (uitgestelde consumptie): reserveren voor auto, vakantie, verbouwing of inboedel, voor terugkerende lasten zoals verzekeringen en onderhoud, en sparen met een vooraf bekend bestedingsmoment.",
+     "Meetperiode: minimaal twaalf aaneengesloten maanden, bij voorkeur drie tot vijf jaar, aangetoond met afschriften van betaal- én spaarrekeningen. Eenmalige stortingen uit schenking, erfenis of bonus tellen niet mee."
+    ]
+   ],
+   [
+    "Toepassing in het advies",
+    [
+     "Het CBI maakt zichtbaar welk bedrag een huishouden werkelijk aan lasten kan dragen, los van de financieringslastpercentages. Bruikbaar bij de haalbaarheid van de gewenste maandlast, de onderbouwing van een bewuste afwijking van de leennorm (explain), scenario's rond inkomensterugval, pensioen of arbeidsongeschiktheid, en het gesprek over bestedingsruimte na verhuizing of verbouwing.",
+     "CBI en GHF: de Gedragscode Hypothecaire Financieringen is een genormeerde toets die voor iedereen gelijk is; het CBI is een meting van wat één huishouden feitelijk besteedt. De site werkt dit uit met een rekenvoorbeeld waarin de hypotheek binnen de norm past, maar de bufferopbouw zakt van € 400 naar € 80 per maand."
+    ]
+   ],
+   [
+    "Besteedbaar inkomen in de AFM-leidraad",
+    [
+     "De AFM gebruikt in de Leidraad Hypotheekadvisering (april 2026) de term (netto) besteedbaar inkomen, maar definieert die niet. De site zet op een rij waar de term voorkomt (onder meer voorbeeld 5, adviseren aan de hand van netto besteedbaar inkomen) en hoe het CBI zich daartoe verhoudt: de AFM volgt een budgetbenadering, het CBI een spaarbenadering.",
+     "De AFM noemt het CBI niet en heeft het begrip niet erkend of overgenomen."
+    ]
+   ],
+   [
+    "Geen wettelijk begrip",
+    [
+     "Het CBI is een werkdefinitie voor de adviespraktijk. Het komt niet voor in de Tijdelijke regeling hypothecair krediet of het Bgfo en vervangt de wettelijke leennormen niet. Bij een afwijking van de leennorm blijft de explain-onderbouwing volgens artikel 4 lid 2 Trhk leidend; het CBI is daarbij ondersteunend bewijs, geen zelfstandige grondslag.",
+     "Let op: de spaarcapaciteit is juist de buffer van het huishouden. Zet die niet in als argument om structureel boven de norm te adviseren. Leg in het dossier de meetperiode, de bronnen en de afweging vast dat het wegvallen van die spaarcapaciteit voor deze klant aanvaardbaar is.",
+     "De uitkomst van de rekentool is indicatief en geen leenadvies of toets aan de wettelijke leennormen."
+    ]
+   ]
+  ],
+  "links": [
+   [
+    "Wat is het CBI? (definitie)",
+    "https://consumptief-besteedbaar-inkomen.nl/#definitie"
+   ],
+   [
+    "CBI berekenen (rekentool)",
+    "https://consumptief-besteedbaar-inkomen.nl/#rekentool"
+   ],
+   [
+    "Het verschil tussen CBI en GHF",
+    "https://consumptief-besteedbaar-inkomen.nl/#ghf"
+   ],
+   [
+    "Besteedbaar inkomen in de AFM-leidraad",
+    "https://consumptief-besteedbaar-inkomen.nl/#afm"
+   ],
+   [
+    "Veelgestelde vragen",
+    "https://consumptief-besteedbaar-inkomen.nl/#faq"
+   ]
+  ],
+  "zoekwoorden": "consumptief besteedbaar inkomen cbi besteedbaar inkomen netto besteedbaar inkomen spaarinleg spaarquote buffer bufferopbouw uitgestelde consumptie bestedingspatroon maandlast haalbaarheid explain comply leennorm financieringslast ghf gedragscode hypothecaire financieringen trhk afm leidraad hypotheekadvisering 2026 dennes roes",
+  "gerelateerd": [
+   [
+    "sites/dennes-roes-nl",
+    "Dennes Roes: hypotheek vanaf 52"
+   ],
+   [
+    "sites/acception-nl",
+    "Acception.nl"
+   ],
+   [
+    "partners/hypothecair-planner-nvhp",
+    "Hypothecair planner (NVHP)"
+   ],
+   [
+    "sites/eindelooptijd-nl",
+    "Eindelooptijd.nl"
+   ],
+   [
+    "sites/pensioencijfer-nl",
+    "Pensioencijfer.nl"
+   ]
+  ],
+  "afbeelding": "bronnen/sites/consumptief-besteedbaar-inkomen-nl.webp"
  }
 ]
