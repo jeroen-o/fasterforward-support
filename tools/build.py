@@ -4503,6 +4503,37 @@ def render_propositieplaat():
         write("brochures/propositieplaat", open(f, encoding="utf8").read().replace("{R}", "../../"), kluis=False)
 
 
+def brochure_head(fn, br, t):
+    """Head-tags voor een gespiegelde brochurepagina in brochures/viewer/ (die vallen buiten tools/seo.py)."""
+    b = next((x for x in br if x["bestand"] == fn), None)
+    url = SITE_URL + "brochures/viewer/" + ("" if fn == "index.html" else fn)
+    if b:
+        titel = f'Brochure {b["titel"]} 2026 | Blinqx Verzekering & Hypotheek'
+        tekst = re.sub(r"^.*?Editie \d{4}\s*", "", b["tekst"])
+        tekst = tekst[len(b["naam"]):].strip() if tekst.startswith(b["naam"]) else tekst
+        oms = kort(f'Brochure {b["titel"]} (2026) van Blinqx Verzekering & Hypotheek. ' + tekst, 158)
+        ld = {"@context": "https://schema.org", "@type": "DigitalDocument", "name": "Brochure " + b["titel"] + " 2026", "url": url,
+              "description": oms, "inLanguage": "nl-NL", "genre": b.get("soort", "Brochure"),
+              "isPartOf": {"@type": "CollectionPage", "name": "Brochures 2026", "url": SITE_URL + "brochures/"},
+              "publisher": {"@type": "Organization", "name": "Blinqx Verzekering & Hypotheek", "url": "https://verzekeringhypotheek.blinqx.tech/"},
+              "text": kort(b["tekst"], 5000)}
+    else:
+        titel = "Brochure-viewer: alle brochures 2026 | Blinqx Verzekering & Hypotheek"
+        oms = f"Alle {len(br)} brochures 2026 van Blinqx Verzekering & Hypotheek in één viewer: bekijken, printen, als pdf opslaan en delen."
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Brochure-viewer 2026", "url": url, "description": oms,
+              "inLanguage": "nl-NL", "hasPart": [{"@type": "DigitalDocument", "name": x["titel"], "url": SITE_URL + "brochures/viewer/" + x["bestand"]} for x in br]}
+    og = SITE_URL + "assets/og-blinqx-vh.png"
+    h = ""
+    if 'name="description"' not in t:
+        h += f'<meta name="description" content="{esc(oms)}">'
+    h += (f'<link rel="canonical" href="{url}"><meta property="og:type" content="article"><meta property="og:title" content="{esc(titel)}">'
+          f'<meta property="og:description" content="{esc(oms)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}">'
+          f'<meta property="og:locale" content="nl_NL"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(titel)}">'
+          f'<meta name="twitter:description" content="{esc(oms)}"><meta name="twitter:image" content="{og}">'
+          f'<script type="application/ld+json" id="seo-brochure">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
+    return h
+
+
 def render_brochures():
     """Brochures 2026 op het eigen domein: de brochure-viewer (gespiegeld door tools/brochures_sync.py naar
     bronnen/brochures-site/) komt op brochures/viewer/, met daarboven een overzichtspagina brochures/ voor bezoekers en zoekmachines."""
@@ -4534,6 +4565,9 @@ def render_brochures():
                 for tag in ontbreekt:
                     print("brochure-afbeelding ontbreekt in de bron:", fn, re.search(r'src="([^"]+)"', tag).group(1))
                     t = t.replace(tag, "")
+                # SEO/GEO: de gespiegelde brochures krijgen omschrijving, canonical, deelplaatje en gestructureerde data
+                if "seo-brochure" not in t:
+                    t = t.replace("</head>", brochure_head(fn, br, t) + "</head>", 1)
                 open(fp, "w", encoding="utf8").write(t)
     pg = Page("brochures")
 
@@ -5138,11 +5172,21 @@ def render_sitemap(pages):
             nieuw[u] = vorig
         else:
             nieuw[u] = {"h": h, "d": vandaag if vorig else min(wp.get(u, vandaag), vandaag)}
+    for f in sorted(glob.glob(os.path.join(ROOT, "brochures", "viewer", "*.html"))):
+        u = "brochures/viewer/" + os.path.basename(f)
+        if u.endswith("/index.html"):
+            continue  # de viewer zelf staat al als brochures/viewer in de lijst
+        with open(f, "rb") as fh:
+            h = hashlib.sha1(fh.read()).hexdigest()[:16]
+        vorig = oud.get(u)
+        nieuw[u] = vorig if vorig and vorig["h"] == h else {"h": h, "d": vandaag}
     with open(LASTMOD, "w", encoding="utf8") as fh:
         json.dump(dict(sorted(nieuw.items())), fh, ensure_ascii=False, indent=0)
         fh.write("\n")
     def media(u):
         """Afbeeldingen (image-sitemap) en video's (video-sitemap) van een pagina."""
+        if u.endswith(".html"):
+            return ""
         f = os.path.join(ROOT, u, "index.html") if u else os.path.join(ROOT, "index.html")
         s_ = open(f, encoding="utf8").read()
         mm = re.search(r"<main\b.*?</main>", s_, re.S)
@@ -5180,7 +5224,7 @@ def render_sitemap(pages):
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" '
            'xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">']
-    xml += [f"  <url><loc>{SITE_URL}{u + '/' if u else ''}</loc><lastmod>{nieuw[u]['d']}</lastmod>{media(u)}</url>" for u in sorted(nieuw)]
+    xml += [f"  <url><loc>{SITE_URL}{(u if u.endswith('.html') else u + '/') if u else ''}</loc><lastmod>{nieuw[u]['d']}</lastmod>{media(u)}</url>" for u in sorted(nieuw)]
     xml.append("</urlset>")
     write("sitemap.xml", "\n".join(xml) + "\n")
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf8") as fh:
