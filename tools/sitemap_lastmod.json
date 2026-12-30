@@ -3992,7 +3992,7 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter": {
-"h": "0c03d1ee4c02bee9",
+"h": "52fea4b0cb0d849b",
 "d": "2026-12-30"
 },
 "eblinqx-helpcenter/08-12-2026-verbeteringen-quinn-mail-en-voorbereiding-op-hdn-26-1": {
@@ -4038,10 +4038,6 @@
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "8a027dfd9ad5d4e1",
 "d": "2026-12-22"
-},
-"eblinqx-helpcenter/afm-marktmonitor-invullen": {
-"h": "5b8177693796a6b3",
-"d": "2026-12-30"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
 "h": "625701c33558c3cb",
@@ -4104,7 +4100,7 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "bb85d201bfa3e739",
+"h": "115c6801905a6f0a",
 "d": "2026-12-30"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
@@ -4792,8 +4788,8 @@
 "d": "2026-12-18"
 },
 "finly": {
-"h": "8c31a7d1466024be",
-"d": "2026-12-29"
+"h": "0831e988053fd25b",
+"d": "2026-12-30"
 },
 "finly-crm": {
 "h": "8e114b1d50598858",
@@ -4808,8 +4804,8 @@
 "d": "2026-12-29"
 },
 "finly/aangepaste-velden-toevoegen-aan-het-afspraakformulier": {
-"h": "7610e0bdd1702d31",
-"d": "2026-12-29"
+"h": "9e3bdcc779572878",
+"d": "2026-12-30"
 },
 "finly/account-documenten-instellen": {
 "h": "4f08cf8683c6bfb6",
@@ -5370,6 +5366,10 @@
 "finly/hoe-haalt-finly-gegevens-op-uit-anva-anva-hub-en-anva-dataplatform": {
 "h": "6fa11c339a49a382",
 "d": "2026-12-18"
+},
+"finly/hoe-herkent-de-agendawidget-een-bestaande-klant": {
+"h": "e8f4b58c6422ef95",
+"d": "2026-12-30"
 },
 "finly/hoe-komt-een-afspraak-in-outlook-inhoud-en-opbouw-voor-medewerker-en-klant": {
 "h": "1df7ef85852dd695",
@@ -7820,7 +7820,7 @@
 "d": "2026-12-18"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "be2be499fb72936e",
+"h": "debeaf54b0254542",
 "d": "2026-12-30"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
@@ -9396,7 +9396,7 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "0e595cc9bb6aff40",
+"h": "161076d0bb382a48",
 "d": "2026-12-30"
 },
 "kent-digimap-tips-al": {
@@ -10392,8 +10392,8 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "903bc108aa50c312",
-"d": "2026-12-29"
+"h": "9059aaea11d0161b",
+"d": "2026-12-30"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
 "h": "d088893d6010d9cf",
@@ -10452,7 +10452,7 @@
 "d": "2026-12-18"
 },
 "tips": {
-"h": "3ba874697e25010e",
+"h": "38f8f674d379f7c4",
 "d": "2026-12-30"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
