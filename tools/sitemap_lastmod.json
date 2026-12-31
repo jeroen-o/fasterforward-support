@@ -5912,8 +5912,8 @@
 "d": "2026-12-29"
 },
 "finrust": {
-"h": "65ab4f609d447182",
-"d": "2026-12-24"
+"h": "b5632eb8eed83737",
+"d": "2026-12-31"
 },
 "finrust/aanbieders-lijfrente-banksparen-in-finrust": {
 "h": "048c366f085f57b3",
@@ -5924,16 +5924,16 @@
 "d": "2026-12-24"
 },
 "finrust/belasting": {
-"h": "a89a127531004048",
-"d": "2026-12-18"
+"h": "e060c0a9f3bf909a",
+"d": "2026-12-31"
 },
 "finrust/belastingtarieven-vanaf-aow-gekoppeld-aan-de-ingevoerde-aow-datum": {
 "h": "a11237ab4fcb1eaf",
 "d": "2026-12-18"
 },
 "finrust/benodigd-kapitaal-en-inflatie-hoe-rekent-finrust": {
-"h": "4429c7bb859dd745",
-"d": "2026-12-24"
+"h": "948f649fed979eda",
+"d": "2026-12-31"
 },
 "finrust/box-3-vermogensrendementsheffing": {
 "h": "33a364bdd9c365da",
@@ -5952,8 +5952,8 @@
 "d": "2026-12-24"
 },
 "finrust/brondata-niet-gevonden-of-onvolledig-wat-kun-je-doen": {
-"h": "065775d934bfdfc8",
-"d": "2026-12-23"
+"h": "455192789cf6095e",
+"d": "2026-12-31"
 },
 "finrust/brondata-uit-brondata-pdf-importeren": {
 "h": "97aa9756d5550267",
@@ -5966,6 +5966,10 @@
 "finrust/brondata-vanuit-accelerate-exporteren-naar-finrust": {
 "h": "cb3d54228aa5a25a",
 "d": "2026-12-23"
+},
+"finrust/contact-met-finrust-support": {
+"h": "e61bd11649efea6c",
+"d": "2026-12-31"
 },
 "finrust/een-berekening-verwijderen-en-wat-te-doen-als-dat-per-ongeluk-gebeurt": {
 "h": "ea05949fb73f9b66",
@@ -5992,28 +5996,28 @@
 "d": "2026-12-24"
 },
 "finrust/handleiding-scenario-arbeidsongeschiktheid": {
-"h": "5fc491c60352cbc2",
-"d": "2026-12-24"
+"h": "3536c8d91ce1e6f2",
+"d": "2026-12-31"
 },
 "finrust/handleiding-url-brondata-genereren": {
 "h": "41c8b7f0b867cb88",
 "d": "2026-12-23"
 },
 "finrust/handleiding-url-inzichttool-genereren": {
-"h": "dd569fdfcf08d116",
-"d": "2026-12-24"
+"h": "6e2c7fb756101c06",
+"d": "2026-12-31"
 },
 "finrust/hoe-bepaal-je-het-gewenste-inkomen-nbi-na-overlijden-van-een-partner": {
 "h": "412217e94862d14a",
 "d": "2026-12-24"
 },
 "finrust/hoe-controleer-je-de-anw-uitkering-en-het-partnerpensioen-bij-overlijden": {
-"h": "a3eba31f68616ad4",
-"d": "2026-12-24"
+"h": "1af91b9999a4b225",
+"d": "2026-12-31"
 },
 "finrust/hoe-verwerk-je-in-finrust-een-auto-van-de-zaak": {
-"h": "d4ace9d74685a5be",
-"d": "2026-12-24"
+"h": "60afa39811e9c9b9",
+"d": "2026-12-31"
 },
 "finrust/hoe-verwerk-je-ontslag-en-vervroegen-pensioen": {
 "h": "37e5e0a03aefc60b",
@@ -6028,8 +6032,8 @@
 "d": "2026-12-24"
 },
 "finrust/hoog-laag-constructie-met-3-of-meer-stappen-invoeren-in-finrust": {
-"h": "552fa720971a1493",
-"d": "2026-12-24"
+"h": "676324ed3f056de5",
+"d": "2026-12-31"
 },
 "finrust/ik-heb-een-bedrijf-overgenomen-en-wil-het-lopende-contract-direct-opzeggen-kan-dat": {
 "h": "acc8aa06430ef59a",
@@ -6044,44 +6048,52 @@
 "d": "2026-12-18"
 },
 "finrust/inloggen-in-finrust-lukt-niet-wat-kun-je-doen": {
-"h": "092ab91b2410e63d",
-"d": "2026-12-24"
+"h": "14dd4e584fdd9aae",
+"d": "2026-12-31"
 },
 "finrust/inzicht-voor-alleenstaande-met-kinderen": {
 "h": "40c21ecde17485e8",
 "d": "2026-12-24"
 },
 "finrust/inzichtdatum-in-finrust-gebruiken-aanpassen-en-oplossen-als-hij-terugspringt": {
-"h": "54c7cfd5440d841b",
-"d": "2026-12-24"
+"h": "31a6cf084531c9f0",
+"d": "2026-12-31"
 },
 "finrust/iso-27001-certificaat": {
 "h": "ad441339b31afb38",
 "d": "2026-12-18"
+},
+"finrust/kantoorgegevens-gebruikers-factuur-en-licentie-regelen": {
+"h": "538cbb17bc02b400",
+"d": "2026-12-31"
 },
 "finrust/lijfrente-bij-vermogen-wel-of-niet-tonen-in-inkomensgrafieken": {
 "h": "a297aa732b2fd16c",
 "d": "2026-12-24"
 },
 "finrust/lijfrente-invoeren-bij-toekomstig-inkomen-of-bij-vermogen": {
-"h": "bebe3cbf43d18f2b",
-"d": "2026-12-24"
+"h": "7dc01e48a2f65216",
+"d": "2026-12-31"
 },
 "finrust/mijn-factuur-is-meer-gestegen-dan-het-gecommuniceerde-indexatiepercentage-waarom": {
 "h": "9a2c7c7e846cb70e",
 "d": "2026-12-18"
 },
 "finrust/minder-werken-hoe-verwerk-je-een-lager-salaris-en-minder-pensioenopbouw": {
-"h": "8111143ce7067879",
-"d": "2026-12-24"
+"h": "d644a49499fa5e8a",
+"d": "2026-12-31"
 },
 "finrust/ontslagvergoeding-inleggen-in-een-lijfrente-zo-laat-je-het-voordeel-zien": {
-"h": "a874d81582191172",
-"d": "2026-12-24"
+"h": "d45ca4e81fce3d7d",
+"d": "2026-12-31"
 },
 "finrust/partners-apart-aangeleverd-samenvoegen-in-een-dossier": {
 "h": "aa70436f9ae6599e",
 "d": "2026-12-23"
+},
+"finrust/pensioenbedrag-op-mijnpensioenoverzicht-nl-wijkt-af-van-het-upo": {
+"h": "73a6d930f3eb8675",
+"d": "2026-12-31"
 },
 "finrust/privacy-statement": {
 "h": "65d60aded0568617",
@@ -6092,24 +6104,24 @@
 "d": "2026-12-24"
 },
 "finrust/uitgangspunten-inzichttool": {
-"h": "a6c48964992597fe",
-"d": "2026-12-18"
+"h": "457840bf55014170",
+"d": "2026-12-31"
 },
 "finrust/uitruil-pp-ten-gunste-van-op": {
 "h": "f7766bd4867d988e",
 "d": "2026-12-18"
 },
 "finrust/uploaden-naw-gegevens-salaris-en-ao-voorzieningen-in-finrust": {
-"h": "f31f68dc638ad41c",
-"d": "2026-12-24"
+"h": "ed99cb3a4effdb0d",
+"d": "2026-12-31"
 },
 "finrust/uw-abonnement-opzeggen": {
 "h": "8d551292684ca31b",
 "d": "2026-12-18"
 },
 "finrust/vermogen-opmaken-tot-een-bepaalde-leeftijd-hoeveel-kan-je-klant-per-maand-uitgeven": {
-"h": "392d1c47d472756c",
-"d": "2026-12-24"
+"h": "2ba64d644aa228f6",
+"d": "2026-12-31"
 },
 "finrust/vermogensaanbieders-lijfrente-en-box-3": {
 "h": "d3b968f2432cd128",
@@ -6120,8 +6132,8 @@
 "d": "2026-12-18"
 },
 "finrust/voorbeeldcasus-inzichttool": {
-"h": "c315e5e009020608",
-"d": "2026-12-24"
+"h": "0f1a318a2dc16226",
+"d": "2026-12-31"
 },
 "finrust/voorbeeldcasus-lijfrente-expiratie": {
 "h": "857e380db4c56af8",
@@ -6156,28 +6168,28 @@
 "d": "2026-12-18"
 },
 "finrust/waarom-klopt-het-huidig-inkomen-in-finrust-niet-met-de-salarisstrook": {
-"h": "aed5c95f0e43b777",
-"d": "2026-12-23"
+"h": "c32d0d9f9a40ba2c",
+"d": "2026-12-31"
 },
 "finrust/woning-en-overwaarde-invoeren-in-finrust": {
-"h": "438332703fc71efe",
-"d": "2026-12-24"
+"h": "8ea4e67b93354631",
+"d": "2026-12-31"
 },
 "finrust/zo-bepaal-je-het-nabestaandenpensioen-bij-uitdiensttreding": {
 "h": "1bf35c72f9e95a38",
 "d": "2026-12-24"
 },
 "finrust/zo-bereken-je-het-pensioentekort-in-finrust": {
-"h": "b739854d7393acad",
-"d": "2026-12-24"
+"h": "b3442f430f88c21d",
+"d": "2026-12-31"
 },
 "finrust/zo-breng-je-eerder-stoppen-in-kaart-met-finrust": {
 "h": "4aaa35712b2f7651",
 "d": "2026-12-24"
 },
 "finrust/zo-gebruik-je-de-aandachtspunten-en-aantekeningen-in-finrust": {
-"h": "36db0467f86afd4e",
-"d": "2026-12-24"
+"h": "49e74fd18cbf3ae0",
+"d": "2026-12-31"
 },
 "finrust/zo-gebruik-je-inflatie-in-finrust": {
 "h": "06a62f39f9c45d97",
@@ -6188,12 +6200,12 @@
 "d": "2026-12-18"
 },
 "finrust/zo-geef-je-scheiden-weer-in-finrust": {
-"h": "ae627468da323ce1",
-"d": "2026-12-24"
+"h": "a464e9f93fe667ee",
+"d": "2026-12-31"
 },
 "finrust/zo-kopieer-je-een-berekening-in-finrust": {
-"h": "221d28672fc3021b",
-"d": "2026-12-24"
+"h": "9c0e1e8fc9876b71",
+"d": "2026-12-31"
 },
 "finrust/zo-maak-je-arbeidsongeschiktheid-inzichtelijk-voor-de-ondernemer": {
 "h": "9abbb1e2f7177545",
@@ -6212,32 +6224,32 @@
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-een-hypotheek-toe-in-finrust": {
-"h": "ebcbe201037d3c79",
-"d": "2026-12-24"
+"h": "15bd83f902fe8e71",
+"d": "2026-12-31"
 },
 "finrust/zo-voeg-je-een-indicatief-pensioen-toe-in-finrust": {
 "h": "1d5822319adea08c",
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-een-lijfrente-toe": {
-"h": "db0a96db088260ad",
-"d": "2026-12-24"
+"h": "16e6f73ef5a13a0b",
+"d": "2026-12-31"
 },
 "finrust/zo-voeg-je-handmatig-pensioen-toe-in-finrust": {
-"h": "cb8ac32ce3acc3a5",
-"d": "2026-12-24"
+"h": "2232d211fc6320f8",
+"d": "2026-12-31"
 },
 "finrust/zo-voeg-je-huidig-inkomen-toe": {
-"h": "18f4f7deb27ad07d",
-"d": "2026-12-24"
+"h": "f9bf6c79106a4ce5",
+"d": "2026-12-31"
 },
 "finrust/zo-voeg-je-veranderende-uitgaven-en-sparen-toe": {
 "h": "935a9482eeb0760c",
 "d": "2026-12-24"
 },
 "finrust/zo-voeg-je-vermogen-toe-aan-finrust": {
-"h": "ed07c40f306474c4",
-"d": "2026-12-24"
+"h": "26f6cfc33d36b819",
+"d": "2026-12-31"
 },
 "finrust/zo-werkt-de-dexxi-koppeling-in-finrust": {
 "h": "71c831eec069d1f3",
@@ -9396,8 +9408,8 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "161076d0bb382a48",
-"d": "2026-12-30"
+"h": "5bbf2ea11be79f9c",
+"d": "2026-12-31"
 },
 "kent-digimap-tips-al": {
 "h": "4a6bc4926a72b7d7",
@@ -10388,8 +10400,8 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "223f333ce5a3d76d",
-"d": "2026-12-30"
+"h": "9898b5ba18375e6d",
+"d": "2026-12-31"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
 "h": "d088893d6010d9cf",
