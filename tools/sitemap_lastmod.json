@@ -3992,8 +3992,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter": {
-"h": "52fea4b0cb0d849b",
-"d": "2026-12-30"
+"h": "0c03d1ee4c02bee9",
+"d": "2026-12-31"
 },
 "eblinqx-helpcenter/08-12-2026-verbeteringen-quinn-mail-en-voorbereiding-op-hdn-26-1": {
 "h": "6f0242180a23260e",
@@ -4038,6 +4038,10 @@
 "eblinqx-helpcenter/activatie-klantportaal": {
 "h": "8a027dfd9ad5d4e1",
 "d": "2026-12-22"
+},
+"eblinqx-helpcenter/afm-marktmonitor-invullen": {
+"h": "5b8177693796a6b3",
+"d": "2026-12-31"
 },
 "eblinqx-helpcenter/bankafschrift-importeren": {
 "h": "625701c33558c3cb",
@@ -4100,8 +4104,8 @@
 "d": "2026-12-18"
 },
 "eblinqx-helpcenter/ga-veilig-om-met-je-wachtwoorden": {
-"h": "115c6801905a6f0a",
-"d": "2026-12-30"
+"h": "bb85d201bfa3e739",
+"d": "2026-12-31"
 },
 "eblinqx-helpcenter/handmatig-boekingen-invoeren": {
 "h": "abe321ac302256a1",
@@ -7832,8 +7836,8 @@
 "d": "2026-12-18"
 },
 "kennisbank/afm-marktmonitor-invullen": {
-"h": "debeaf54b0254542",
-"d": "2026-12-30"
+"h": "be2be499fb72936e",
+"d": "2026-12-31"
 },
 "kennisbank/afm-marktmonitor-invullen-2": {
 "h": "aba447b876518872",
@@ -9408,7 +9412,7 @@
 "d": "2026-12-18"
 },
 "kennisbanken": {
-"h": "5bbf2ea11be79f9c",
+"h": "c39e23c95e09db54",
 "d": "2026-12-31"
 },
 "kent-digimap-tips-al": {
@@ -10400,7 +10404,7 @@
 "d": "2026-12-18"
 },
 "status": {
-"h": "9898b5ba18375e6d",
+"h": "68df0267d2a57532",
 "d": "2026-12-31"
 },
 "stel-afwezigheidsassistent-op-vakantie-gaat": {
@@ -10460,8 +10464,8 @@
 "d": "2026-12-18"
 },
 "tips": {
-"h": "38f8f674d379f7c4",
-"d": "2026-12-30"
+"h": "3ba874697e25010e",
+"d": "2026-12-31"
 },
 "tips-voor-het-verwerken-van-adn-berichten": {
 "h": "7b691416feaaf9e6",
